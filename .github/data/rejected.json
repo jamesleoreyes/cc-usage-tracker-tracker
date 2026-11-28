@@ -3214,5 +3214,11 @@
     "reason": "Orberus is an account switcher/profile manager for Claude Code that displays usage limits and account history, but its primary purpose is automatic account selection by folder, not usage tracking; usage display is a secondary reporting feature, not the substantial purpose.",
     "confidence": 0.95,
     "rejectedAt": "2026-11-28T06:39:23.020Z"
+  },
+  {
+    "id": "Koodattu/lid-less",
+    "reason": "Lid Less is a utility for keeping MacBooks awake during Claude Code sessions, but does not display, measure, or report Claude usage itself — it only enables local coding agents to run uninterrupted.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-11-28T19:39:57.063Z"
   }
 ]
