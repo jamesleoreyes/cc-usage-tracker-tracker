@@ -3232,5 +3232,29 @@
     "reason": "Midnight Oil is a macOS menu bar app designed to keep Claude Code Remote Control sessions reachable when the laptop is closed, but it does not display, measure, or report Claude usage metrics as a feature—it manages session connectivity and power state instead.",
     "confidence": 0.95,
     "rejectedAt": "2026-11-29T05:59:58.472Z"
+  },
+  {
+    "id": "Alif-Hassan/slowpoke",
+    "reason": "Slowpoke is a system performance monitor that tracks Mac slowdowns, not Claude usage; it has no functionality to display, measure, or report Claude/Claude Code consumption.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-11-29T15:25:09.000Z"
+  },
+  {
+    "id": "xxxyuanin/zhun",
+    "reason": "Zhun is an approval hub for AI coding agents (Claude Code, Cursor, Gemini CLI, etc.) but does not display, measure, or report Claude usage metrics, tokens, costs, or rate limits—it only manages permission requests and approvals from these agents.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-11-29T15:25:12.273Z"
+  },
+  {
+    "id": "Alif-Hassan/clack",
+    "reason": "Clack is a keyboard sound synthesizer app for macOS, not a Claude usage tracker; it has no features for displaying, measuring, or reporting Claude API usage, tokens, costs, or quotas.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-11-29T15:25:15.654Z"
+  },
+  {
+    "id": "eliophan/pillbox",
+    "reason": "Pillbox monitors agent status (working/idle/finished) rather than measuring Claude usage metrics like tokens, costs, or quotas, so it does not qualify as a usage tracker despite supporting Claude Code.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-11-29T15:25:18.445Z"
   }
 ]

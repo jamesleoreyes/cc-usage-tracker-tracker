@@ -241135,5 +241135,532 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2026-11-29T06:00:05.006Z"
+  },
+  {
+    "id": "Akashd7/masu",
+    "name": "masu",
+    "author": "Akashd7",
+    "repoURL": "https://github.com/Akashd7/masu",
+    "description": "Multi-Claude usage tracker for GNOME: session and weekly limits with reset times for every Claude account, in the top bar and on the desktop. Unofficial.",
+    "category": "Übersicht Widget",
+    "platforms": [
+      "linux"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "API Key",
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "multi-account",
+      "session-limits",
+      "weekly-limits",
+      "reset-countdown",
+      "desktop-widget",
+      "top-bar-display",
+      "color-coded-alerts",
+      "terminal-command"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-11-29T11:10:09Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T15:25:36.693Z"
+  },
+  {
+    "id": "AndreaB321/hermes-claude-usage-bar",
+    "name": "hermes-claude-usage-bar",
+    "author": "AndreaB321",
+    "repoURL": "https://github.com/AndreaB321/hermes-claude-usage-bar",
+    "description": "Hermes desktop plugin: Claude subscription usage (5h, weekly, per-model, extra spend) in the status bar",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "web"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "status-bar-display",
+      "usage-percentages",
+      "multi-window-tracking",
+      "color-scale-alerts",
+      "burn-rate-projection",
+      "extra-spend-tracking",
+      "notifications",
+      "hermes-plugin"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-11-29T07:33:25Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T15:25:36.693Z"
+  },
+  {
+    "id": "on-overdrive/overdrive",
+    "name": "overdrive",
+    "author": "on-overdrive",
+    "repoURL": "https://github.com/on-overdrive/overdrive",
+    "description": "Overdrive (beta) lets you manage multiple agents on multiple projects, monitor token usage, PRs and CI pipeline. Works with Claude Code, OpenCode and Codex.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos",
+      "linux",
+      "windows"
+    ],
+    "language": "TypeScript",
+    "authMethod": [],
+    "features": [
+      "token-usage-monitoring",
+      "multi-agent-orchestration",
+      "pr-tracking",
+      "ci-pipeline-monitoring",
+      "session-resume",
+      "worktree-management"
+    ],
+    "builtWithClaude": null,
+    "stars": 1,
+    "lastCommitDate": "2026-11-29T12:30:04Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T15:25:36.693Z"
+  },
+  {
+    "id": "jiasongji/agy-statusline",
+    "name": "agy-statusline",
+    "author": "jiasongji",
+    "repoURL": "https://github.com/jiasongji/agy-statusline",
+    "description": "Claude Code 风格的 Antigravity CLI (agy) 状态栏：模型、思考强度、上下文与剩余 token、token 速度、额度 | Claude Code-style status line for Google Antigravity CLI",
+    "category": "Terminal UI",
+    "platforms": [
+      "linux",
+      "macos"
+    ],
+    "language": "Shell",
+    "authMethod": [],
+    "features": [
+      "quota-tracking",
+      "token-speed",
+      "context-window",
+      "thinking-intensity",
+      "multi-provider",
+      "5h-weekly-quotas"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-11-29T12:51:25Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T15:25:36.693Z"
+  },
+  {
+    "id": "bitmand/claude-statusline",
+    "name": "claude-statusline",
+    "author": "bitmand",
+    "repoURL": "https://github.com/bitmand/claude-statusline",
+    "description": "Claude Code statusline with model, effort and context, usage bars",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "language": "Crystal",
+    "authMethod": [
+      "Session Key"
+    ],
+    "features": [
+      "model-display",
+      "effort-level",
+      "context-usage",
+      "5h-usage-bar",
+      "7d-usage-bar",
+      "color-coded-alerts"
+    ],
+    "builtWithClaude": null,
+    "stars": 1,
+    "lastCommitDate": "2026-11-29T12:30:43Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T15:25:36.693Z"
+  },
+  {
+    "id": "GeorgiosDelkos/agent-statusline",
+    "name": "agent-statusline",
+    "author": "GeorgiosDelkos",
+    "repoURL": "https://github.com/GeorgiosDelkos/agent-statusline",
+    "description": "One status line script for Claude Code, agy and Grok",
+    "category": "Statusline",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Shell",
+    "authMethod": [],
+    "features": [
+      "multi-agent-statusline",
+      "context-usage-display",
+      "session-time",
+      "cache-hit-rate",
+      "model-info"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-11-29T11:30:50Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T15:25:36.693Z"
+  },
+  {
+    "id": "BogusException/cc-statusline",
+    "name": "cc-statusline",
+    "author": "BogusException",
+    "repoURL": "https://github.com/BogusException/cc-statusline",
+    "description": "Claude Code statusline script with context, cost, token and model-advisor fields",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "language": "Shell",
+    "authMethod": [],
+    "features": [
+      "context-tracking",
+      "cost-tracking",
+      "token-counting",
+      "model-display",
+      "cache-info",
+      "timing-metrics"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-11-29T09:48:08Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T15:25:36.693Z"
+  },
+  {
+    "id": "Stenvalski/claude-statusbar",
+    "name": "claude-statusbar",
+    "author": "Stenvalski",
+    "repoURL": "https://github.com/Stenvalski/claude-statusbar",
+    "description": "Status line for Claude Code: usage, model, context, git branch, tasks, sub-agents",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "vscode"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "usage-bar",
+      "rate-limit-tracking",
+      "context-window-display",
+      "model-info",
+      "git-integration",
+      "task-list",
+      "sub-agent-monitoring"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-11-29T14:54:39Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T15:25:36.693Z"
+  },
+  {
+    "id": "pierroossofff/Barre_Conso_Token",
+    "name": "Barre_Conso_Token",
+    "author": "pierroossofff",
+    "repoURL": "https://github.com/pierroossofff/Barre_Conso_Token",
+    "description": "Ma status line Claude Code (ccstatusline) : config prête à copier + guide d'installation 🔋🤖📊",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "web"
+    ],
+    "language": "Unknown",
+    "authMethod": [],
+    "features": [
+      "context-usage-display",
+      "token-quota-tracking",
+      "rate-limit-countdown",
+      "weekly-quota-display",
+      "model-info",
+      "thinking-level"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-11-29T12:21:48Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T15:25:36.693Z"
+  },
+  {
+    "id": "byblinder/ClaudeBar",
+    "name": "ClaudeBar",
+    "author": "byblinder",
+    "repoURL": "https://github.com/byblinder/ClaudeBar",
+    "description": "The ClaudeBar project shows your Claude 5-hour and weekly usage, with reset times, right in the Claude Code status line.",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "vscode"
+    ],
+    "language": "Shell",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "5h-window-usage",
+      "7d-window-usage",
+      "reset-timers",
+      "context-window-pct",
+      "cost-equivalent",
+      "color-alerts"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-11-29T10:51:52Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T15:25:36.693Z"
+  },
+  {
+    "id": "wezchow/agents-widget",
+    "name": "agents-widget",
+    "author": "wezchow",
+    "repoURL": "https://github.com/wezchow/agents-widget",
+    "description": "macOS menu bar monitor for AI agents — Claude Code, Codex, Hermes, and HTTP sources: who's online, who's working, what they're doing",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "multi-agent-monitoring",
+      "claude-code-support",
+      "menu-bar-display",
+      "real-time-status",
+      "click-through-actions",
+      "notification-aggregation"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-11-29T15:10:31Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T15:25:36.693Z"
+  },
+  {
+    "id": "childish-sambino/pacebar",
+    "name": "pacebar",
+    "author": "childish-sambino",
+    "repoURL": "https://github.com/childish-sambino/pacebar",
+    "description": "A macOS menu bar gauge for Claude Code's 5-hour and weekly usage, with a pace notch",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Key"
+    ],
+    "features": [
+      "usage-gauge",
+      "menu-bar",
+      "rate-limit-alerts",
+      "pace-notch",
+      "weekly-limits",
+      "session-limits",
+      "notifications"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-11-29T15:06:57Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T15:25:36.693Z"
+  },
+  {
+    "id": "Sha-Dox/Tally",
+    "name": "Tally",
+    "author": "Sha-Dox",
+    "repoURL": "https://github.com/Sha-Dox/Tally",
+    "description": "macOS menu bar app for Claude Code usage, context and session control",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "session-monitoring",
+      "token-usage-chart",
+      "context-size-tracking",
+      "usage-limits",
+      "plan-limits",
+      "project-breakdown",
+      "7-day-analytics",
+      "keep-awake-control"
+    ],
+    "builtWithClaude": true,
+    "stars": 2,
+    "lastCommitDate": "2026-11-29T09:15:29Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T15:25:36.693Z"
+  },
+  {
+    "id": "lieeew/LocalUsage",
+    "name": "LocalUsage",
+    "author": "lieeew",
+    "repoURL": "https://github.com/lieeew/LocalUsage",
+    "description": "100% offline, zero-network native macOS menu bar app to track local AI token & cost usage across Claude, Antigravity (AGY), and Cursor",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "multi-account",
+      "offline-first",
+      "token-breakdown",
+      "menu-bar-panel",
+      "pricing-updates",
+      "multi-provider",
+      "dark-mode",
+      "bilingual"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-11-29T15:10:37Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T15:25:36.693Z"
+  },
+  {
+    "id": "jacobhulmston/limits",
+    "name": "limits",
+    "author": "jacobhulmston",
+    "repoURL": "https://github.com/jacobhulmston/limits",
+    "description": "Menu bar app showing what's left of your Claude, Codex and Cursor usage limits",
+    "category": "Statusline",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Cookie",
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "multi-account",
+      "usage-limits",
+      "pace-tracking",
+      "session-insights",
+      "color-alerts",
+      "keychain-auto-detect"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-11-29T14:02:56Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T15:25:36.693Z"
+  },
+  {
+    "id": "Vihaancoding/usage-hud",
+    "name": "usage-hud",
+    "author": "Vihaancoding",
+    "repoURL": "https://github.com/Vihaancoding/usage-hud",
+    "description": "macOS menubar HUD for Claude Code plan usage: session and weekly rings with pace prediction",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "session-usage-rings",
+      "weekly-usage-rings",
+      "pace-prediction",
+      "menubar-app",
+      "offline-support",
+      "reset-times",
+      "statusline-integration"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-11-29T10:27:28Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T15:25:36.693Z"
+  },
+  {
+    "id": "mirfan899/burn-usage",
+    "name": "burn-usage",
+    "author": "mirfan899",
+    "repoURL": "https://github.com/mirfan899/burn-usage",
+    "description": "Two Claude Code mods: a plan-limit usage meter and a live pane of running agents",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "web"
+    ],
+    "language": "TypeScript",
+    "authMethod": [
+      "Session Key"
+    ],
+    "features": [
+      "plan-limit-bars",
+      "context-fill-display",
+      "session-cost-estimate",
+      "weekly-usage-tracking",
+      "burn-rate-visual",
+      "multi-model-usage"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-11-29T11:39:05Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T15:25:36.693Z"
+  },
+  {
+    "id": "Anciwiz/ccusage-all",
+    "name": "ccusage-all",
+    "author": "Anciwiz",
+    "repoURL": "https://github.com/Anciwiz/ccusage-all",
+    "description": "Windows wrapper that makes ccusage report Antigravity, Codex, DeepSeek Harness and OpenCode in one table.",
+    "category": "CLI/Terminal",
+    "platforms": [
+      "windows"
+    ],
+    "language": "PowerShell",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "multi-provider-aggregation",
+      "antigravity-support",
+      "sandboxed-environments",
+      "wal-snapshot-handling"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-11-29T15:23:25Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T15:25:36.693Z"
   }
 ]
