@@ -3220,5 +3220,17 @@
     "reason": "Lid Less is a utility for keeping MacBooks awake during Claude Code sessions, but does not display, measure, or report Claude usage itself — it only enables local coding agents to run uninterrupted.",
     "confidence": 0.95,
     "rejectedAt": "2026-11-28T19:39:57.063Z"
+  },
+  {
+    "id": "techie2000/claude-code-turn-timer",
+    "reason": "This project displays turn duration and agent activity status, which measures Claude Code execution time rather than API usage (tokens, cost, rate limits), falling outside the tracker registry's scope.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-11-29T05:59:48.944Z"
+  },
+  {
+    "id": "gokulmc/midnight-oil",
+    "reason": "Midnight Oil is a macOS menu bar app designed to keep Claude Code Remote Control sessions reachable when the laptop is closed, but it does not display, measure, or report Claude usage metrics as a feature—it manages session connectivity and power state instead.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-11-29T05:59:58.472Z"
   }
 ]
