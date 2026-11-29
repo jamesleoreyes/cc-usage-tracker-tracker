@@ -241668,5 +241668,307 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2026-11-29T15:25:36.693Z"
+  },
+  {
+    "id": "aa123480/Claude-Widget",
+    "name": "Claude-Widget",
+    "author": "aa123480",
+    "repoURL": "https://github.com/aa123480/Claude-Widget",
+    "description": "A small widget that shows your Claude usage and the progress of your current task at a glance, with a quick way to ask questions too.",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "macos",
+      "windows"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "Session Key",
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "usage-window-ring",
+      "token-tracking",
+      "7-day-chart",
+      "per-model-split",
+      "task-progress",
+      "claude-code-integration",
+      "ask-streaming"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-11-29T18:58:53Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T23:47:46.903Z"
+  },
+  {
+    "id": "klebercsilva/agent-statusline",
+    "name": "agent-statusline",
+    "author": "klebercsilva",
+    "repoURL": "https://github.com/klebercsilva/agent-statusline",
+    "description": "Fast, zero-dependency terminal statusline for CLI coding agents (Antigravity CLI, Claude Code, Codex)",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "context-window-tracking",
+      "token-counter",
+      "cost-estimation",
+      "quota-monitoring",
+      "multi-agent-support",
+      "real-time-display"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-11-29T23:14:06Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T23:47:46.903Z"
+  },
+  {
+    "id": "CountZero-ono/neuromancer",
+    "name": "neuromancer",
+    "author": "CountZero-ono",
+    "repoURL": "https://github.com/CountZero-ono/neuromancer",
+    "description": "Fast, zero-dependency Python 3 statusline for Antigravity CLI & Claude Code — context ratio, quota timers, cost, Orchestrator roles, Git & power.",
+    "category": "Statusline",
+    "platforms": [
+      "linux",
+      "macos"
+    ],
+    "language": "Python",
+    "authMethod": [],
+    "features": [
+      "context-ratio",
+      "quota-timers",
+      "cost-tracking",
+      "orchestrator-roles",
+      "git-integration",
+      "power-status",
+      "responsive-layout",
+      "icon-themes"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-11-29T21:44:52Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T23:47:46.903Z"
+  },
+  {
+    "id": "hybrid2102/agents-statusline",
+    "name": "agents-statusline",
+    "author": "hybrid2102",
+    "repoURL": "https://github.com/hybrid2102/agents-statusline",
+    "description": "A Claude Code status line that tells you at a glance whether you can push harder or should slow down: budget projection, context weight, git state - and colour only when something needs attention.",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "Session Cookie",
+      "API Key"
+    ],
+    "features": [
+      "budget-projection",
+      "rate-limit-alerts",
+      "context-weight",
+      "git-state",
+      "multi-provider",
+      "burn-rate-analysis"
+    ],
+    "builtWithClaude": true,
+    "stars": 1,
+    "lastCommitDate": "2026-11-29T18:31:32Z",
+    "openIssues": 1,
+    "archived": false,
+    "lastFetched": "2026-11-29T23:47:46.903Z"
+  },
+  {
+    "id": "rezrov/claude-hud",
+    "name": "claude-hud",
+    "author": "rezrov",
+    "repoURL": "https://github.com/rezrov/claude-hud",
+    "description": "A two-line status line (HUD) for the Claude Code CLI",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "usage-meters",
+      "rate-limit-display",
+      "context-window-monitor",
+      "thinking-mode-indicator",
+      "time-until-reset",
+      "color-coded-alerts"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-11-29T20:50:53Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T23:47:46.903Z"
+  },
+  {
+    "id": "Nickeilf/Tidewatch",
+    "name": "Tidewatch",
+    "author": "Nickeilf",
+    "repoURL": "https://github.com/Nickeilf/Tidewatch",
+    "description": "Your coding agents, at a glance. Claude Code · Codex · Antigravity in one menu bar app.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "live-threads",
+      "quota-tracking",
+      "multi-agent",
+      "5-hour-limits",
+      "weekly-limits",
+      "needs-you-alerts",
+      "usage-history",
+      "token-counts"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-11-29T20:47:43Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T23:47:46.903Z"
+  },
+  {
+    "id": "Insourcia/agent-companion",
+    "name": "agent-companion",
+    "author": "Insourcia",
+    "repoURL": "https://github.com/Insourcia/agent-companion",
+    "description": "Every Claude Code session on your Mac, in your menu bar.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "session-management",
+      "usage-limits-tracking",
+      "multi-account",
+      "hibernation",
+      "search",
+      "quotas-projection"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-11-29T17:37:32Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T23:47:46.903Z"
+  },
+  {
+    "id": "GoharAli16/quotabar",
+    "name": "quotabar",
+    "author": "GoharAli16",
+    "repoURL": "https://github.com/GoharAli16/quotabar",
+    "description": "Open-source macOS menu bar app for Claude, Codex, Cursor, and Antigravity usage limits. Reads each provider's own CLI. No API keys.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "multi-provider",
+      "menu-bar",
+      "no-api-keys",
+      "rate-limit-display",
+      "allowance-window",
+      "swiftui",
+      "local-cli-parsing"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-11-29T22:16:12Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T23:47:46.903Z"
+  },
+  {
+    "id": "LanternOfDarkness/AiMeter",
+    "name": "AiMeter",
+    "author": "LanternOfDarkness",
+    "repoURL": "https://github.com/LanternOfDarkness/AiMeter",
+    "description": "Open-source Windows tray widget that shows Claude and OpenCode usage limits and reset times — floating, in taskbar columns, or inside the taskbar.",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "windows"
+    ],
+    "language": "C#",
+    "authMethod": [
+      "Session Cookie",
+      "API Key"
+    ],
+    "features": [
+      "claude-quota-display",
+      "multi-provider-tracking",
+      "taskbar-deskband",
+      "usage-notifications",
+      "offline-safe",
+      "game-friendly",
+      "auto-update"
+    ],
+    "builtWithClaude": true,
+    "stars": 2,
+    "lastCommitDate": "2026-11-29T22:23:17Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T23:47:46.903Z"
+  },
+  {
+    "id": "tribetale-labs/tribetale-usage-meter",
+    "name": "tribetale-usage-meter",
+    "author": "tribetale-labs",
+    "repoURL": "https://github.com/tribetale-labs/tribetale-usage-meter",
+    "description": "See your Claude plan usage (5-hour and weekly limits) above the message box in Claude Code. By Tribetale Labs.",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "vscode"
+    ],
+    "language": "TypeScript",
+    "authMethod": [],
+    "features": [
+      "usage-display",
+      "5-hour-limit",
+      "weekly-limit",
+      "reset-countdown",
+      "color-cues",
+      "usage-warnings"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-11-29T21:00:26Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-29T23:47:46.904Z"
   }
 ]

@@ -3256,5 +3256,23 @@
     "reason": "Pillbox monitors agent status (working/idle/finished) rather than measuring Claude usage metrics like tokens, costs, or quotas, so it does not qualify as a usage tracker despite supporting Claude Code.",
     "confidence": 0.85,
     "rejectedAt": "2026-11-29T15:25:18.445Z"
+  },
+  {
+    "id": "tlzkite/claude-rc-mod",
+    "reason": "This is a Claude Code plugin that displays Remote Control status in the statusline, not a Claude usage tracker—it shows session state, not usage metrics like tokens, costs, or quotas.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-11-29T23:47:20.792Z"
+  },
+  {
+    "id": "mx51/claude-session-menubar",
+    "reason": "This project lists Claude Code sessions that didn't close cleanly, but does not measure or report usage metrics like tokens, cost, or quotas—it's a session management tool, not a usage tracker.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-11-29T23:47:28.482Z"
+  },
+  {
+    "id": "sssflow/switchstation-rail-mac",
+    "reason": "This project monitors AI agent sessions (Claude Code, Codex, Antigravity) and displays their states, but does not measure or report Claude usage metrics like tokens, costs, or rate limits—it tracks agent activity and session status instead.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-11-29T23:47:34.777Z"
   }
 ]
