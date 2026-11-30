@@ -241970,5 +241970,303 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2026-11-29T23:47:46.904Z"
+  },
+  {
+    "id": "akiRAM2/QuotaBar",
+    "name": "QuotaBar",
+    "author": "akiRAM2",
+    "repoURL": "https://github.com/akiRAM2/QuotaBar",
+    "description": "macOS menu bar monitor for Codex, Claude Code, and Antigravity usage quotas",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "usage-quotas",
+      "menu-bar-display",
+      "multi-service",
+      "warning-thresholds",
+      "auto-refresh",
+      "codex-claude-antigravity"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-11-30T06:10:31Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-30T06:38:46.636Z"
+  },
+  {
+    "id": "eriizuka/claude-code-usage-widget",
+    "name": "claude-code-usage-widget",
+    "author": "eriizuka",
+    "repoURL": "https://github.com/eriizuka/claude-code-usage-widget",
+    "description": "Never hit your Claude Code limit by surprise. A tiny always-on-top widget (Windows and Linux) for your 5h/weekly limits, context, tokens and cost. 100% local.",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "usage-limits",
+      "token-tracking",
+      "cost-estimation",
+      "context-monitoring",
+      "visual-alerts",
+      "always-on-top",
+      "multi-language"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-11-30T00:47:33Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-30T06:38:46.636Z"
+  },
+  {
+    "id": "apiz23/agent-statusline",
+    "name": "agent-statusline",
+    "author": "apiz23",
+    "repoURL": "https://github.com/apiz23/agent-statusline",
+    "description": "Single-file terminal status lines for Antigravity CLI (agy) and Claude Code",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "linux",
+      "windows"
+    ],
+    "language": "Shell",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "rate-limit-display",
+      "usage-telemetry",
+      "cost-tracking",
+      "cache-metrics",
+      "multi-provider",
+      "session-info",
+      "reset-timers"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-11-30T03:16:40Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-30T06:38:46.636Z"
+  },
+  {
+    "id": "zendqorex/claude-statusline-ps",
+    "name": "claude-statusline-ps",
+    "author": "zendqorex",
+    "repoURL": "https://github.com/zendqorex/claude-statusline-ps",
+    "description": "Status line colorée pour Claude Code sous Windows (PowerShell) : modèle, dossier, branche Git, contexte et limites 5h/7j",
+    "category": "Statusline",
+    "platforms": [
+      "windows"
+    ],
+    "language": "TypeScript",
+    "authMethod": [],
+    "features": [
+      "context-window-display",
+      "rate-limit-tracking",
+      "5h-quota-monitor",
+      "7d-quota-monitor",
+      "git-branch-integration",
+      "model-display"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-11-30T01:53:20Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-30T06:38:46.636Z"
+  },
+  {
+    "id": "namioto/promptsperhour",
+    "name": "promptsperhour",
+    "author": "namioto",
+    "repoURL": "https://github.com/namioto/promptsperhour",
+    "description": "macOS menu bar gauge of how actively you drive Claude Code: prompts per hour across all sessions, with a multi-session intensity score",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "prompts-per-hour",
+      "ai-intensity",
+      "multi-session",
+      "menubar-display",
+      "privacy-focused",
+      "claude-code-hook"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-11-30T06:25:54Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-30T06:38:46.636Z"
+  },
+  {
+    "id": "ambilux/usage-wizard",
+    "name": "usage-wizard",
+    "author": "ambilux",
+    "repoURL": "https://github.com/ambilux/usage-wizard",
+    "description": "Menu bar app for Claude Code: live context size, cache timer, new-chat reminders and token breakdown. Local only, unofficial.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "live-context-size",
+      "cache-timer",
+      "new-chat-reminders",
+      "token-breakdown",
+      "usage-dashboard",
+      "cost-analytics",
+      "multi-chat-menu",
+      "handoff-notes"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-11-30T01:24:29Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-30T06:38:46.636Z"
+  },
+  {
+    "id": "kenny-t-vo/meters",
+    "name": "meters",
+    "author": "kenny-t-vo",
+    "repoURL": "https://github.com/kenny-t-vo/meters",
+    "description": "macOS menu bar app for Claude Code, OpenAI Codex, Gemini (Antigravity) and Z.ai GLM plan usage: 5-hour and weekly limits, reset times, free resets and running sessions.",
+    "category": "Statusline",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Cookie",
+      "API Key"
+    ],
+    "features": [
+      "multi-provider",
+      "rate-limits",
+      "usage-windows",
+      "reset-times",
+      "running-sessions",
+      "menu-bar-display",
+      "cli-companion"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-11-30T01:19:11Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-30T06:38:46.636Z"
+  },
+  {
+    "id": "3ZEROS12/pi-tui-status-beautifier",
+    "name": "pi-tui-status-beautifier",
+    "author": "3ZEROS12",
+    "repoURL": "https://github.com/3ZEROS12/pi-tui-status-beautifier",
+    "description": "Status-bar formatting engine for Pi — 4 font-safe presets (Claude, Stream, Nord, Glow), opt-in Pi 1.7 telemetry footer, priority idle folding on narrow panes, and live spinners.",
+    "category": "Terminal UI",
+    "platforms": [
+      "web"
+    ],
+    "language": "TypeScript",
+    "authMethod": [],
+    "features": [
+      "telemetry-footer",
+      "status-formatting",
+      "multi-preset",
+      "badge-folding",
+      "live-spinners",
+      "session-metrics",
+      "cost-display"
+    ],
+    "builtWithClaude": null,
+    "stars": 1,
+    "lastCommitDate": "2026-11-29T16:16:29Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-30T06:38:46.636Z"
+  },
+  {
+    "id": "tuanvumaihuynh/stint",
+    "name": "stint",
+    "author": "tuanvumaihuynh",
+    "repoURL": "https://github.com/tuanvumaihuynh/stint",
+    "description": "macOS menu bar app that tracks usage limits across multiple Claude, Codex, and Antigravity accounts.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "Session Cookie",
+      "API Key"
+    ],
+    "features": [
+      "multi-account",
+      "usage-limits",
+      "subscription-tracking",
+      "keychain-storage",
+      "sqlite-history",
+      "menu-bar-app"
+    ],
+    "builtWithClaude": null,
+    "stars": 1,
+    "lastCommitDate": "2026-11-30T03:41:23Z",
+    "openIssues": 4,
+    "archived": false,
+    "lastFetched": "2026-11-30T06:38:46.636Z"
+  },
+  {
+    "id": "sakibsphere/usage-meter-for-claude",
+    "name": "usage-meter-for-claude",
+    "author": "sakibsphere",
+    "repoURL": "https://github.com/sakibsphere/usage-meter-for-claude",
+    "description": "Usage Meter for Claude: a Chrome extension that shows your Claude plan usage as water in the claude.ai chat box, with weather scenes, live local weather, pace forecasts, alerts and a pet that reacts to Claude's work. Created by Naimur Rahman Sayem, rebuilt by Nazrul Huda Sakib.",
+    "category": "Browser Extension",
+    "platforms": [
+      "chromium"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "usage-visualization",
+      "rate-limit-alerts",
+      "usage-forecast",
+      "multi-limit-tracking",
+      "live-weather-integration",
+      "interactive-pet",
+      "usage-history-chart"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-11-30T04:33:34Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-11-30T06:38:46.636Z"
   }
 ]

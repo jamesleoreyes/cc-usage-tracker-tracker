@@ -3274,5 +3274,11 @@
     "reason": "This project monitors AI agent sessions (Claude Code, Codex, Antigravity) and displays their states, but does not measure or report Claude usage metrics like tokens, costs, or rate limits—it tracks agent activity and session status instead.",
     "confidence": 0.85,
     "rejectedAt": "2026-11-29T23:47:34.777Z"
+  },
+  {
+    "id": "OFUZORCHUKWUEMEKE/pi-cc-style",
+    "reason": "This is a visual theme and interface styling extension for pi that displays tokens and cost in a statusline footer, but does not measure, track, or report Claude usage as a substantial feature—it only cosmetically shows already-available metrics within pi's existing workflow.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-11-30T06:38:27.921Z"
   }
 ]
