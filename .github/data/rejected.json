@@ -3280,5 +3280,41 @@
     "reason": "This is a visual theme and interface styling extension for pi that displays tokens and cost in a statusline footer, but does not measure, track, or report Claude usage as a substantial feature—it only cosmetically shows already-available metrics within pi's existing workflow.",
     "confidence": 0.95,
     "rejectedAt": "2026-11-30T06:38:27.921Z"
+  },
+  {
+    "id": "ntrn21/helm",
+    "reason": "This is a Claude Code plugin that provides productivity features like agent/files/approval panes, autocheck, and time logging—but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-01T01:17:46.688Z"
+  },
+  {
+    "id": "rddnv/wefto",
+    "reason": "Wefto is a continuity layer for switching between AI coding agents and IDEs, not a Claude usage tracker; it manages context handoff and workflows rather than displaying or measuring usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-01T01:17:57.156Z"
+  },
+  {
+    "id": "stepan4002/plumbcode",
+    "reason": "PlumbCode is an orchestrator and agent-handoff tool for multi-provider code generation, not a usage tracker; it manages fallback when limits hit but does not display, measure, or report Claude usage as a substantial feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-01T01:18:00.943Z"
+  },
+  {
+    "id": "kylemclaren/unhinged",
+    "reason": "Unhinged is a Claude Code session manager and cloud sandbox tool, not a usage tracker—it does not display, measure, or report Claude usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-01T01:18:10.620Z"
+  },
+  {
+    "id": "gracinting/claude-awake",
+    "reason": "This is a Mac system utility that keeps the computer awake while Claude is working, but it does not display, measure, or report Claude usage (tokens, cost, rate limits, context) as a feature—it only detects Claude activity for power management purposes.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-01T01:18:13.860Z"
+  },
+  {
+    "id": "adamjhc/berry",
+    "reason": "Berry runs Claude Code bots in the macOS menu bar but does not display, measure, or report Claude usage metrics as a substantial feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-01T01:18:19.075Z"
   }
 ]
