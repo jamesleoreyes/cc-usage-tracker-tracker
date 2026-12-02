@@ -3316,5 +3316,35 @@
     "reason": "Berry runs Claude Code bots in the macOS menu bar but does not display, measure, or report Claude usage metrics as a substantial feature.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-01T01:18:19.075Z"
+  },
+  {
+    "id": "cazoni007/claude-best-practices-and-workflow",
+    "reason": "This is a Claude Code workflow kit and plugin system with best practices, playbooks, and a status line, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-02T01:28:31.217Z"
+  },
+  {
+    "id": "aaronvstory/claude-agy-setup",
+    "reason": "This is a setup kit and configuration installer for Claude Code and Antigravity CLI, not a usage tracker—it provides commands, skills, and plugins but does not display, measure, or report Claude usage as a substantial feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-02T01:28:38.010Z"
+  },
+  {
+    "id": "wrr-studio/OpenBar",
+    "reason": "OpenBar displays Claude Code and other AI agent sessions in the Dynamic Island, but its primary purpose is session management and agent communication rather than usage tracking; it lacks usage metrics, tokens, costs, or quota displays.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-12-02T01:28:48.717Z"
+  },
+  {
+    "id": "Luciano-Gert/HeyListen",
+    "reason": "HeyListen! is a YouTube TV remote control app with SponsorBlock integration, not a Claude usage tracker—it displays no usage metrics, tokens, costs, or rate limits related to Claude or any other service.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-02T01:28:55.077Z"
+  },
+  {
+    "id": "bsando/ahoy",
+    "reason": "Ahoy monitors Claude Code session status and displays alerts in the macOS notch, but does not track, measure, or report Claude usage metrics like tokens, costs, or quotas—it only notifies about session state changes.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-02T01:29:01.631Z"
   }
 ]
