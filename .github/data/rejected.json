@@ -3346,5 +3346,23 @@
     "reason": "Ahoy monitors Claude Code session status and displays alerts in the macOS notch, but does not track, measure, or report Claude usage metrics like tokens, costs, or quotas—it only notifies about session state changes.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-02T01:29:01.631Z"
+  },
+  {
+    "id": "lgtGitHub/AgentWatchDog",
+    "reason": "AgentWatchDog is a task automation and session-recovery tool for Claude Code, not a usage tracker — it monitors process health and resumes on errors, but does not display, measure, or report Claude usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-03T06:28:31.600Z"
+  },
+  {
+    "id": "Viprasol-Tech/claude-broker-api-skills",
+    "reason": "This is a collection of Claude Code skills for trading bot broker integrations with no usage tracking, measurement, or reporting of Claude consumption as a feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-03T06:28:46.095Z"
+  },
+  {
+    "id": "gaofeng21cn/opl-gemini-companion",
+    "reason": "This is a Gemini for Mac companion app that enables desktop control and task distribution to multiple coding CLIs (Codex, Claude Code, Antigravity), but does not display, measure, or report Claude usage metrics as a primary feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-03T06:28:50.258Z"
   }
 ]
