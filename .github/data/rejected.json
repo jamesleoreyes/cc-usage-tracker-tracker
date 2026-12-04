@@ -3364,5 +3364,29 @@
     "reason": "This is a Gemini for Mac companion app that enables desktop control and task distribution to multiple coding CLIs (Codex, Claude Code, Antigravity), but does not display, measure, or report Claude usage metrics as a primary feature.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-03T06:28:50.258Z"
+  },
+  {
+    "id": "IvelOt/ccenv",
+    "reason": "This is an account launcher and switcher with statusline display, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature—it manages credentials and profiles only.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-04T07:36:48.004Z"
+  },
+  {
+    "id": "abe238/marathon",
+    "reason": "Marathon is a Mac sleep-prevention tool that detects when Claude Code and other AI agents are running, but does not display, measure, or report Claude usage metrics as a feature—it only keeps the Mac awake during agent execution.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-04T07:37:04.916Z"
+  },
+  {
+    "id": "fantasywind/waitboard",
+    "reason": "WaitBoard is a CI/runner queue monitor for GitHub Actions that happens to track Claude Code sessions as context, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature—its core purpose is GitHub Actions visibility.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-04T07:37:08.673Z"
+  },
+  {
+    "id": "fantasywind/heavylock",
+    "reason": "HeavyLock is a command-queue manager with machine monitoring for macOS; it tracks job CPU/memory and project usage over time, but does not display or measure Claude API usage (tokens, cost, rate limits), so it does not qualify as a Claude usage tracker.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-04T07:37:11.752Z"
   }
 ]
