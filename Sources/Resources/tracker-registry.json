@@ -246475,5 +246475,373 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2026-12-04T20:27:52.769Z"
+  },
+  {
+    "id": "CesarGuilherme/cg-status-bar",
+    "name": "cg-status-bar",
+    "author": "CesarGuilherme",
+    "repoURL": "https://github.com/CesarGuilherme/cg-status-bar",
+    "description": "macOS menu bar app for Claude usage: live sessions, quota, spend in BRL and /stats-style history, with Liquid Glass.",
+    "category": "Statusline",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "OAuth Token",
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "quota-meters",
+      "live-sessions",
+      "spend-tracking",
+      "currency-conversion",
+      "session-history",
+      "multi-model",
+      "activity-heatmap"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-04T22:19:20Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T06:25:51.803Z"
+  },
+  {
+    "id": "JunaidAhmed13/claude-usage-hud",
+    "name": "claude-usage-hud",
+    "author": "JunaidAhmed13",
+    "repoURL": "https://github.com/JunaidAhmed13/claude-usage-hud",
+    "description": "A transparent FPS-style counter for your Claude 5-hour and weekly limits, docked in the Claude desktop title bar (Windows).",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "windows"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "5h-session-limit",
+      "weekly-quota",
+      "countdown-timer",
+      "color-coded-status",
+      "dockable-overlay",
+      "rate-limit-backoff"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-04T21:47:57Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T06:25:51.803Z"
+  },
+  {
+    "id": "PrySky-Labs/token-limits-monitor",
+    "name": "token-limits-monitor",
+    "author": "PrySky-Labs",
+    "repoURL": "https://github.com/PrySky-Labs/token-limits-monitor",
+    "description": "Usage Quota — 100% local 5-hour session reset timers, AI credits, subscription ROI & per-project spend across Claude Code, Codex, Cursor, Antigravity & Copilot.",
+    "category": "VS Code Extension",
+    "platforms": [
+      "vscode",
+      "web"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "multi-agent-tracking",
+      "5h-session-timers",
+      "subscription-roi",
+      "per-project-spend",
+      "quota-calibration",
+      "mcp-server",
+      "agent-skill"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-05T01:20:50Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T06:25:51.803Z"
+  },
+  {
+    "id": "Michael-OvO/TokenMonitor",
+    "name": "TokenMonitor",
+    "author": "Michael-OvO",
+    "repoURL": "https://github.com/Michael-OvO/TokenMonitor",
+    "description": "Local-first desktop tray app to track AI coding token usage and cost for Claude Code, OpenAI Codex CLI, Cursor, Gemini CLI, Kimi Code and Antigravity. Live spend, burn rate, rate limits and usage history on macOS, Windows and Linux. Built with Tauri, Rust and Svelte.",
+    "category": "Electron/Desktop",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "multi-provider-tracking",
+      "spend-monitoring",
+      "burn-rate",
+      "rate-limits",
+      "model-mix",
+      "usage-history",
+      "local-first",
+      "cross-platform"
+    ],
+    "builtWithClaude": null,
+    "stars": 339,
+    "lastCommitDate": "2026-12-05T00:38:51Z",
+    "openIssues": 3,
+    "archived": false,
+    "lastFetched": "2026-12-05T06:25:51.803Z"
+  },
+  {
+    "id": "HusseinShukri/usage-bar",
+    "name": "usage-bar",
+    "author": "HusseinShukri",
+    "repoURL": "https://github.com/HusseinShukri/usage-bar",
+    "description": "A little Windows widget for Claude Code and Codex CLI usage. Hover to see what’s left and when each rate limit resets. Pull it loose, bounce it off the taskbar, and splash it onto another screen edge. Keep your limits in sight on the monitor, or hide the AI tracker with one click on its tray icon.",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "windows"
+    ],
+    "language": "C#",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "multi-provider",
+      "rate-limit-alerts",
+      "visual-gauges",
+      "customizable-ui",
+      "resource-efficient",
+      "reset-times",
+      "colorblind-safe"
+    ],
+    "builtWithClaude": null,
+    "stars": 1,
+    "lastCommitDate": "2026-12-04T21:49:41Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T06:25:51.803Z"
+  },
+  {
+    "id": "CaseBacon/TokenScope",
+    "name": "TokenScope",
+    "author": "CaseBacon",
+    "repoURL": "https://github.com/CaseBacon/TokenScope",
+    "description": "An open-source, privacy-first analytics platform for tracking token usage, costs, sessions and usage limits across AI coding tools, including Claude Code, Codex, Gemini CLI, Cursor and Ollama.",
+    "category": "Web Dashboard",
+    "platforms": [
+      "web"
+    ],
+    "language": "Unknown",
+    "authMethod": [],
+    "features": [
+      "multi-provider-support",
+      "token-tracking",
+      "cost-analysis",
+      "session-monitoring",
+      "usage-limits",
+      "privacy-first"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-05T05:24:34Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T06:25:51.803Z"
+  },
+  {
+    "id": "STRML/headroom",
+    "name": "headroom",
+    "author": "STRML",
+    "repoURL": "https://github.com/STRML/headroom",
+    "description": "Tiny macOS menu bar app for tracking 5h/7d usage limits across Claude Code, Codex, and Antigravity",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing",
+      "Session Cookie"
+    ],
+    "features": [
+      "multi-account",
+      "5h-7d-limits",
+      "subscription-scoring",
+      "menu-bar-rings",
+      "compact-matrix",
+      "zero-keychain",
+      "auto-discovery",
+      "keyboard-nav"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-05T01:19:40Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T06:25:51.803Z"
+  },
+  {
+    "id": "daloni/agent-quota-widget",
+    "name": "agent-quota-widget",
+    "author": "daloni",
+    "repoURL": "https://github.com/daloni/agent-quota-widget",
+    "description": "Android home-screen widget for Claude Code and OpenAI Codex usage quotas, extensible to more coding agents",
+    "category": "Mobile",
+    "platforms": [
+      "android"
+    ],
+    "language": "Kotlin",
+    "authMethod": [
+      "OAuth Token",
+      "API Key",
+      "Session Cookie"
+    ],
+    "features": [
+      "quota-display",
+      "reset-timers",
+      "multi-agent",
+      "android-widget",
+      "encrypted-sync",
+      "direct-mode"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-05T00:46:42Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T06:25:51.803Z"
+  },
+  {
+    "id": "Nanboom233/agy-ccline",
+    "name": "agy-ccline",
+    "author": "Nanboom233",
+    "repoURL": "https://github.com/Nanboom233/agy-ccline",
+    "description": "Claude Code statusLine wrapper for Antigravity CLI (agy)",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "claude-code-integration",
+      "usage-metrics",
+      "context-window-tracking",
+      "cost-estimation",
+      "rate-limit-monitoring",
+      "session-metadata",
+      "subagent-support",
+      "prompt-cache-info"
+    ],
+    "builtWithClaude": null,
+    "stars": 2,
+    "lastCommitDate": "2026-12-04T22:32:19Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T06:25:51.803Z"
+  },
+  {
+    "id": "Toolsai/antigravity-model-usage",
+    "name": "antigravity-model-usage",
+    "author": "Toolsai",
+    "repoURL": "https://github.com/Toolsai/antigravity-model-usage",
+    "description": "VEKTOR AI Agent 用量監控中心 — Antigravity 2.0 原生插件 + macOS 桌面懸浮小窗 & Menu Bar（支援官方 agy CLI 實時額度、Codex、Claude Code、Gemini CLI）",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "macos",
+      "windows"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "API Key",
+      "Session Cookie"
+    ],
+    "features": [
+      "multi-agent-monitoring",
+      "live-quota-sync",
+      "floating-hud",
+      "menu-bar",
+      "task-status",
+      "token-breakdown",
+      "trend-analytics"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-05T04:24:32Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T06:25:51.803Z"
+  },
+  {
+    "id": "sherqo/claude-usage-waybar",
+    "name": "claude-usage-waybar",
+    "author": "sherqo",
+    "repoURL": "https://github.com/sherqo/claude-usage-waybar",
+    "description": "Claude subscription usage (5-hour / weekly limits) in Waybar",
+    "category": "Waybar Module",
+    "platforms": [
+      "linux"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "OAuth Token"
+    ],
+    "features": [
+      "5h-session-limits",
+      "weekly-limits",
+      "model-usage-breakdown",
+      "reset-times",
+      "cache-60s"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-04T21:26:17Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T06:25:51.803Z"
+  },
+  {
+    "id": "ashwnn/pulse",
+    "name": "pulse",
+    "author": "ashwnn",
+    "repoURL": "https://github.com/ashwnn/pulse",
+    "description": "Check your coding subscription quotas from the terminal. Pulse shows usage, reset times, observed burn rates, and estimated runway for Claude, Codex, and OpenCode Go.",
+    "category": "CLI/Terminal",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "OAuth Token",
+      "Session Cookie"
+    ],
+    "features": [
+      "multi-provider",
+      "burn-rate-alerts",
+      "quota-display",
+      "runway-estimates",
+      "alert-threshold",
+      "plugin-harness"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-05T05:32:36Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T06:25:51.803Z"
   }
 ]

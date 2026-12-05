@@ -3388,5 +3388,23 @@
     "reason": "HeavyLock is a command-queue manager with machine monitoring for macOS; it tracks job CPU/memory and project usage over time, but does not display or measure Claude API usage (tokens, cost, rate limits), so it does not qualify as a Claude usage tracker.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-04T07:37:11.752Z"
+  },
+  {
+    "id": "gaofeng21cn/opl-fleet-host",
+    "reason": "This is a companion host daemon and menu bar app for Gemini for Mac that enables task delegation to Claude Code and other backends, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature—it is an orchestrator/control suite, not a usage tracker.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-05T06:25:36.447Z"
+  },
+  {
+    "id": "bradreelee/claude-rc-bar",
+    "reason": "This is a Claude Code Remote Control manager that supervises and displays connection status, not a usage tracker—it shows session counts per folder but does not measure, display, or report Claude token usage, costs, or quota consumption.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-05T06:25:43.049Z"
+  },
+  {
+    "id": "dniklewicz/PRReviewBar",
+    "reason": "PRReviewBar is a GitHub PR queue manager that integrates Claude Code as a tool for opening reviews, but does not display, measure, or report Claude usage metrics as a substantial feature—it is fundamentally a PR tracking app, not a Claude usage tracker.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-05T06:25:46.409Z"
   }
 ]
