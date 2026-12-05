@@ -246801,5 +246801,428 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2026-12-05T06:25:51.803Z"
+  },
+  {
+    "id": "Thomasravenhill/ai-usage-monitor",
+    "name": "ai-usage-monitor",
+    "author": "Thomasravenhill",
+    "repoURL": "https://github.com/Thomasravenhill/ai-usage-monitor",
+    "description": "Windows desktop dashboard for your Claude usage: plan limits, Claude Code tokens and API-equivalent cost. Runs locally, no cloud.",
+    "category": "Electron/Desktop",
+    "platforms": [
+      "windows"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "Browser Cookie Auto-detect",
+      "API Key"
+    ],
+    "features": [
+      "claude-code-tokens",
+      "plan-limits",
+      "cost-estimation",
+      "usage-charts",
+      "project-breakdown",
+      "session-tracking",
+      "local-only"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-05T16:57:41Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T19:59:53.740Z"
+  },
+  {
+    "id": "amitkt123/claude-usage-widget",
+    "name": "claude-usage-widget",
+    "author": "amitkt123",
+    "repoURL": "https://github.com/amitkt123/claude-usage-widget",
+    "description": "macOS edge widget showing Claude Code session and weekly usage limits",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "session-limit-tracking",
+      "weekly-limit-tracking",
+      "multi-account",
+      "color-coded-alerts",
+      "edge-widget",
+      "no-api-calls"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-05T17:21:03Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T19:59:53.740Z"
+  },
+  {
+    "id": "dedeha39/skills",
+    "name": "skills",
+    "author": "dedeha39",
+    "repoURL": "https://github.com/dedeha39/skills",
+    "description": "Cross-agent skills & zero-dependency local dashboards for Antigravity, Claude Code & Codex: project-brain, session-close, and live Claude+Antigravity usage monitor.",
+    "category": "Web Dashboard",
+    "platforms": [
+      "web",
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "claude-code-usage",
+      "antigravity-usage",
+      "codex-usage",
+      "live-sse-streaming",
+      "cost-reporting",
+      "token-counting",
+      "workspace-memory",
+      "offline-dashboards"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-05T19:28:39Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T19:59:53.740Z"
+  },
+  {
+    "id": "JossefHLV/context-meter",
+    "name": "context-meter",
+    "author": "JossefHLV",
+    "repoURL": "https://github.com/JossefHLV/context-meter",
+    "description": "Always-visible context window and auto-compact meter for Claude Code (mod / plugin for the Claude desktop app)",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "web"
+    ],
+    "language": "TypeScript",
+    "authMethod": [],
+    "features": [
+      "context-window-meter",
+      "auto-compact-point",
+      "token-count-display",
+      "visual-warnings",
+      "details-panel",
+      "real-time-updates"
+    ],
+    "builtWithClaude": true,
+    "stars": 2,
+    "lastCommitDate": "2026-12-05T19:13:17Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T19:59:53.740Z"
+  },
+  {
+    "id": "hzs0623/claude-ds-usage",
+    "name": "claude-ds-usage",
+    "author": "hzs0623",
+    "repoURL": "https://github.com/hzs0623/claude-ds-usage",
+    "description": "统计 Claude Code 调用 DeepSeek 时的 token 用量与费用，支持在终端状态栏常驻显示",
+    "category": "CLI/Terminal",
+    "platforms": [
+      "linux",
+      "macos"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "JSONL Log Parsing",
+      "API Key"
+    ],
+    "features": [
+      "deepseek-token-usage",
+      "cost-tracking",
+      "statusline-display",
+      "session-tracking",
+      "cache-aware-pricing",
+      "multi-terminal-support"
+    ],
+    "builtWithClaude": null,
+    "stars": 1,
+    "lastCommitDate": "2026-12-05T17:21:08Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T19:59:53.740Z"
+  },
+  {
+    "id": "eh-open/statusline",
+    "name": "statusline",
+    "author": "eh-open",
+    "repoURL": "https://github.com/eh-open/statusline",
+    "description": "跨平台的 Claude Code 状态栏脚本，支持动态颜色进度条、Git 状态集成和实时活动显示。 | A cross-platform statusline script for Claude Code, featuring dynamic color progress bars, Git status integration, and real-time activity display.",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "language": "Shell",
+    "authMethod": [
+      "API Key",
+      "Session Cookie"
+    ],
+    "features": [
+      "context-usage-progress-bar",
+      "multi-provider-balance",
+      "git-status-integration",
+      "real-time-activity",
+      "dynamic-color-thresholds",
+      "pr-badge-display",
+      "task-progress-tracking"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-05T16:42:18Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T19:59:53.740Z"
+  },
+  {
+    "id": "tsmarinov/omc-hud-standalone",
+    "name": "omc-hud-standalone",
+    "author": "tsmarinov",
+    "repoURL": "https://github.com/tsmarinov/omc-hud-standalone",
+    "description": "The oh-my-claudecode status line (HUD) for Claude Code, without the plugin. Unofficial; HUD code by Yeachan Heo (MIT), synced from npm releases.",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "vscode"
+    ],
+    "language": "Python",
+    "authMethod": [],
+    "features": [
+      "status-line",
+      "hud",
+      "claude-code-integration"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-05T12:23:06Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T19:59:53.740Z"
+  },
+  {
+    "id": "hraness/vapor",
+    "name": "vapor",
+    "author": "hraness",
+    "repoURL": "https://github.com/hraness/vapor",
+    "description": "Send coding agents a task from your menu bar, and keep working when a subscription hits its limit. The CLI and local service for Claude Code, Codex and Antigravity.",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "multi-account",
+      "subscription-router",
+      "rate-limit-continuation",
+      "usage-display",
+      "account-switching",
+      "session-handoff"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-05T17:25:12Z",
+    "openIssues": 11,
+    "archived": false,
+    "lastFetched": "2026-12-05T19:59:53.740Z"
+  },
+  {
+    "id": "racstan/aiusagedashboard",
+    "name": "aiusagedashboard",
+    "author": "racstan",
+    "repoURL": "https://github.com/racstan/aiusagedashboard",
+    "description": "A colourful local web dashboard and terminal summary of what your AI coding agents cost (Claude Code, Codex, Gemini CLI and more), built on ccusage.",
+    "category": "Web Dashboard",
+    "platforms": [
+      "web"
+    ],
+    "language": "TypeScript",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "multi-agent-support",
+      "cost-tracking",
+      "token-analysis",
+      "sessions-view",
+      "time-series-charts",
+      "terminal-summary",
+      "csv-export",
+      "dark-mode"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-05T17:03:03Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T19:59:53.740Z"
+  },
+  {
+    "id": "superlowburn/usagebar",
+    "name": "usagebar",
+    "author": "superlowburn",
+    "repoURL": "https://github.com/superlowburn/usagebar",
+    "description": "macOS menu bar app showing remaining quota and usage for Claude, Codex, Gemini, MiniMax, and DeepSeek",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "OAuth Token",
+      "Session Cookie",
+      "API Key",
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "multi-provider",
+      "quota-tracking",
+      "token-counting",
+      "cost-estimation",
+      "burn-rate",
+      "menu-bar"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-05T17:41:06Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T19:59:53.740Z"
+  },
+  {
+    "id": "bencode-vn/quota-ai",
+    "name": "quota-ai",
+    "author": "bencode-vn",
+    "repoURL": "https://github.com/bencode-vn/quota-ai",
+    "description": "A tiny macOS menu bar app to watch Claude & Codex (ChatGPT) usage limits at a glance.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "Session Key",
+      "OAuth Token",
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "session-quota-display",
+      "weekly-quota-display",
+      "multi-account",
+      "threshold-alerts",
+      "reset-gifts",
+      "activity-rings",
+      "30-day-heatmap",
+      "status-json-export"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-05T16:43:23Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T19:59:53.740Z"
+  },
+  {
+    "id": "ThePatientLearner/Mac-AIUsageMonitor",
+    "name": "Mac-AIUsageMonitor",
+    "author": "ThePatientLearner",
+    "repoURL": "https://github.com/ThePatientLearner/Mac-AIUsageMonitor",
+    "description": "macOS menu bar app showing how much of your Claude and ChatGPT/Codex usage limits you have left, in one icon. Apple Silicon. Builds with the Command Line Tools, no Xcode.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Browser Cookie Auto-detect",
+      "Session Key"
+    ],
+    "features": [
+      "claude-usage-display",
+      "chatgpt-codex-usage",
+      "rate-limit-tracking",
+      "menu-bar-app",
+      "usage-percentage-alerts",
+      "multi-provider"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-05T15:00:25Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T19:59:53.740Z"
+  },
+  {
+    "id": "prishepofff/hermes-usage-meter",
+    "name": "hermes-usage-meter",
+    "author": "prishepofff",
+    "repoURL": "https://github.com/prishepofff/hermes-usage-meter",
+    "description": "Hermes plugin: subscription limits (Claude/ChatGPT), token usage, API spend in RUB, forecast, alerts and spend guard",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "web"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "Session Key"
+    ],
+    "features": [
+      "token-usage",
+      "cost-tracking",
+      "rate-limits",
+      "spend-alerts",
+      "forecast",
+      "spend-guard",
+      "multi-provider",
+      "session-breakdown"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-05T12:41:20Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T19:59:53.740Z"
+  },
+  {
+    "id": "glebis/claude-statusline",
+    "name": "claude-statusline",
+    "author": "glebis",
+    "repoURL": "https://github.com/glebis/claude-statusline",
+    "description": "Custom statusline for Claude Code CLI with colors, progress bar, and right-aligned token tracking",
+    "category": "Statusline",
+    "platforms": [
+      "web"
+    ],
+    "language": "Shell",
+    "authMethod": [],
+    "features": [
+      "token-tracking",
+      "progress-bar",
+      "context-percentage",
+      "session-cost",
+      "git-integration",
+      "color-coded-alerts"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-05T12:44:57Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-05T19:59:53.740Z"
   }
 ]

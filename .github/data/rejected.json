@@ -3406,5 +3406,23 @@
     "reason": "PRReviewBar is a GitHub PR queue manager that integrates Claude Code as a tool for opening reviews, but does not display, measure, or report Claude usage metrics as a substantial feature—it is fundamentally a PR tracking app, not a Claude usage tracker.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-05T06:25:46.409Z"
+  },
+  {
+    "id": "vtaxiarchis/AgentPing",
+    "reason": "AgentPing is a notification app that alerts you when Claude Code needs attention, but it does not display, measure, or report Claude usage (tokens, cost, rate limits, quotas) as a feature—it only notifies about agent state changes.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-05T19:59:26.587Z"
+  },
+  {
+    "id": "sidharthbhatia/claude-switchboard",
+    "reason": "This is a Claude Code skill and MCP server manager with no usage tracking or measurement features; it only toggles skills on/off, not display Claude usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-05T19:59:29.480Z"
+  },
+  {
+    "id": "tab16360/local-llm-bar",
+    "reason": "While this app monitors local llama.cpp server performance including token speed, it does not track Claude usage, costs, tokens, or quotas—it only monitors local inference resources for a local model server.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-05T19:59:35.770Z"
   }
 ]
