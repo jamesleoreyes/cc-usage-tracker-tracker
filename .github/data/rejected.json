@@ -3460,5 +3460,23 @@
     "reason": "This project tracks OpenCode (not Claude) usage and billing; it does not track Claude/Claude Code usage and therefore does not qualify for the registry.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-06T06:10:51.309Z"
+  },
+  {
+    "id": "kfitzpatrick/claude-toolkit",
+    "reason": "This is a personal Claude Code configuration toolkit providing skills and scripts, not a usage tracker—while it includes a statusline component, the README shows no evidence of displaying, measuring, or reporting Claude usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-06T19:59:09.612Z"
+  },
+  {
+    "id": "vessel-ltd/nyan-team",
+    "reason": "This is a remote control and session orchestrator for Claude Code that monitors and manages sessions across machines and accounts, but does not display, measure, or report Claude usage metrics (tokens, cost, rate limits) as a substantial feature—it focuses on session state, notifications, and approval workflows instead.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-12-06T19:59:13.621Z"
+  },
+  {
+    "id": "haonlabs/agent-rules-switcher",
+    "reason": "This is a configuration manager for Claude Code agent rules, not a usage tracker; it manages team rule application but does not display, measure, or report Claude usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-06T19:59:19.069Z"
   }
 ]
