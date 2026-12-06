@@ -247208,5 +247208,292 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2026-12-05T19:59:53.740Z"
+  },
+  {
+    "id": "valerijaspasojevic/awake",
+    "name": "awake",
+    "author": "valerijaspasojevic",
+    "repoURL": "https://github.com/valerijaspasojevic/awake",
+    "description": "Keeps your Mac awake while your AI agents work, then lets it sleep. Plus agent sessions, a to-do list your agents can add to, Claude usage limits, lid-closed mode and box breathing. Free menu bar app + CLI.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [],
+    "features": [
+      "claude-usage-meter",
+      "agent-sessions",
+      "usage-limits",
+      "keep-awake",
+      "todo-list",
+      "cli-tool"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-05T22:54:41Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-06T06:10:51.309Z"
+  },
+  {
+    "id": "Ad019El/usage-tracker",
+    "name": "usage-tracker",
+    "author": "Ad019El",
+    "repoURL": "https://github.com/Ad019El/usage-tracker",
+    "description": "Usage limits for Claude Code, Codex and Cursor, in your tray. Windows, WSL and Linux. Free and MIT.",
+    "category": "Electron/Desktop",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "session-limits",
+      "weekly-limits",
+      "per-model-tracking",
+      "burn-rate-projection",
+      "multi-account",
+      "cost-breakdown",
+      "agent-readable-json",
+      "windows-wsl-integration"
+    ],
+    "builtWithClaude": null,
+    "stars": 1,
+    "lastCommitDate": "2026-12-06T01:00:59Z",
+    "openIssues": 5,
+    "archived": false,
+    "lastFetched": "2026-12-06T06:10:51.309Z"
+  },
+  {
+    "id": "gp-maeno/claude-code-statusline",
+    "name": "claude-code-statusline",
+    "author": "gp-maeno",
+    "repoURL": "https://github.com/gp-maeno/claude-code-statusline",
+    "description": "Enhanced status line for Claude Code — model, effort, cost, git at a glance 😈",
+    "category": "Claude Code Plugin",
+    "platforms": [],
+    "language": "Shell",
+    "authMethod": [
+      "OAuth Token"
+    ],
+    "features": [
+      "session-cost",
+      "rate-limit-bars",
+      "context-usage",
+      "git-integration",
+      "model-display",
+      "effort-level",
+      "token-overflow-warning"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-06T04:25:23Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-06T06:10:51.309Z"
+  },
+  {
+    "id": "OkanFeNwa/claude-usage-counters",
+    "name": "claude-usage-counters",
+    "author": "OkanFeNwa",
+    "repoURL": "https://github.com/OkanFeNwa/claude-usage-counters",
+    "description": "Claude Code mod: context, weekly and session usage percentages in the status line",
+    "category": "Claude Code Plugin",
+    "platforms": [],
+    "language": "TypeScript",
+    "authMethod": [],
+    "features": [
+      "context-usage-percentage",
+      "weekly-limit-tracking",
+      "session-limit-tracking",
+      "status-line-display",
+      "usage-memory",
+      "multi-language"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-06T05:43:51Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-06T06:10:51.309Z"
+  },
+  {
+    "id": "kraingkrai-k/usage-meter",
+    "name": "usage-meter",
+    "author": "kraingkrai-k",
+    "repoURL": "https://github.com/kraingkrai-k/usage-meter",
+    "description": "Claude Code mod: context, 5-hour and weekly limits, and resets on one compact status line",
+    "category": "Claude Code Plugin",
+    "platforms": [],
+    "language": "TypeScript",
+    "authMethod": [],
+    "features": [
+      "context-window-tracking",
+      "rate-limit-monitoring",
+      "5-hour-limits",
+      "weekly-limits",
+      "reset-countdowns",
+      "status-line-display"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-05T19:59:37Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-06T06:10:51.309Z"
+  },
+  {
+    "id": "enspyrco/claude_code_runner",
+    "name": "claude_code_runner",
+    "author": "enspyrco",
+    "repoURL": "https://github.com/enspyrco/claude_code_runner",
+    "description": "Runs Claude Code (claude -p over stream-json) with nothing added: planted turns in lockstep, typed events, usage and rate limits. Usable outside intersyntactic.",
+    "category": "CLI/Terminal",
+    "platforms": [
+      "macos",
+      "linux",
+      "windows"
+    ],
+    "language": "Unknown",
+    "authMethod": [
+      "API Key"
+    ],
+    "features": [
+      "usage-reporting",
+      "rate-limit-tracking",
+      "typed-events",
+      "stream-json"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-06T04:34:00Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-06T06:10:51.309Z"
+  },
+  {
+    "id": "vaportown/vapor",
+    "name": "vapor",
+    "author": "vaportown",
+    "repoURL": "https://github.com/vaportown/vapor",
+    "description": "Send coding agents a task from your menu bar, and keep working when a subscription hits its limit. The CLI and local service for Claude Code, Codex and Antigravity.",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "multi-account",
+      "subscription-router",
+      "usage-display",
+      "limit-switching",
+      "session-handoff",
+      "rate-limit-detection"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-06T05:59:03Z",
+    "openIssues": 12,
+    "archived": false,
+    "lastFetched": "2026-12-06T06:10:51.309Z"
+  },
+  {
+    "id": "fbbin/agy-hub",
+    "name": "agy-hub",
+    "author": "fbbin",
+    "repoURL": "https://github.com/fbbin/agy-hub",
+    "description": "A claude-hud inspired real-time statusline HUD for Antigravity CLI (agy)",
+    "category": "Statusline",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "language": "TypeScript",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "subscription-countdown",
+      "context-progress",
+      "quota-tracking",
+      "real-time-tools",
+      "subagent-tracking",
+      "git-status",
+      "multi-quota-pools",
+      "configurable-layout"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-06T02:24:51Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-06T06:10:51.309Z"
+  },
+  {
+    "id": "ebrindley/Tokenglass",
+    "name": "Tokenglass",
+    "author": "ebrindley",
+    "repoURL": "https://github.com/ebrindley/Tokenglass",
+    "description": "macOS menu bar app showing Claude, Codex, Antigravity and Cursor plan usage",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Browser Cookie Auto-detect",
+      "Session Key"
+    ],
+    "features": [
+      "multi-provider-tracking",
+      "menu-bar-display",
+      "usage-alerts",
+      "color-coded-warnings"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-06T03:54:58Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-06T06:10:51.309Z"
+  },
+  {
+    "id": "mikecolbert/UIowa-Claude-Meter-for-Windows",
+    "name": "UIowa-Claude-Meter-for-Windows",
+    "author": "mikecolbert",
+    "repoURL": "https://github.com/mikecolbert/UIowa-Claude-Meter-for-Windows",
+    "description": "Claude meter that reads session and weekly usage for University of Iowa Claude Education subscription",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "windows"
+    ],
+    "language": "C#",
+    "authMethod": [
+      "Session Key"
+    ],
+    "features": [
+      "session-limit-tracking",
+      "weekly-limit-tracking",
+      "per-model-limits",
+      "reset-countdown",
+      "always-on-top",
+      "tray-icon",
+      "color-alerts"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-06T02:56:20Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-06T06:10:51.309Z"
   }
 ]

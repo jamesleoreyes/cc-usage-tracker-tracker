@@ -3424,5 +3424,41 @@
     "reason": "While this app monitors local llama.cpp server performance including token speed, it does not track Claude usage, costs, tokens, or quotas—it only monitors local inference resources for a local model server.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-05T19:59:35.770Z"
+  },
+  {
+    "id": "logwright/usagebench",
+    "reason": "usagebench is a conformance-testing and log-auditing tool for usage trackers, not itself a usage tracker; it provides test fixtures and validation for other trackers but does not display or measure Claude usage as a primary feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-06T06:10:12.768Z"
+  },
+  {
+    "id": "flaviomartil/auto-retry",
+    "reason": "auto-retry is a Claude Code mod that handles rate limits and errors by waiting and resuming, but it does not display, measure, or report Claude usage as a feature—it only manages retry logic and connectivity.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-06T06:10:27.674Z"
+  },
+  {
+    "id": "karamage/agent-bar",
+    "reason": "AgentBar is a monitor and controller for Claude Code/Codex sessions, not a usage tracker—it shows running/idle/approval states and terminal switching rather than measuring tokens, costs, or usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-06T06:10:32.844Z"
+  },
+  {
+    "id": "yokonao/cc-jobs",
+    "reason": "This is a job scheduler and task runner for Claude Code background jobs, not a tracker of Claude usage metrics; it manages execution and logging of jobs but does not display, measure, or report Claude token/cost/quota usage.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-06T06:10:35.133Z"
+  },
+  {
+    "id": "hemanthpathath/claude-disk-cleanup",
+    "reason": "This is a disk cleanup utility for macOS that happens to clean up Claude-related artifacts, but does not display, measure, or report Claude usage as a substantial feature—it only manages storage left behind by Claude Code.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-06T06:10:38.523Z"
+  },
+  {
+    "id": "lenucksi/opencode-usage-pace",
+    "reason": "This project tracks OpenCode (not Claude) usage and billing; it does not track Claude/Claude Code usage and therefore does not qualify for the registry.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-06T06:10:51.309Z"
   }
 ]
