@@ -101224,7 +101224,7 @@
     "lastCommitDate": "2026-07-09T18:19:43Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:25.953Z"
+    "lastFetched": "2026-12-06T22:40:53.959Z"
   },
   {
     "id": "hendrickmelo/claudewatch",
@@ -101438,7 +101438,7 @@
     "lastCommitDate": "2026-07-11T21:52:31Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:27.650Z",
+    "lastFetched": "2026-12-06T22:40:55.907Z",
     "latestRelease": "v1.0.0"
   },
   {
@@ -101468,7 +101468,7 @@
     "lastCommitDate": "2026-07-15T01:34:42Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:27.103Z",
+    "lastFetched": "2026-12-06T22:40:55.236Z",
     "latestRelease": "v1.7.0"
   },
   {
@@ -101499,7 +101499,7 @@
     "lastCommitDate": "2026-11-18T13:57:13Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:26.554Z"
+    "lastFetched": "2026-12-06T22:40:54.610Z"
   },
   {
     "id": "bugITwhisperer/Claude-Code-CLI-statusline",
@@ -101532,7 +101532,7 @@
     "lastCommitDate": "2026-07-08T22:12:07Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:28.773Z"
+    "lastFetched": "2026-12-06T22:40:57.430Z"
   },
   {
     "id": "Scorpio3310/claude-code-usage-statusline",
@@ -101562,16 +101562,17 @@
     ],
     "builtWithClaude": null,
     "stars": 4,
-    "lastCommitDate": "2026-10-30T16:19:30Z",
+    "lastCommitDate": "2026-12-04T23:26:34Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:29.936Z"
+    "lastFetched": "2026-12-06T22:40:58.651Z",
+    "latestRelease": "v1.0.5"
   },
   {
-    "id": "F-e-u-e-r/ai-pet-usage",
+    "id": "S-E-C-C/ai-pet-usage",
     "name": "ai-pet-usage",
-    "author": "F-e-u-e-r",
-    "repoURL": "https://github.com/F-e-u-e-r/ai-pet-usage",
+    "author": "S-E-C-C",
+    "repoURL": "https://github.com/S-E-C-C/ai-pet-usage",
     "description": "🐾 A macOS desktop pet that reacts to your AI usage — quota, token burn rate, cost, and work rhythm. Local-first SwiftUI menu-bar app with Codex & Claude Code adapters.",
     "category": "macOS Native",
     "platforms": [
@@ -101593,10 +101594,10 @@
     ],
     "builtWithClaude": true,
     "stars": 3,
-    "lastCommitDate": "2026-11-23T08:21:18Z",
-    "openIssues": 17,
+    "lastCommitDate": "2026-12-06T08:19:43Z",
+    "openIssues": 14,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:28.188Z"
+    "lastFetched": "2026-12-06T22:40:56.880Z"
   },
   {
     "id": "GipsyDanger-dev/TokenPulse",
@@ -101628,7 +101629,7 @@
     "lastCommitDate": "2026-07-10T01:20:37Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:29.418Z"
+    "lastFetched": "2026-12-06T22:40:58.076Z"
   },
   {
     "id": "microcross/claude-usage-bar",
@@ -101657,7 +101658,7 @@
     "lastCommitDate": "2026-10-07T00:15:32Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:30.565Z",
+    "lastFetched": "2026-12-06T22:40:59.296Z",
     "latestRelease": "v1.1.0"
   },
   {
@@ -101689,7 +101690,7 @@
     "lastCommitDate": "2026-11-25T10:33:55Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:31.774Z",
+    "lastFetched": "2026-12-06T22:41:00.540Z",
     "latestRelease": "v0.1.46"
   },
   {
@@ -101720,7 +101721,7 @@
     "lastCommitDate": "2026-08-10T05:11:54Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:31.111Z"
+    "lastFetched": "2026-12-06T22:40:59.897Z"
   },
   {
     "id": "tewfikz/usagedeck",
@@ -101752,7 +101753,7 @@
     "lastCommitDate": "2026-07-09T07:05:20Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:34.104Z"
+    "lastFetched": "2026-12-06T22:41:01.113Z"
   },
   {
     "id": "heyuehuan/dashboard-for-claude-code",
@@ -101781,10 +101782,10 @@
     ],
     "builtWithClaude": true,
     "stars": 6,
-    "lastCommitDate": "2026-11-19T16:08:40Z",
-    "openIssues": 4,
+    "lastCommitDate": "2026-12-03T16:04:38Z",
+    "openIssues": 6,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:34.637Z"
+    "lastFetched": "2026-12-06T22:41:01.694Z"
   },
   {
     "id": "LokiQ0713/cc-statusline-tui",
@@ -101816,7 +101817,7 @@
     "lastCommitDate": "2026-07-24T05:09:40Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:35.271Z",
+    "lastFetched": "2026-12-06T22:41:02.326Z",
     "latestRelease": "v4.2.4"
   },
   {
@@ -101848,7 +101849,7 @@
     "lastCommitDate": "2026-09-28T17:28:16Z",
     "openIssues": 4,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:35.741Z",
+    "lastFetched": "2026-12-06T22:41:02.962Z",
     "latestRelease": "v1.4.0"
   },
   {
@@ -101881,7 +101882,7 @@
     "lastCommitDate": "2026-07-09T08:08:17Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:36.258Z"
+    "lastFetched": "2026-12-06T22:41:03.637Z"
   },
   {
     "id": "pattarapongsinpat/claudeochestrate",
@@ -101908,7 +101909,7 @@
     "lastCommitDate": "2026-08-07T12:55:22Z",
     "openIssues": 0,
     "archived": true,
-    "lastFetched": "2026-11-26T00:03:41.593Z"
+    "lastFetched": "2026-12-06T22:41:10.383Z"
   },
   {
     "id": "theglove44/usage-menubar",
@@ -101935,10 +101936,10 @@
     ],
     "builtWithClaude": true,
     "stars": 0,
-    "lastCommitDate": "2026-11-08T07:26:09Z",
+    "lastCommitDate": "2026-12-06T17:13:36Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:45.420Z"
+    "lastFetched": "2026-12-06T22:41:14.642Z"
   },
   {
     "id": "gceico/claude-make-it-rain",
@@ -101970,7 +101971,7 @@
     "lastCommitDate": "2026-10-15T01:23:41Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:45.999Z",
+    "lastFetched": "2026-12-06T22:41:15.237Z",
     "latestRelease": "v1.0.15"
   },
   {
@@ -101999,7 +102000,7 @@
     "lastCommitDate": "2026-07-23T01:52:01Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:47.215Z"
+    "lastFetched": "2026-12-06T22:41:16.537Z"
   },
   {
     "id": "andrewmatsa/esp32-token-tracker",
@@ -102031,7 +102032,7 @@
     "lastCommitDate": "2026-07-08T07:56:25Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:46.582Z"
+    "lastFetched": "2026-12-06T22:41:15.876Z"
   },
   {
     "id": "maurits2905/claude-usage-monitor",
@@ -102063,7 +102064,7 @@
     "lastCommitDate": "2026-07-20T09:35:05Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:47.793Z",
+    "lastFetched": "2026-12-06T22:41:17.221Z",
     "latestRelease": "v0.2.1"
   },
   {
@@ -102087,7 +102088,7 @@
     "lastCommitDate": "2026-07-18T21:12:51Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:48.401Z"
+    "lastFetched": "2026-12-06T22:41:17.821Z"
   },
   {
     "id": "0xminion/hermes-stick-buddy",
@@ -102117,7 +102118,7 @@
     "lastCommitDate": "2026-07-09T15:17:43Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:49.512Z"
+    "lastFetched": "2026-12-06T22:41:19.137Z"
   },
   {
     "id": "henrikekblad/codelight",
@@ -102146,12 +102147,12 @@
       "status-display"
     ],
     "builtWithClaude": null,
-    "stars": 73,
-    "lastCommitDate": "2026-11-24T23:22:46Z",
+    "stars": 76,
+    "lastCommitDate": "2026-12-06T08:16:21Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:49.039Z",
-    "latestRelease": "v1.8.6"
+    "lastFetched": "2026-12-06T22:41:18.433Z",
+    "latestRelease": "v1.8.7"
   },
   {
     "id": "ArtemX9/llms_monitor_be",
@@ -102182,7 +102183,7 @@
     "lastCommitDate": "2026-07-23T10:40:16Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:50.694Z",
+    "lastFetched": "2026-12-06T22:41:20.348Z",
     "latestRelease": "v1.0.0"
   },
   {
@@ -102216,7 +102217,7 @@
     "lastCommitDate": "2026-07-14T06:01:49Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:50.106Z"
+    "lastFetched": "2026-12-06T22:41:19.744Z"
   },
   {
     "id": "bitlogicsolutions/cc-usage-bar",
@@ -102247,7 +102248,7 @@
     "lastCommitDate": "2026-07-13T19:54:20Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:51.821Z"
+    "lastFetched": "2026-12-06T22:41:21.727Z"
   },
   {
     "id": "ElyOgl/claude-token-widget",
@@ -102280,7 +102281,7 @@
     "lastCommitDate": "2026-07-10T01:07:46Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:51.187Z"
+    "lastFetched": "2026-12-06T22:41:21.073Z"
   },
   {
     "id": "okize/statusline",
@@ -102307,7 +102308,7 @@
     "lastCommitDate": "2026-11-18T16:13:21Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:52.435Z"
+    "lastFetched": "2026-12-06T22:41:22.333Z"
   },
   {
     "id": "FurkanDGN/claude-statusline",
@@ -102334,7 +102335,7 @@
     "lastCommitDate": "2026-07-09T14:39:51Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:52.957Z"
+    "lastFetched": "2026-12-06T22:41:22.969Z"
   },
   {
     "id": "cytrynan/claudecodeCLI_usageamount",
@@ -102368,7 +102369,7 @@
     "lastCommitDate": "2026-07-26T13:35:53Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:53.561Z"
+    "lastFetched": "2026-12-06T22:41:23.537Z"
   },
   {
     "id": "T0mSIlver/claude-fable-usage",
@@ -102396,7 +102397,7 @@
     "lastCommitDate": "2026-07-12T20:06:26Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:54.130Z"
+    "lastFetched": "2026-12-06T22:41:24.170Z"
   },
   {
     "id": "TheBikramLama/claude-status-bar",
@@ -102423,7 +102424,7 @@
     "lastCommitDate": "2026-07-13T18:52:37Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:54.688Z"
+    "lastFetched": "2026-12-06T22:41:24.841Z"
   },
   {
     "id": "more-io/claude-multipane",
@@ -102446,10 +102447,10 @@
     ],
     "builtWithClaude": true,
     "stars": 0,
-    "lastCommitDate": "2026-10-14T18:05:50Z",
+    "lastCommitDate": "2026-11-27T17:32:13Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:55.922Z"
+    "lastFetched": "2026-12-06T22:41:26.121Z"
   },
   {
     "id": "rtrod/claude-auto-continue",
@@ -102474,7 +102475,7 @@
     "lastCommitDate": "2026-07-10T23:18:57Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:55.265Z"
+    "lastFetched": "2026-12-06T22:41:25.466Z"
   },
   {
     "id": "axis-xux/tokenhub",
@@ -102504,7 +102505,7 @@
     "lastCommitDate": "2026-11-16T15:50:00Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:56.549Z"
+    "lastFetched": "2026-12-06T22:41:26.751Z"
   },
   {
     "id": "kendrick-na/tokenjuice",
@@ -102534,7 +102535,7 @@
     "lastCommitDate": "2026-10-22T16:24:48Z",
     "openIssues": 6,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:57.212Z",
+    "lastFetched": "2026-12-06T22:41:27.333Z",
     "latestRelease": "v1.2.2"
   },
   {
@@ -102562,7 +102563,7 @@
     "lastCommitDate": "2026-07-20T04:20:27Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:57.751Z"
+    "lastFetched": "2026-12-06T22:41:27.942Z"
   },
   {
     "id": "handwriting-vandal/ClaudeSessionBar",
@@ -102592,7 +102593,7 @@
     "lastCommitDate": "2026-07-09T19:24:58Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:58.854Z",
+    "lastFetched": "2026-12-06T22:41:29.133Z",
     "latestRelease": "v1.0.0"
   },
   {
@@ -102623,7 +102624,7 @@
     "lastCommitDate": "2026-09-23T14:32:00Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:58.363Z",
+    "lastFetched": "2026-12-06T22:41:28.515Z",
     "latestRelease": "v0.1.0"
   },
   {
@@ -102647,7 +102648,7 @@
     "lastCommitDate": "2026-09-04T01:32:12Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:59.413Z"
+    "lastFetched": "2026-12-06T22:41:29.763Z"
   },
   {
     "id": "spezzuti/burnrate-widget",
@@ -102682,7 +102683,7 @@
     "lastCommitDate": "2026-07-13T01:06:29Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:00.500Z",
+    "lastFetched": "2026-12-06T22:41:31.057Z",
     "latestRelease": "v1.1.2"
   },
   {
@@ -102714,7 +102715,7 @@
     "lastCommitDate": "2026-07-28T02:02:24Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:59.951Z"
+    "lastFetched": "2026-12-06T22:41:30.467Z"
   },
   {
     "id": "Rabulist/claude-usage-bar",
@@ -102743,7 +102744,7 @@
     "lastCommitDate": "2026-07-09T15:50:39Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:07.675Z"
+    "lastFetched": "2026-12-06T22:41:38.396Z"
   },
   {
     "id": "paarth-r/claudemaxxing",
@@ -102775,10 +102776,10 @@
     ],
     "builtWithClaude": null,
     "stars": 1,
-    "lastCommitDate": "2026-07-14T22:12:13Z",
+    "lastCommitDate": "2026-12-06T20:40:52Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:08.260Z"
+    "lastFetched": "2026-12-06T22:41:39.030Z"
   },
   {
     "id": "avtrubchyk/claude-code-cost-widget",
@@ -102808,7 +102809,7 @@
     "lastCommitDate": "2026-07-09T17:17:14Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:08.817Z"
+    "lastFetched": "2026-12-06T22:41:39.706Z"
   },
   {
     "id": "escoffier-labs/usage-tracker",
@@ -102836,10 +102837,10 @@
     ],
     "builtWithClaude": null,
     "stars": 3,
-    "lastCommitDate": "2026-11-19T02:57:57Z",
+    "lastCommitDate": "2026-11-27T22:33:54Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:09.946Z",
+    "lastFetched": "2026-12-06T22:41:40.892Z",
     "latestRelease": "v0.1.0"
   },
   {
@@ -102869,7 +102870,7 @@
     "lastCommitDate": "2026-08-25T13:23:28Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:10.482Z",
+    "lastFetched": "2026-12-06T22:41:41.495Z",
     "latestRelease": "v1.1.0"
   },
   {
@@ -102901,7 +102902,7 @@
     "lastCommitDate": "2026-07-09T18:06:04Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:09.318Z"
+    "lastFetched": "2026-12-06T22:41:40.286Z"
   },
   {
     "id": "jmbost20/claude-code-statusline",
@@ -102931,7 +102932,7 @@
     "lastCommitDate": "2026-07-09T16:18:21Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:11.094Z"
+    "lastFetched": "2026-12-06T22:41:42.113Z"
   },
   {
     "id": "neilkpatel/baton",
@@ -102962,7 +102963,7 @@
     "lastCommitDate": "2026-07-13T02:27:12Z",
     "openIssues": 0,
     "archived": true,
-    "lastFetched": "2026-11-26T00:04:22.256Z",
+    "lastFetched": "2026-12-06T22:41:53.978Z",
     "latestRelease": "v1.0.0"
   },
   {
@@ -102992,7 +102993,7 @@
     "lastCommitDate": "2026-07-16T11:10:04Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:22.490Z"
+    "lastFetched": "2026-12-06T22:41:54.275Z"
   },
   {
     "id": "JeremyLamm/claude-tracker-policy",
@@ -103012,7 +103013,7 @@
     "lastCommitDate": "2026-07-10T00:33:51Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:23.071Z"
+    "lastFetched": "2026-12-06T22:41:54.962Z"
   },
   {
     "id": "korakod-dev/claude-usage-monitor",
@@ -103045,7 +103046,7 @@
     "lastCommitDate": "2026-07-09T23:42:15Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:23.724Z"
+    "lastFetched": "2026-12-06T22:41:55.586Z"
   },
   {
     "id": "andrew-tawfeek/claude-usage-widget",
@@ -103075,7 +103076,7 @@
     "lastCommitDate": "2026-08-31T04:10:04Z",
     "openIssues": 0,
     "archived": true,
-    "lastFetched": "2026-11-26T00:04:24.272Z"
+    "lastFetched": "2026-12-06T22:41:56.135Z"
   },
   {
     "id": "andal1bttu/Claude-Usage-App-for-PC",
@@ -103104,7 +103105,7 @@
     "lastCommitDate": "2026-10-11T17:09:39Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:39.403Z",
+    "lastFetched": "2026-12-06T22:42:11.499Z",
     "latestRelease": "v0.2.0"
   },
   {
@@ -103132,7 +103133,7 @@
     "lastCommitDate": "2026-07-10T02:50:59Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:38.856Z"
+    "lastFetched": "2026-12-06T22:42:10.904Z"
   },
   {
     "id": "Theyisuskill/ai-token-monitor",
@@ -103162,10 +103163,10 @@
     ],
     "builtWithClaude": true,
     "stars": 2,
-    "lastCommitDate": "2026-10-20T02:40:56Z",
+    "lastCommitDate": "2026-12-05T23:18:17Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:24.591Z",
+    "lastFetched": "2026-12-06T22:41:56.447Z",
     "latestRelease": "v0.4.0"
   },
   {
@@ -103197,7 +103198,7 @@
     "lastCommitDate": "2026-07-10T14:13:26Z",
     "openIssues": 3,
     "archived": true,
-    "lastFetched": "2026-11-26T00:04:39.796Z"
+    "lastFetched": "2026-12-06T22:42:11.989Z"
   },
   {
     "id": "wilsonneto-swe/cc-utils",
@@ -103222,7 +103223,7 @@
     "lastCommitDate": "2026-08-09T19:05:24Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:40.164Z"
+    "lastFetched": "2026-12-06T22:42:12.435Z"
   },
   {
     "id": "alloben812/claude-statusline-limits",
@@ -103253,7 +103254,7 @@
     "lastCommitDate": "2026-09-24T09:25:48Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:40.783Z"
+    "lastFetched": "2026-12-06T22:42:13.111Z"
   },
   {
     "id": "RheaPatel/ContinuousAI",
@@ -103280,7 +103281,7 @@
     "lastCommitDate": "2026-07-10T02:35:59Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:41.357Z"
+    "lastFetched": "2026-12-06T22:42:13.749Z"
   },
   {
     "id": "dmiracle/claude-monitor",
@@ -103304,7 +103305,7 @@
     "lastCommitDate": "2026-07-10T03:14:07Z",
     "openIssues": 2,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:42.472Z"
+    "lastFetched": "2026-12-06T22:42:15.131Z"
   },
   {
     "id": "zoeymakes/token-ghost",
@@ -103335,7 +103336,7 @@
     "lastCommitDate": "2026-07-10T14:37:18Z",
     "openIssues": 2,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:10.981Z",
+    "lastFetched": "2026-12-06T22:42:45.650Z",
     "latestRelease": "v1.0.0"
   },
   {
@@ -103368,7 +103369,7 @@
     "lastCommitDate": "2026-10-14T06:49:18Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:41.988Z",
+    "lastFetched": "2026-12-06T22:42:14.428Z",
     "latestRelease": "v1.0.0"
   },
   {
@@ -103391,7 +103392,7 @@
     "lastCommitDate": "2026-07-13T02:59:21Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:10.432Z"
+    "lastFetched": "2026-12-06T22:42:45.086Z"
   },
   {
     "id": "deva0x/claude-usage-widget",
@@ -103421,7 +103422,7 @@
     "lastCommitDate": "2026-07-10T05:44:43Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:09.831Z"
+    "lastFetched": "2026-12-06T22:42:44.494Z"
   },
   {
     "id": "lig-sei-akihiro/claude-usage-bar",
@@ -103445,7 +103446,7 @@
     "lastCommitDate": "2026-10-23T07:41:40Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:11.582Z",
+    "lastFetched": "2026-12-06T22:42:46.290Z",
     "latestRelease": "v0.6.3"
   },
   {
@@ -103477,7 +103478,7 @@
     "lastCommitDate": "2026-07-10T16:19:17Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:13.151Z",
+    "lastFetched": "2026-12-06T22:42:47.524Z",
     "latestRelease": "v1.1"
   },
   {
@@ -103507,7 +103508,7 @@
     "lastCommitDate": "2026-09-17T08:48:46Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:12.352Z"
+    "lastFetched": "2026-12-06T22:42:46.894Z"
   },
   {
     "id": "sergekruf/claude-statusline",
@@ -103535,7 +103536,7 @@
     "lastCommitDate": "2026-07-13T18:14:42Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:13.687Z"
+    "lastFetched": "2026-12-06T22:42:48.164Z"
   },
   {
     "id": "LLL-toolkit/codex-usage-statusline",
@@ -103562,7 +103563,7 @@
     "lastCommitDate": "2026-07-10T13:11:39Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:14.902Z",
+    "lastFetched": "2026-12-06T22:42:49.423Z",
     "latestRelease": "v0.3.0"
   },
   {
@@ -103594,7 +103595,7 @@
     "lastCommitDate": "2026-09-09T18:13:51Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:14.254Z"
+    "lastFetched": "2026-12-06T22:42:48.794Z"
   },
   {
     "id": "SKGoC-CLI/claude-meter-for-windows",
@@ -103625,7 +103626,7 @@
     "lastCommitDate": "2026-11-08T02:08:19Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:15.504Z",
+    "lastFetched": "2026-12-06T22:42:50.060Z",
     "latestRelease": "v1.14.1"
   },
   {
@@ -103655,7 +103656,7 @@
     "lastCommitDate": "2026-07-10T13:04:50Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:16.121Z",
+    "lastFetched": "2026-12-06T22:42:50.744Z",
     "latestRelease": "v1.0.0"
   },
   {
@@ -103687,7 +103688,7 @@
     "lastCommitDate": "2026-07-11T14:36:34Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:16.758Z"
+    "lastFetched": "2026-12-06T22:42:51.351Z"
   },
   {
     "id": "ramonloganjr/c-pulse",
@@ -103718,7 +103719,7 @@
     "lastCommitDate": "2026-07-13T06:34:57Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:17.397Z"
+    "lastFetched": "2026-12-06T22:42:51.922Z"
   },
   {
     "id": "Softween/claude-session-monitor",
@@ -103747,10 +103748,10 @@
     ],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-11-25T23:41:43Z",
-    "openIssues": 2,
+    "lastCommitDate": "2026-12-05T06:55:31Z",
+    "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:18.010Z"
+    "lastFetched": "2026-12-06T22:42:52.533Z"
   },
   {
     "id": "errhythm/ccswap",
@@ -103777,12 +103778,12 @@
       "per-model-limits"
     ],
     "builtWithClaude": true,
-    "stars": 69,
-    "lastCommitDate": "2026-11-25T09:36:41Z",
-    "openIssues": 1,
+    "stars": 99,
+    "lastCommitDate": "2026-12-06T15:22:48Z",
+    "openIssues": 2,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:18.596Z",
-    "latestRelease": "v1.0.1"
+    "lastFetched": "2026-12-06T22:42:53.121Z",
+    "latestRelease": "v1.5.0"
   },
   {
     "id": "Coder-Wjt/CCUsagesMonitor",
@@ -103815,7 +103816,7 @@
     "lastCommitDate": "2026-07-15T08:14:33Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:19.195Z"
+    "lastFetched": "2026-12-06T22:42:53.743Z"
   },
   {
     "id": "PanithanNanti/claude-usage-widget",
@@ -103845,7 +103846,7 @@
     "lastCommitDate": "2026-11-16T09:38:59Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:20.755Z"
+    "lastFetched": "2026-12-06T22:42:55.595Z"
   },
   {
     "id": "BaderHAlnefaie/claude-usage",
@@ -103877,7 +103878,7 @@
     "lastCommitDate": "2026-07-10T22:50:01Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:20.264Z",
+    "lastFetched": "2026-12-06T22:42:54.993Z",
     "latestRelease": "v0.4.0"
   },
   {
@@ -103908,7 +103909,7 @@
     "lastCommitDate": "2026-07-13T18:29:48Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:19.761Z",
+    "lastFetched": "2026-12-06T22:42:54.357Z",
     "latestRelease": "v0.2.0"
   },
   {
@@ -103939,7 +103940,7 @@
     "lastCommitDate": "2026-09-27T01:21:48Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:21.403Z"
+    "lastFetched": "2026-12-06T22:42:56.187Z"
   },
   {
     "id": "milesmaroney/codepet",
@@ -103964,7 +103965,7 @@
     "lastCommitDate": "2026-07-10T18:53:50Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:21.970Z"
+    "lastFetched": "2026-12-06T22:42:56.926Z"
   },
   {
     "id": "jcarlin/cc-statusline",
@@ -103991,7 +103992,7 @@
     "lastCommitDate": "2026-07-10T15:54:26Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:22.495Z"
+    "lastFetched": "2026-12-06T22:42:57.554Z"
   },
   {
     "id": "Zaikin-Software-Solutions/claude-statusline",
@@ -104019,7 +104020,7 @@
     "lastCommitDate": "2026-07-10T14:58:16Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:23.181Z"
+    "lastFetched": "2026-12-06T22:42:58.197Z"
   },
   {
     "id": "francejas/claude-cli-status-bar",
@@ -104048,7 +104049,7 @@
     "lastCommitDate": "2026-07-10T15:59:35Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:24.292Z"
+    "lastFetched": "2026-12-06T22:42:59.408Z"
   },
   {
     "id": "shrivara/token-bar",
@@ -104078,11 +104079,11 @@
     ],
     "builtWithClaude": null,
     "stars": 5,
-    "lastCommitDate": "2026-11-25T19:19:48Z",
+    "lastCommitDate": "2026-11-30T22:39:20Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:23.772Z",
-    "latestRelease": "v0.8.134"
+    "lastFetched": "2026-12-06T22:42:58.774Z",
+    "latestRelease": "v0.8.139"
   },
   {
     "id": "Wregret/claude-usage-tracker",
@@ -104114,7 +104115,7 @@
     "lastCommitDate": "2026-07-11T02:34:24Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:24.827Z"
+    "lastFetched": "2026-12-06T22:43:00.032Z"
   },
   {
     "id": "aboutanna/claude-usage-widget",
@@ -104144,7 +104145,7 @@
     "lastCommitDate": "2026-07-21T00:44:13Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:25.982Z",
+    "lastFetched": "2026-12-06T22:43:01.295Z",
     "latestRelease": "v3.3"
   },
   {
@@ -104179,7 +104180,7 @@
     "lastCommitDate": "2026-08-02T21:55:01Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:27.036Z",
+    "lastFetched": "2026-12-06T22:43:02.559Z",
     "latestRelease": "v1.2.1"
   },
   {
@@ -104211,7 +104212,7 @@
     "lastCommitDate": "2026-07-17T14:55:11Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:25.420Z"
+    "lastFetched": "2026-12-06T22:43:00.653Z"
   },
   {
     "id": "Script-hpp/usagemon",
@@ -104241,10 +104242,10 @@
     ],
     "builtWithClaude": true,
     "stars": 3,
-    "lastCommitDate": "2026-09-21T17:31:56Z",
+    "lastCommitDate": "2026-12-06T11:39:39Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:26.495Z"
+    "lastFetched": "2026-12-06T22:43:01.960Z"
   },
   {
     "id": "Abd-K/claudius-claude-code-usage",
@@ -104277,7 +104278,7 @@
     "lastCommitDate": "2026-10-13T06:39:45Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:27.605Z",
+    "lastFetched": "2026-12-06T22:43:03.127Z",
     "latestRelease": "v1.1.2"
   },
   {
@@ -104309,10 +104310,10 @@
     ],
     "builtWithClaude": true,
     "stars": 1,
-    "lastCommitDate": "2026-07-30T06:05:25Z",
+    "lastCommitDate": "2026-12-03T22:44:33Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:28.129Z",
+    "lastFetched": "2026-12-06T22:43:03.720Z",
     "latestRelease": "v1.11.1"
   },
   {
@@ -104344,7 +104345,7 @@
     "lastCommitDate": "2026-07-24T19:07:13Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:29.200Z",
+    "lastFetched": "2026-12-06T22:43:04.896Z",
     "latestRelease": "v1.0.0"
   },
   {
@@ -104374,7 +104375,7 @@
     "lastCommitDate": "2026-07-11T19:52:21Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:28.641Z",
+    "lastFetched": "2026-12-06T22:43:04.313Z",
     "latestRelease": "v0.5.0"
   },
   {
@@ -104404,7 +104405,7 @@
     "lastCommitDate": "2026-07-11T00:32:29Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:29.715Z",
+    "lastFetched": "2026-12-06T22:43:05.528Z",
     "latestRelease": "v1.2.0"
   },
   {
@@ -104435,7 +104436,7 @@
     "lastCommitDate": "2026-07-13T04:05:44Z",
     "openIssues": 0,
     "archived": true,
-    "lastFetched": "2026-11-26T13:38:53.209Z",
+    "lastFetched": "2026-12-06T22:43:36.918Z",
     "latestRelease": "v1.0"
   },
   {
@@ -104469,7 +104470,7 @@
     "lastCommitDate": "2026-07-11T15:02:56Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:38:52.783Z",
+    "lastFetched": "2026-12-06T22:43:36.405Z",
     "latestRelease": "v0.3.0"
   },
   {
@@ -104501,7 +104502,7 @@
     "lastCommitDate": "2026-07-15T11:15:27Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:38:53.501Z",
+    "lastFetched": "2026-12-06T22:43:37.314Z",
     "latestRelease": "v1.2.0"
   },
   {
@@ -104528,7 +104529,7 @@
     "lastCommitDate": "2026-07-14T10:02:48Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:38:54.015Z",
+    "lastFetched": "2026-12-06T22:43:37.991Z",
     "latestRelease": "v0.1.0"
   },
   {
@@ -104561,7 +104562,7 @@
     "lastCommitDate": "2026-07-11T04:28:03Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:38:55.361Z"
+    "lastFetched": "2026-12-06T22:43:39.426Z"
   },
   {
     "id": "morsechimwai/claude-status-line",
@@ -104592,7 +104593,7 @@
     "lastCommitDate": "2026-07-12T15:54:33Z",
     "openIssues": 0,
     "archived": true,
-    "lastFetched": "2026-11-26T13:38:54.403Z",
+    "lastFetched": "2026-12-06T22:43:38.533Z",
     "latestRelease": "v0.6.0"
   },
   {
@@ -104625,7 +104626,7 @@
     "lastCommitDate": "2026-07-26T14:00:32Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:38:54.721Z"
+    "lastFetched": "2026-12-06T22:43:38.830Z"
   },
   {
     "id": "prathameshkadam130404/claude-governor",
@@ -104655,7 +104656,7 @@
     "lastCommitDate": "2026-07-11T09:23:30Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T13:38:55.992Z",
+    "lastFetched": "2026-12-06T22:43:40.039Z",
     "latestRelease": "v1.0-beta"
   },
   {
@@ -104682,7 +104683,7 @@
     "lastCommitDate": "2026-07-11T05:25:40Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:38:56.561Z"
+    "lastFetched": "2026-12-06T22:43:40.710Z"
   },
   {
     "id": "victorstein/claude-code-usage-statusline",
@@ -104714,7 +104715,7 @@
     "lastCommitDate": "2026-10-29T22:08:42Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:38:59.014Z",
+    "lastFetched": "2026-12-06T22:43:43.121Z",
     "latestRelease": "v0.1.0"
   },
   {
@@ -104741,7 +104742,7 @@
     "lastCommitDate": "2026-07-11T04:01:16Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:38:59.729Z"
+    "lastFetched": "2026-12-06T22:43:44.083Z"
   },
   {
     "id": "mohanadbarakattt/claude-hq",
@@ -104774,7 +104775,7 @@
     "lastCommitDate": "2026-07-11T09:42:23Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:38:57.203Z"
+    "lastFetched": "2026-12-06T22:43:41.369Z"
   },
   {
     "id": "ksmaster03/claude-usage-tray",
@@ -104803,7 +104804,7 @@
     "lastCommitDate": "2026-07-11T09:54:13Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:38:57.814Z",
+    "lastFetched": "2026-12-06T22:43:41.969Z",
     "latestRelease": "v0.1.0"
   },
   {
@@ -104834,7 +104835,7 @@
     "lastCommitDate": "2026-07-11T11:31:29Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:38:58.381Z"
+    "lastFetched": "2026-12-06T22:43:42.587Z"
   },
   {
     "id": "myuto2490/claude-usage-dashboard",
@@ -104866,7 +104867,7 @@
     "lastCommitDate": "2026-07-13T00:23:28Z",
     "openIssues": 0,
     "archived": true,
-    "lastFetched": "2026-11-26T13:38:59.410Z",
+    "lastFetched": "2026-12-06T22:43:43.657Z",
     "latestRelease": "v1.1.1"
   },
   {
@@ -104890,7 +104891,7 @@
     "lastCommitDate": "2026-08-14T12:28:50Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:00.306Z",
+    "lastFetched": "2026-12-06T22:43:44.749Z",
     "latestRelease": "v0.4.0"
   },
   {
@@ -104923,7 +104924,7 @@
     "lastCommitDate": "2026-07-27T08:07:46Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:00.839Z",
+    "lastFetched": "2026-12-06T22:43:45.339Z",
     "latestRelease": "v1.3.0"
   },
   {
@@ -104954,7 +104955,7 @@
     "lastCommitDate": "2026-10-21T14:44:44Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:08.263Z",
+    "lastFetched": "2026-12-06T22:43:52.776Z",
     "latestRelease": "v1.1.0"
   },
   {
@@ -104989,7 +104990,7 @@
     "lastCommitDate": "2026-07-21T23:22:42Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:06.074Z"
+    "lastFetched": "2026-12-06T22:43:50.852Z"
   },
   {
     "id": "rashedInt32/claude-sessions.nvim",
@@ -105018,7 +105019,7 @@
     "lastCommitDate": "2026-08-13T08:34:04Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:07.007Z"
+    "lastFetched": "2026-12-06T22:43:51.481Z"
   },
   {
     "id": "wander-dao/wander",
@@ -105048,7 +105049,7 @@
     "lastCommitDate": "2026-09-30T09:06:04Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:08.833Z",
+    "lastFetched": "2026-12-06T22:43:53.456Z",
     "latestRelease": "v0.1.13"
   },
   {
@@ -105078,10 +105079,10 @@
     ],
     "builtWithClaude": true,
     "stars": 7,
-    "lastCommitDate": "2026-07-12T10:55:51Z",
+    "lastCommitDate": "2026-11-26T20:00:12Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:07.586Z"
+    "lastFetched": "2026-12-06T22:43:52.117Z"
   },
   {
     "id": "brucechou1983/claude-code-usage",
@@ -105111,7 +105112,7 @@
     "lastCommitDate": "2026-07-15T18:10:58Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:09.338Z",
+    "lastFetched": "2026-12-06T22:43:54.192Z",
     "latestRelease": "v0.3.1"
   },
   {
@@ -105143,7 +105144,7 @@
     "lastCommitDate": "2026-07-19T08:24:34Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:09.895Z",
+    "lastFetched": "2026-12-06T22:43:54.850Z",
     "latestRelease": "v1.4.2"
   },
   {
@@ -105175,7 +105176,7 @@
     "lastCommitDate": "2026-10-19T01:41:01Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:14.329Z",
+    "lastFetched": "2026-12-06T22:43:59.709Z",
     "latestRelease": "v1.12.1"
   },
   {
@@ -105206,7 +105207,7 @@
     "lastCommitDate": "2026-11-12T11:06:41Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:15.371Z",
+    "lastFetched": "2026-12-06T22:44:00.910Z",
     "latestRelease": "v1.3"
   },
   {
@@ -105237,7 +105238,7 @@
     "lastCommitDate": "2026-11-03T04:17:19Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:14.840Z",
+    "lastFetched": "2026-12-06T22:44:00.285Z",
     "latestRelease": "v0.5.13"
   },
   {
@@ -105265,7 +105266,7 @@
     "lastCommitDate": "2026-07-12T11:29:35Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:17.857Z"
+    "lastFetched": "2026-12-06T22:44:03.660Z"
   },
   {
     "id": "cozminu/claude-code-status-line",
@@ -105299,7 +105300,7 @@
     "lastCommitDate": "2026-10-04T09:58:43Z",
     "openIssues": 0,
     "archived": true,
-    "lastFetched": "2026-11-26T13:39:16.423Z"
+    "lastFetched": "2026-12-06T22:44:02.008Z"
   },
   {
     "id": "ImAlno/Claude-Auto-Resume",
@@ -105324,7 +105325,7 @@
     "lastCommitDate": "2026-07-11T18:40:24Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:15.889Z"
+    "lastFetched": "2026-12-06T22:44:01.530Z"
   },
   {
     "id": "SixSigmaEngineer/Claude-Status-Bar-Lilygo",
@@ -105355,7 +105356,7 @@
     "lastCommitDate": "2026-07-12T00:20:49Z",
     "openIssues": 5,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:16.756Z",
+    "lastFetched": "2026-12-06T22:44:02.410Z",
     "latestRelease": "v1.0.0"
   },
   {
@@ -105381,12 +105382,12 @@
       "claude-desktop-sync"
     ],
     "builtWithClaude": true,
-    "stars": 78,
-    "lastCommitDate": "2026-10-06T16:37:02Z",
-    "openIssues": 9,
+    "stars": 79,
+    "lastCommitDate": "2026-12-05T05:50:09Z",
+    "openIssues": 4,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:17.303Z",
-    "latestRelease": "v0.5.5"
+    "lastFetched": "2026-12-06T22:44:03.030Z",
+    "latestRelease": "v0.6.0"
   },
   {
     "id": "Heyaaz/QuotaBar",
@@ -105414,7 +105415,7 @@
     "lastCommitDate": "2026-09-06T05:43:30Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:18.414Z"
+    "lastFetched": "2026-12-06T22:44:04.257Z"
   },
   {
     "id": "HarryJhin/TokenPulse",
@@ -105446,7 +105447,7 @@
     "lastCommitDate": "2026-07-13T09:02:32Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:19.069Z"
+    "lastFetched": "2026-12-06T22:44:04.919Z"
   },
   {
     "id": "Accord33/AgentMeter",
@@ -105475,7 +105476,7 @@
     "lastCommitDate": "2026-07-11T23:08:55Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:19.628Z"
+    "lastFetched": "2026-12-06T22:44:05.549Z"
   },
   {
     "id": "hjl1045/claude-usage-statusline",
@@ -105503,7 +105504,7 @@
     "lastCommitDate": "2026-07-12T03:15:53Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:20.724Z"
+    "lastFetched": "2026-12-06T22:44:06.946Z"
   },
   {
     "id": "TentoSwift/AIUsageBar",
@@ -105532,7 +105533,7 @@
     "lastCommitDate": "2026-07-23T15:07:38Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:20.204Z",
+    "lastFetched": "2026-12-06T22:44:06.215Z",
     "latestRelease": "v1.1.0"
   },
   {
@@ -105564,7 +105565,7 @@
     "lastCommitDate": "2026-08-21T17:46:14Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:21.386Z",
+    "lastFetched": "2026-12-06T22:44:07.504Z",
     "latestRelease": "v1.1.0"
   },
   {
@@ -105598,7 +105599,7 @@
     "lastCommitDate": "2026-07-11T22:12:37Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:21.871Z"
+    "lastFetched": "2026-12-06T22:44:08.102Z"
   },
   {
     "id": "cwf818/topgauge",
@@ -105625,7 +105626,7 @@
     "lastCommitDate": "2026-07-17T04:56:49Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:22.413Z"
+    "lastFetched": "2026-12-06T22:44:08.688Z"
   },
   {
     "id": "Lozadaa/claude-statusline",
@@ -105652,7 +105653,7 @@
     "lastCommitDate": "2026-07-12T00:01:23Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:22.958Z"
+    "lastFetched": "2026-12-06T22:44:09.431Z"
   },
   {
     "id": "GoSlowPoke168/claude-statusline",
@@ -105681,7 +105682,7 @@
     "lastCommitDate": "2026-10-11T06:25:18Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:23.629Z"
+    "lastFetched": "2026-12-06T22:44:10.019Z"
   },
   {
     "id": "S1d18/claude-statusline",
@@ -105714,7 +105715,7 @@
     "lastCommitDate": "2026-11-25T18:46:30Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:24.222Z"
+    "lastFetched": "2026-12-06T22:44:10.686Z"
   },
   {
     "id": "Gares95/tokengauge",
@@ -105743,7 +105744,7 @@
     "lastCommitDate": "2026-11-23T23:11:17Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:24.872Z",
+    "lastFetched": "2026-12-06T22:44:11.249Z",
     "latestRelease": "v0.0.5"
   },
   {
@@ -105771,7 +105772,7 @@
     "lastCommitDate": "2026-07-11T19:41:43Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:25.349Z"
+    "lastFetched": "2026-12-06T22:44:11.857Z"
   },
   {
     "id": "sshykvlv/ai-status-bar",
@@ -105797,11 +105798,11 @@
     ],
     "builtWithClaude": true,
     "stars": 1,
-    "lastCommitDate": "2026-11-20T11:19:21Z",
-    "openIssues": 3,
+    "lastCommitDate": "2026-12-02T18:40:14Z",
+    "openIssues": 2,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:27.495Z",
-    "latestRelease": "v0.2.0"
+    "lastFetched": "2026-12-06T22:44:14.306Z",
+    "latestRelease": "v0.2.3"
   },
   {
     "id": "saaranshM/unsnooze",
@@ -105825,11 +105826,11 @@
       "fleet-mode"
     ],
     "builtWithClaude": null,
-    "stars": 235,
+    "stars": 242,
     "lastCommitDate": "2026-11-01T16:53:55Z",
-    "openIssues": 10,
+    "openIssues": 14,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:25.897Z",
+    "lastFetched": "2026-12-06T22:44:12.433Z",
     "latestRelease": "v1.21.2"
   },
   {
@@ -105862,7 +105863,7 @@
     "lastCommitDate": "2026-07-16T13:21:11Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:26.427Z"
+    "lastFetched": "2026-12-06T22:44:13.054Z"
   },
   {
     "id": "abukhalid-io/claude-usage-widget",
@@ -105893,7 +105894,7 @@
     "lastCommitDate": "2026-07-12T15:56:57Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:26.920Z"
+    "lastFetched": "2026-12-06T22:44:13.697Z"
   },
   {
     "id": "nuwanprabhath/claude-usage-stats",
@@ -105925,7 +105926,7 @@
     "lastCommitDate": "2026-09-03T09:23:21Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:29.097Z"
+    "lastFetched": "2026-12-06T22:44:16.161Z"
   },
   {
     "id": "wjh19990923/agent-meter",
@@ -105958,7 +105959,7 @@
     "lastCommitDate": "2026-07-14T16:12:00Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:27.965Z",
+    "lastFetched": "2026-12-06T22:44:14.955Z",
     "latestRelease": "v0.6.1"
   },
   {
@@ -105977,7 +105978,7 @@
     "lastCommitDate": "2026-07-23T08:09:02Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:28.516Z"
+    "lastFetched": "2026-12-06T22:44:15.533Z"
   },
   {
     "id": "Espacio-Lino/cc-toolkit",
@@ -106007,7 +106008,7 @@
     "lastCommitDate": "2026-07-28T02:19:26Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:29.703Z"
+    "lastFetched": "2026-12-06T22:44:16.801Z"
   },
   {
     "id": "msdavid/pi-cc-status",
@@ -106036,7 +106037,7 @@
     "lastCommitDate": "2026-09-12T06:04:04Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:30.386Z"
+    "lastFetched": "2026-12-06T22:44:17.422Z"
   },
   {
     "id": "Harsh-Repository/claude-usage-statusline",
@@ -106065,7 +106066,7 @@
     "lastCommitDate": "2026-07-11T15:45:17Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:30.903Z"
+    "lastFetched": "2026-12-06T22:44:18.050Z"
   },
   {
     "id": "easyfan/quota-pilot",
@@ -106097,7 +106098,7 @@
     "lastCommitDate": "2026-08-21T07:46:27Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:38.463Z"
+    "lastFetched": "2026-12-06T22:44:26.515Z"
   },
   {
     "id": "zuuzii-org/llm-pulse",
@@ -106127,7 +106128,7 @@
     "lastCommitDate": "2026-08-30T04:17:54Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:39.073Z",
+    "lastFetched": "2026-12-06T22:44:27.132Z",
     "latestRelease": "v2.9.0"
   },
   {
@@ -106158,7 +106159,7 @@
     "lastCommitDate": "2026-11-06T10:21:54Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:39.593Z",
+    "lastFetched": "2026-12-06T22:44:27.816Z",
     "latestRelease": "v1.9.0"
   },
   {
@@ -106184,7 +106185,7 @@
     "lastCommitDate": "2026-07-23T18:41:40Z",
     "openIssues": 2,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:46.711Z"
+    "lastFetched": "2026-12-06T22:44:36.100Z"
   },
   {
     "id": "bugbug9999/usage-menubar",
@@ -106215,7 +106216,7 @@
     "lastCommitDate": "2026-11-12T13:59:05Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:44.724Z"
+    "lastFetched": "2026-12-06T22:44:34.033Z"
   },
   {
     "id": "prefect12/codex-token-meter",
@@ -106244,11 +106245,11 @@
     ],
     "builtWithClaude": true,
     "stars": 10,
-    "lastCommitDate": "2026-10-20T07:38:10Z",
+    "lastCommitDate": "2026-12-04T08:28:10Z",
     "openIssues": 3,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:40.076Z",
-    "latestRelease": "v0.2.29"
+    "lastFetched": "2026-12-06T22:44:28.420Z",
+    "latestRelease": "v0.2.30"
   },
   {
     "id": "Buupu/claude-usage-bar",
@@ -106278,7 +106279,7 @@
     "lastCommitDate": "2026-07-12T13:30:32Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:45.877Z"
+    "lastFetched": "2026-12-06T22:44:35.202Z"
   },
   {
     "id": "poyato22/PromptPin",
@@ -106308,7 +106309,7 @@
     "lastCommitDate": "2026-07-30T21:44:53Z",
     "openIssues": 0,
     "archived": true,
-    "lastFetched": "2026-11-26T13:39:46.390Z",
+    "lastFetched": "2026-12-06T22:44:35.675Z",
     "latestRelease": "v1.0.0"
   },
   {
@@ -106340,7 +106341,7 @@
     "lastCommitDate": "2026-07-15T06:56:06Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:45.241Z",
+    "lastFetched": "2026-12-06T22:44:34.604Z",
     "latestRelease": "v0.1.0"
   },
   {
@@ -106372,7 +106373,7 @@
     "lastCommitDate": "2026-11-14T18:56:33Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:47.418Z"
+    "lastFetched": "2026-12-06T22:44:36.654Z"
   },
   {
     "id": "demartinogiuseppe/idle-intel",
@@ -106398,7 +106399,7 @@
     "lastCommitDate": "2026-09-23T15:47:08Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:48.028Z"
+    "lastFetched": "2026-12-06T22:44:37.195Z"
   },
   {
     "id": "avalidurl/tickerline",
@@ -106427,7 +106428,7 @@
     "lastCommitDate": "2026-07-12T18:49:16Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:49.232Z"
+    "lastFetched": "2026-12-06T22:44:38.418Z"
   },
   {
     "id": "IvanSevill/quota-watch",
@@ -106460,7 +106461,7 @@
     "lastCommitDate": "2026-11-05T09:17:38Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:54.619Z"
+    "lastFetched": "2026-12-06T22:44:44.897Z"
   },
   {
     "id": "iSirux/OpenWhisperer",
@@ -106491,11 +106492,11 @@
     ],
     "builtWithClaude": true,
     "stars": 4,
-    "lastCommitDate": "2026-11-25T19:06:29Z",
+    "lastCommitDate": "2026-12-05T19:57:01Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:49.796Z",
-    "latestRelease": "v1.106.0"
+    "lastFetched": "2026-12-06T22:44:39.080Z",
+    "latestRelease": "v1.110.0"
   },
   {
     "id": "Goomal/Claudelight",
@@ -106522,7 +106523,7 @@
     "lastCommitDate": "2026-10-01T08:00:25Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:48.549Z"
+    "lastFetched": "2026-12-06T22:44:37.790Z"
   },
   {
     "id": "davidlikescat/MacDictationNotion",
@@ -106549,7 +106550,7 @@
     "lastCommitDate": "2026-10-13T10:14:58Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:50.308Z",
+    "lastFetched": "2026-12-06T22:44:39.700Z",
     "latestRelease": "v1.0"
   },
   {
@@ -106582,7 +106583,7 @@
     "lastCommitDate": "2026-10-13T01:28:58Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:50.767Z",
+    "lastFetched": "2026-12-06T22:44:40.333Z",
     "latestRelease": "v1.2.0"
   },
   {
@@ -106614,7 +106615,7 @@
     "lastCommitDate": "2026-11-12T16:25:15Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:53.397Z",
+    "lastFetched": "2026-12-06T22:44:43.689Z",
     "latestRelease": "v2.3.1"
   },
   {
@@ -106646,7 +106647,7 @@
     "lastCommitDate": "2026-07-12T15:26:54Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:54.010Z",
+    "lastFetched": "2026-12-06T22:44:44.319Z",
     "latestRelease": "v0.1.0"
   },
   {
@@ -106678,7 +106679,7 @@
     "lastCommitDate": "2026-10-26T11:18:10Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:55.323Z",
+    "lastFetched": "2026-12-06T22:44:45.545Z",
     "latestRelease": "v1.9.1"
   },
   {
@@ -106706,7 +106707,7 @@
     "lastCommitDate": "2026-07-16T03:52:42Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:56.985Z",
+    "lastFetched": "2026-12-06T22:44:47.539Z",
     "latestRelease": "v0.2.1"
   },
   {
@@ -106738,7 +106739,7 @@
     "lastCommitDate": "2026-10-26T12:55:33Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:55.784Z"
+    "lastFetched": "2026-12-06T22:44:46.178Z"
   },
   {
     "id": "takezoe-f/claude-guard",
@@ -106764,7 +106765,7 @@
     "lastCommitDate": "2026-08-25T07:12:18Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:56.396Z"
+    "lastFetched": "2026-12-06T22:44:46.851Z"
   },
   {
     "id": "mattcproctor/claude-awake",
@@ -106793,7 +106794,7 @@
     "lastCommitDate": "2026-07-15T15:51:19Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:57.504Z"
+    "lastFetched": "2026-12-06T22:44:48.106Z"
   },
   {
     "id": "adityarai7297/token-widget",
@@ -116373,7 +116374,7 @@
     "lastCommitDate": "2026-11-13T05:59:40Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:31.400Z",
+    "lastFetched": "2026-12-06T22:44:18.663Z",
     "latestRelease": "v0.1.9"
   },
   {
@@ -116404,7 +116405,7 @@
     "lastCommitDate": "2026-08-29T19:53:07Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:31.940Z"
+    "lastFetched": "2026-12-06T22:44:19.310Z"
   },
   {
     "id": "ImL1s/reset_monitor",
@@ -116430,7 +116431,7 @@
     "lastCommitDate": "2026-07-22T05:11:42Z",
     "openIssues": 0,
     "archived": true,
-    "lastFetched": "2026-11-26T13:39:32.393Z"
+    "lastFetched": "2026-12-06T22:44:19.760Z"
   },
   {
     "id": "kuljitAujla/claude-usage-monitoring-widget",
@@ -116457,7 +116458,7 @@
     "lastCommitDate": "2026-07-22T06:17:33Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:32.771Z",
+    "lastFetched": "2026-12-06T22:44:20.212Z",
     "latestRelease": "v1.0.1"
   },
   {
@@ -116486,7 +116487,7 @@
     "lastCommitDate": "2026-08-06T08:15:51Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:33.258Z",
+    "lastFetched": "2026-12-06T22:44:20.865Z",
     "latestRelease": "v0.8.2"
   },
   {
@@ -116519,7 +116520,7 @@
     "lastCommitDate": "2026-07-21T09:39:04Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:33.796Z"
+    "lastFetched": "2026-12-06T22:44:21.466Z"
   },
   {
     "id": "timharris707/modeldeck",
@@ -116546,11 +116547,11 @@
       "keychain-integration"
     ],
     "builtWithClaude": null,
-    "stars": 120,
+    "stars": 121,
     "lastCommitDate": "2026-11-22T18:17:47Z",
     "openIssues": 2,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:34.413Z",
+    "lastFetched": "2026-12-06T22:44:22.017Z",
     "latestRelease": "v1.1.28"
   },
   {
@@ -116581,7 +116582,7 @@
     "lastCommitDate": "2026-11-25T05:05:56Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:34.922Z",
+    "lastFetched": "2026-12-06T22:44:22.567Z",
     "latestRelease": "v0.1.9"
   },
   {
@@ -116613,13 +116614,13 @@
     "lastCommitDate": "2026-08-09T14:34:29Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:35.451Z"
+    "lastFetched": "2026-12-06T22:44:23.143Z"
   },
   {
-    "id": "silee-tools/claude-statusline",
+    "id": "ottdy-tools/claude-statusline",
     "name": "claude-statusline",
-    "author": "silee-tools",
-    "repoURL": "https://github.com/silee-tools/claude-statusline",
+    "author": "ottdy-tools",
+    "repoURL": "https://github.com/ottdy-tools/claude-statusline",
     "description": "Width-independent vertical-stack statusline HUD for Claude Code",
     "category": "Claude Code Plugin",
     "platforms": [
@@ -116637,10 +116638,11 @@
     ],
     "builtWithClaude": true,
     "stars": 0,
-    "lastCommitDate": "2026-10-26T00:28:27Z",
+    "lastCommitDate": "2026-12-03T11:48:52Z",
     "openIssues": 0,
-    "archived": true,
-    "lastFetched": "2026-11-26T13:39:36.112Z"
+    "archived": false,
+    "lastFetched": "2026-12-06T22:44:24.053Z",
+    "latestRelease": "claude-statusline--v1.0.0"
   },
   {
     "id": "Moonlighter99/2vs0-statusline-kr",
@@ -116672,7 +116674,7 @@
     "lastCommitDate": "2026-07-20T05:27:40Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:36.640Z"
+    "lastFetched": "2026-12-06T22:44:24.680Z"
   },
   {
     "id": "h4ckm1n-dev/claude-statusline",
@@ -116701,7 +116703,7 @@
     "lastCommitDate": "2026-07-20T05:20:42Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:37.268Z"
+    "lastFetched": "2026-12-06T22:44:25.317Z"
   },
   {
     "id": "ahiruchang/runcat-claude-limits",
@@ -116732,7 +116734,7 @@
     "lastCommitDate": "2026-07-28T14:07:27Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:37.856Z"
+    "lastFetched": "2026-12-06T22:44:25.922Z"
   },
   {
     "id": "andriar/gnome-shell-extension-claude-usage",
@@ -121755,7 +121757,7 @@
     "lastCommitDate": "2026-08-18T21:16:38Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:01.400Z"
+    "lastFetched": "2026-12-06T22:43:45.954Z"
   },
   {
     "id": "ngonhattri/cc-usage-dashboard",
@@ -121787,7 +121789,7 @@
     "lastCommitDate": "2026-07-25T09:28:22Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:01.997Z",
+    "lastFetched": "2026-12-06T22:43:46.566Z",
     "latestRelease": "v1.1.0"
   },
   {
@@ -121821,7 +121823,7 @@
     "lastCommitDate": "2026-08-03T10:52:30Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:02.559Z"
+    "lastFetched": "2026-12-06T22:43:47.141Z"
   },
   {
     "id": "GridFlowTech/claude-statusline",
@@ -121854,7 +121856,7 @@
     "lastCommitDate": "2026-10-23T19:31:43Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:03.183Z"
+    "lastFetched": "2026-12-06T22:43:47.710Z"
   },
   {
     "id": "Isangi74/statuslineclaude",
@@ -121883,7 +121885,7 @@
     "lastCommitDate": "2026-10-21T08:06:51Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:03.782Z"
+    "lastFetched": "2026-12-06T22:43:48.366Z"
   },
   {
     "id": "jschoes1994/claude-task-monitor",
@@ -121916,7 +121918,7 @@
     "lastCommitDate": "2026-11-02T14:40:55Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:04.390Z",
+    "lastFetched": "2026-12-06T22:43:49.025Z",
     "latestRelease": "v0.1.0"
   },
   {
@@ -121947,7 +121949,7 @@
     "lastCommitDate": "2026-09-28T09:32:08Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:04.989Z",
+    "lastFetched": "2026-12-06T22:43:49.643Z",
     "latestRelease": "v1.5"
   },
   {
@@ -121979,7 +121981,7 @@
     "lastCommitDate": "2026-07-26T19:39:51Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:05.519Z",
+    "lastFetched": "2026-12-06T22:43:50.236Z",
     "latestRelease": "1.6.1"
   },
   {
@@ -125195,7 +125197,7 @@
     "lastCommitDate": "2026-08-06T22:17:44Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:40.547Z"
+    "lastFetched": "2026-12-06T22:44:29.031Z"
   },
   {
     "id": "MiesnerJacob/claude-usage-line",
@@ -125224,7 +125226,7 @@
     "lastCommitDate": "2026-07-28T21:18:03Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:41.190Z"
+    "lastFetched": "2026-12-06T22:44:29.634Z"
   },
   {
     "id": "bolduck91/oriel",
@@ -125254,7 +125256,7 @@
     "lastCommitDate": "2026-07-30T01:42:01Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:41.777Z",
+    "lastFetched": "2026-12-06T22:44:30.308Z",
     "latestRelease": "v1.0.0"
   },
   {
@@ -125283,10 +125285,10 @@
     ],
     "builtWithClaude": true,
     "stars": 1,
-    "lastCommitDate": "2026-11-01T03:27:36Z",
+    "lastCommitDate": "2026-11-27T05:31:23Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:42.243Z"
+    "lastFetched": "2026-12-06T22:44:30.977Z"
   },
   {
     "id": "jigneshbhavani/claude-code-statusline",
@@ -125314,7 +125316,7 @@
     "lastCommitDate": "2026-07-29T15:52:30Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:42.799Z"
+    "lastFetched": "2026-12-06T22:44:31.603Z"
   },
   {
     "id": "S-Nakamur-a/ccsessions",
@@ -125345,7 +125347,7 @@
     "lastCommitDate": "2026-08-16T09:22:11Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:43.268Z",
+    "lastFetched": "2026-12-06T22:44:32.236Z",
     "latestRelease": "v0.2.0"
   },
   {
@@ -125372,10 +125374,10 @@
     ],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-09-08T05:22:52Z",
+    "lastCommitDate": "2026-12-04T04:45:17Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:43.824Z",
+    "lastFetched": "2026-12-06T22:44:32.837Z",
     "latestRelease": "v1.0.3"
   },
   {
@@ -125405,7 +125407,7 @@
     "lastCommitDate": "2026-11-25T08:40:40Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:44.299Z",
+    "lastFetched": "2026-12-06T22:44:33.418Z",
     "latestRelease": "v0.10.3"
   },
   {
@@ -129948,7 +129950,7 @@
     "lastCommitDate": "2026-10-08T03:40:32Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:41.906Z"
+    "lastFetched": "2026-12-06T22:41:10.696Z"
   },
   {
     "id": "Silver556/llm-cost-tracker-windows",
@@ -129980,7 +129982,7 @@
     "lastCommitDate": "2026-08-03T04:30:42Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:42.551Z"
+    "lastFetched": "2026-12-06T22:41:11.387Z"
   },
   {
     "id": "john-cornell/claude-statusline",
@@ -130009,7 +130011,7 @@
     "lastCommitDate": "2026-08-03T07:04:53Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:43.203Z"
+    "lastFetched": "2026-12-06T22:41:12.098Z"
   },
   {
     "id": "blkpark/dipstick",
@@ -130040,11 +130042,11 @@
     ],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-11-05T18:30:42Z",
+    "lastCommitDate": "2026-11-27T02:29:36Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:43.781Z",
-    "latestRelease": "v0.11.0"
+    "lastFetched": "2026-12-06T22:41:12.743Z",
+    "latestRelease": "v0.11.4"
   },
   {
     "id": "lucas-barake/usagebar",
@@ -130073,7 +130075,7 @@
     "lastCommitDate": "2026-08-05T04:09:40Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:44.255Z",
+    "lastFetched": "2026-12-06T22:41:13.385Z",
     "latestRelease": "v0.8.0"
   },
   {
@@ -130103,7 +130105,7 @@
     "lastCommitDate": "2026-08-17T14:08:10Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:44.781Z"
+    "lastFetched": "2026-12-06T22:41:14.033Z"
   },
   {
     "id": "nexusgen4561/claude-usage-bar",
@@ -135021,7 +135023,7 @@
     "lastCommitDate": "2026-08-09T06:11:04Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:13.098Z",
+    "lastFetched": "2026-12-06T22:43:58.510Z",
     "latestRelease": "v1.1.0"
   },
   {
@@ -135054,7 +135056,7 @@
     "lastCommitDate": "2026-09-29T06:49:59Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:13.683Z"
+    "lastFetched": "2026-12-06T22:43:59.146Z"
   },
   {
     "id": "LucaAmerio/claude-usage-monitor",
@@ -147844,7 +147846,7 @@
     "lastCommitDate": "2026-08-31T07:00:23Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:10.355Z"
+    "lastFetched": "2026-12-06T22:43:55.465Z"
   },
   {
     "id": "aljosaRakita/claude-code-statusline",
@@ -147872,7 +147874,7 @@
     "lastCommitDate": "2026-11-04T13:02:13Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:10.964Z"
+    "lastFetched": "2026-12-06T22:43:56.060Z"
   },
   {
     "id": "Huynha1/claude-statusline",
@@ -147901,7 +147903,7 @@
     "lastCommitDate": "2026-09-09T09:25:54Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:11.551Z",
+    "lastFetched": "2026-12-06T22:43:56.706Z",
     "latestRelease": "v1.4.0"
   },
   {
@@ -147931,7 +147933,7 @@
     "lastCommitDate": "2026-08-28T09:25:39Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:12.067Z"
+    "lastFetched": "2026-12-06T22:43:57.301Z"
   },
   {
     "id": "vprotti/usetokens",
@@ -147963,7 +147965,7 @@
     "lastCommitDate": "2026-09-29T16:42:23Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:12.624Z",
+    "lastFetched": "2026-12-06T22:43:57.912Z",
     "latestRelease": "v1.0.1"
   },
   {
@@ -162537,7 +162539,7 @@
     "lastCommitDate": "2026-10-03T00:36:20Z",
     "openIssues": 1,
     "archived": true,
-    "lastFetched": "2026-11-26T00:04:11.660Z"
+    "lastFetched": "2026-12-06T22:41:42.650Z"
   },
   {
     "id": "Putneg/claude-code-monitor",
@@ -162555,7 +162557,7 @@
     "lastCommitDate": "2026-09-25T12:55:45Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:12.028Z"
+    "lastFetched": "2026-12-06T22:41:43.072Z"
   },
   {
     "id": "anpluto/cc-statusline-themes",
@@ -162573,7 +162575,7 @@
     "lastCommitDate": "2026-09-13T11:00:57Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:12.723Z"
+    "lastFetched": "2026-12-06T22:41:43.771Z"
   },
   {
     "id": "sbwon-uglee/plmi-statusline-dev",
@@ -162591,7 +162593,7 @@
     "lastCommitDate": "2026-09-13T09:50:28Z",
     "openIssues": 0,
     "archived": true,
-    "lastFetched": "2026-11-26T00:04:13.243Z"
+    "lastFetched": "2026-12-06T22:41:44.317Z"
   },
   {
     "id": "R4wraith/claude-glass-statusline",
@@ -162609,7 +162611,7 @@
     "lastCommitDate": "2026-09-13T09:15:12Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:13.540Z"
+    "lastFetched": "2026-12-06T22:41:44.600Z"
   },
   {
     "id": "kungla/claude-code-statusline",
@@ -162624,10 +162626,10 @@
     "features": [],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-09-13T07:41:57Z",
+    "lastCommitDate": "2026-11-28T06:01:14Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:14.199Z"
+    "lastFetched": "2026-12-06T22:41:45.223Z"
   },
   {
     "id": "dench5566-ctrl/claude-code-statusline",
@@ -162645,7 +162647,7 @@
     "lastCommitDate": "2026-09-13T05:12:17Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:14.750Z"
+    "lastFetched": "2026-12-06T22:41:45.898Z"
   },
   {
     "id": "jberdah/agent-runway",
@@ -162663,7 +162665,7 @@
     "lastCommitDate": "2026-09-13T23:31:48Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:15.399Z",
+    "lastFetched": "2026-12-06T22:41:46.444Z",
     "latestRelease": "v0.6.2"
   },
   {
@@ -162682,7 +162684,7 @@
     "lastCommitDate": "2026-09-13T08:21:35Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:15.950Z"
+    "lastFetched": "2026-12-06T22:41:47.215Z"
   },
   {
     "id": "nad4-su/gotgan",
@@ -162700,7 +162702,7 @@
     "lastCommitDate": "2026-09-13T10:34:54Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:16.547Z",
+    "lastFetched": "2026-12-06T22:41:47.840Z",
     "latestRelease": "v0.1.2"
   },
   {
@@ -162719,7 +162721,7 @@
     "lastCommitDate": "2026-09-15T14:59:56Z",
     "openIssues": 0,
     "archived": true,
-    "lastFetched": "2026-11-26T00:04:17.016Z"
+    "lastFetched": "2026-12-06T22:41:48.348Z"
   },
   {
     "id": "frank-bee/claude-usage",
@@ -162737,7 +162739,7 @@
     "lastCommitDate": "2026-09-14T17:38:20Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:17.300Z",
+    "lastFetched": "2026-12-06T22:41:48.645Z",
     "latestRelease": "v0.3.5"
   },
   {
@@ -162756,7 +162758,7 @@
     "lastCommitDate": "2026-09-14T13:03:19Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:17.873Z",
+    "lastFetched": "2026-12-06T22:41:49.276Z",
     "latestRelease": "v0.2.0"
   },
   {
@@ -162775,7 +162777,7 @@
     "lastCommitDate": "2026-11-21T12:41:58Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:18.376Z"
+    "lastFetched": "2026-12-06T22:41:49.856Z"
   },
   {
     "id": "t1nk333r/widgets",
@@ -162793,7 +162795,7 @@
     "lastCommitDate": "2026-09-13T12:11:44Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:19.025Z"
+    "lastFetched": "2026-12-06T22:41:50.514Z"
   },
   {
     "id": "hmedkouri/cc-ledger",
@@ -162808,10 +162810,10 @@
     "features": [],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-11-22T20:43:01Z",
-    "openIssues": 3,
+    "lastCommitDate": "2026-11-29T20:42:51Z",
+    "openIssues": 4,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:19.646Z",
+    "lastFetched": "2026-12-06T22:41:51.105Z",
     "latestRelease": "v0.1.1"
   },
   {
@@ -162830,7 +162832,7 @@
     "lastCommitDate": "2026-09-13T15:23:43Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:20.189Z"
+    "lastFetched": "2026-12-06T22:41:51.799Z"
   },
   {
     "id": "dominikzabcik/keyhop",
@@ -162848,7 +162850,7 @@
     "lastCommitDate": "2026-11-02T11:54:15Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:20.741Z",
+    "lastFetched": "2026-12-06T22:41:52.364Z",
     "latestRelease": "v0.14.5"
   },
   {
@@ -162880,7 +162882,7 @@
     "lastCommitDate": "2026-09-20T15:54:21Z",
     "openIssues": 1,
     "archived": true,
-    "lastFetched": "2026-11-26T00:04:21.265Z",
+    "lastFetched": "2026-12-06T22:41:53.011Z",
     "latestRelease": "v2.1.3"
   },
   {
@@ -162899,7 +162901,7 @@
     "lastCommitDate": "2026-11-01T18:52:56Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:21.814Z",
+    "lastFetched": "2026-12-06T22:41:53.458Z",
     "latestRelease": "1.2.0"
   },
   {
@@ -164838,7 +164840,7 @@
     "lastCommitDate": "2026-09-17T19:59:13Z",
     "openIssues": 0,
     "archived": true,
-    "lastFetched": "2026-11-26T00:03:36.764Z",
+    "lastFetched": "2026-12-06T22:41:04.170Z",
     "latestRelease": "v1.1.0"
   },
   {
@@ -164857,7 +164859,7 @@
     "lastCommitDate": "2026-09-17T13:35:21Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:37.074Z"
+    "lastFetched": "2026-12-06T22:41:04.640Z"
   },
   {
     "id": "ymskt2ys/claude-usage-bar",
@@ -164875,7 +164877,7 @@
     "lastCommitDate": "2026-09-17T01:43:42Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:37.627Z"
+    "lastFetched": "2026-12-06T22:41:05.389Z"
   },
   {
     "id": "rasmus8484/claude-usage-statusline",
@@ -164893,7 +164895,7 @@
     "lastCommitDate": "2026-09-16T22:28:37Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:38.246Z"
+    "lastFetched": "2026-12-06T22:41:06.030Z"
   },
   {
     "id": "poca-p0ca/UnifiedUsageMonitor",
@@ -164911,7 +164913,7 @@
     "lastCommitDate": "2026-09-30T05:38:32Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:38.803Z",
+    "lastFetched": "2026-12-06T22:41:06.759Z",
     "latestRelease": "v1.0.0"
   },
   {
@@ -164930,13 +164932,13 @@
     "lastCommitDate": "2026-09-16T22:38:58Z",
     "openIssues": 0,
     "archived": true,
-    "lastFetched": "2026-11-26T00:03:39.230Z"
+    "lastFetched": "2026-12-06T22:41:07.359Z"
   },
   {
-    "id": "Polinakondakova676/quotabar",
-    "name": "quotabar",
+    "id": "Polinakondakova676/libnima-example-zephyr",
+    "name": "libnima-example-zephyr",
     "author": "Polinakondakova676",
-    "repoURL": "https://github.com/Polinakondakova676/quotabar",
+    "repoURL": "https://github.com/Polinakondakova676/libnima-example-zephyr",
     "description": "Track Claude Code usage in your macOS menu bar with live quota and pricing insights.",
     "category": "macOS Native",
     "platforms": [],
@@ -164945,10 +164947,10 @@
     "features": [],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-10-13T07:17:56Z",
+    "lastCommitDate": "2026-12-02T22:08:38Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:39.517Z"
+    "lastFetched": "2026-12-06T22:41:07.830Z"
   },
   {
     "id": "gati3478/preen",
@@ -164963,11 +164965,11 @@
     "features": [],
     "builtWithClaude": null,
     "stars": 2,
-    "lastCommitDate": "2026-11-23T18:51:00Z",
+    "lastCommitDate": "2026-12-06T16:24:10Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:40.112Z",
-    "latestRelease": "v3.0.3"
+    "lastFetched": "2026-12-06T22:41:08.475Z",
+    "latestRelease": "v3.3.1"
   },
   {
     "id": "dandjo/claude-code-cli-status-line",
@@ -164982,10 +164984,10 @@
     "features": [],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-11-06T20:47:39Z",
+    "lastCommitDate": "2026-11-30T20:03:22Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:40.598Z"
+    "lastFetched": "2026-12-06T22:41:09.114Z"
   },
   {
     "id": "utori7/ctxtray",
@@ -165000,11 +165002,11 @@
     "features": [],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-10-20T07:50:45Z",
+    "lastCommitDate": "2026-12-05T16:06:47Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:03:41.167Z",
-    "latestRelease": "v0.13.1"
+    "lastFetched": "2026-12-06T22:41:09.765Z",
+    "latestRelease": "v0.15.0"
   },
   {
     "id": "aman-liquid-nitro/claude-usage-tracker",
@@ -166732,7 +166734,7 @@
     "lastCommitDate": "2026-10-01T19:05:23Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:51.309Z"
+    "lastFetched": "2026-12-06T22:44:40.871Z"
   },
   {
     "id": "Charonyuu/prewarm",
@@ -166750,7 +166752,7 @@
     "lastCommitDate": "2026-11-19T08:01:13Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:51.862Z",
+    "lastFetched": "2026-12-06T22:44:41.512Z",
     "latestRelease": "v2.0.1"
   },
   {
@@ -166769,7 +166771,7 @@
     "lastCommitDate": "2026-09-21T04:05:59Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:52.331Z"
+    "lastFetched": "2026-12-06T22:44:42.185Z"
   },
   {
     "id": "korengast/claude-window-manager",
@@ -166787,7 +166789,7 @@
     "lastCommitDate": "2026-09-20T14:21:38Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:52.893Z"
+    "lastFetched": "2026-12-06T22:44:43.090Z"
   },
   {
     "id": "Kattywhite/claude-usage-bar",
@@ -173275,7 +173277,7 @@
     "lastCommitDate": "2026-10-06T07:44:15Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:58.147Z"
+    "lastFetched": "2026-12-06T22:44:48.714Z"
   },
   {
     "id": "adios-404/tracklaude",
@@ -173293,7 +173295,7 @@
     "lastCommitDate": "2026-10-05T23:03:56Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:58.765Z",
+    "lastFetched": "2026-12-06T22:44:49.260Z",
     "latestRelease": "v1.0.5"
   },
   {
@@ -173312,7 +173314,7 @@
     "lastCommitDate": "2026-10-03T07:33:39Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:59.225Z"
+    "lastFetched": "2026-12-06T22:44:49.867Z"
   },
   {
     "id": "simony3/claude-code-usage-widget",
@@ -173330,7 +173332,7 @@
     "lastCommitDate": "2026-10-25T05:04:53Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:39:59.857Z",
+    "lastFetched": "2026-12-06T22:44:50.518Z",
     "latestRelease": "v1.2"
   },
   {
@@ -173349,7 +173351,7 @@
     "lastCommitDate": "2026-10-10T06:36:18Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:40:00.380Z"
+    "lastFetched": "2026-12-06T22:44:51.075Z"
   },
   {
     "id": "plebeianchoo/claudebro",
@@ -173367,7 +173369,7 @@
     "lastCommitDate": "2026-11-02T13:31:53Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:40:00.995Z"
+    "lastFetched": "2026-12-06T22:44:51.700Z"
   },
   {
     "id": "tendesu/ten_claude-statusline",
@@ -173385,7 +173387,7 @@
     "lastCommitDate": "2026-10-03T08:34:50Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:40:01.585Z"
+    "lastFetched": "2026-12-06T22:44:52.341Z"
   },
   {
     "id": "touchzada/claude-bar-studio",
@@ -173403,7 +173405,7 @@
     "lastCommitDate": "2026-10-22T20:39:43Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:40:02.223Z"
+    "lastFetched": "2026-12-06T22:44:52.922Z"
   },
   {
     "id": "logrelu/tokenwatch",
@@ -173421,7 +173423,7 @@
     "lastCommitDate": "2026-11-10T10:30:43Z",
     "openIssues": 2,
     "archived": false,
-    "lastFetched": "2026-11-26T13:40:02.799Z",
+    "lastFetched": "2026-12-06T22:44:53.676Z",
     "latestRelease": "v0.10.0"
   },
   {
@@ -173440,7 +173442,7 @@
     "lastCommitDate": "2026-10-21T09:20:52Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:40:03.279Z"
+    "lastFetched": "2026-12-06T22:44:54.274Z"
   },
   {
     "id": "dinggi5/ouro",
@@ -173458,7 +173460,7 @@
     "lastCommitDate": "2026-10-06T18:18:42Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:40:03.967Z",
+    "lastFetched": "2026-12-06T22:44:54.896Z",
     "latestRelease": "v1.0.0"
   },
   {
@@ -173477,7 +173479,7 @@
     "lastCommitDate": "2026-10-19T11:33:16Z",
     "openIssues": 0,
     "archived": true,
-    "lastFetched": "2026-11-26T13:40:04.324Z",
+    "lastFetched": "2026-12-06T22:44:55.431Z",
     "latestRelease": "v0.2.0"
   },
   {
@@ -173496,7 +173498,7 @@
     "lastCommitDate": "2026-10-03T10:39:51Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:40:04.610Z"
+    "lastFetched": "2026-12-06T22:44:55.858Z"
   },
   {
     "id": "CodingIsCoolFr/UsageMeter",
@@ -173514,7 +173516,7 @@
     "lastCommitDate": "2026-10-03T05:41:01Z",
     "openIssues": 0,
     "archived": true,
-    "lastFetched": "2026-11-26T13:40:05.106Z",
+    "lastFetched": "2026-12-06T22:44:56.419Z",
     "latestRelease": "v1.0.0"
   },
   {
@@ -173533,7 +173535,7 @@
     "lastCommitDate": "2026-10-03T08:46:46Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T13:40:05.474Z",
+    "lastFetched": "2026-12-06T22:44:56.720Z",
     "latestRelease": "v1.2.0"
   },
   {
@@ -178744,7 +178746,7 @@
     "lastCommitDate": "2026-10-12T23:01:02Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:43.075Z",
+    "lastFetched": "2026-12-06T22:42:15.694Z",
     "latestRelease": "v1.0.1"
   },
   {
@@ -178773,7 +178775,7 @@
     "lastCommitDate": "2026-10-17T17:41:14Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:43.715Z",
+    "lastFetched": "2026-12-06T22:42:16.322Z",
     "latestRelease": "v1.0.3"
   },
   {
@@ -178800,7 +178802,7 @@
     "lastCommitDate": "2026-10-12T19:53:07Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:44.204Z"
+    "lastFetched": "2026-12-06T22:42:16.922Z"
   },
   {
     "id": "marekdunkel-code/claude-usage-bar",
@@ -178829,7 +178831,7 @@
     "lastCommitDate": "2026-10-12T17:13:29Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:44.824Z"
+    "lastFetched": "2026-12-06T22:42:17.552Z"
   },
   {
     "id": "fspah/tokenmaxer",
@@ -178858,7 +178860,7 @@
     "lastCommitDate": "2026-10-12T16:26:05Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:45.480Z"
+    "lastFetched": "2026-12-06T22:42:18.163Z"
   },
   {
     "id": "NeutronStar714/agent-cost-monitor",
@@ -178891,7 +178893,7 @@
     "lastCommitDate": "2026-10-16T03:25:51Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:59.553Z"
+    "lastFetched": "2026-12-06T22:42:33.623Z"
   },
   {
     "id": "MY-Final/TokLens",
@@ -178921,11 +178923,11 @@
       "no-telemetry"
     ],
     "builtWithClaude": null,
-    "stars": 4,
-    "lastCommitDate": "2026-10-21T09:28:36Z",
+    "stars": 3,
+    "lastCommitDate": "2026-11-27T09:12:42Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:00.095Z",
+    "lastFetched": "2026-12-06T22:42:34.223Z",
     "latestRelease": "v0.1.15"
   },
   {
@@ -178953,10 +178955,10 @@
     ],
     "builtWithClaude": true,
     "stars": 0,
-    "lastCommitDate": "2026-11-25T07:28:38Z",
-    "openIssues": 2,
+    "lastCommitDate": "2026-12-05T22:38:44Z",
+    "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:00.606Z"
+    "lastFetched": "2026-12-06T22:42:34.880Z"
   },
   {
     "id": "155xp/pace",
@@ -178985,7 +178987,7 @@
     "lastCommitDate": "2026-10-12T18:14:23Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:01.236Z"
+    "lastFetched": "2026-12-06T22:42:35.464Z"
   },
   {
     "id": "odclcslkrpb5k/xfce-claude-quota",
@@ -179016,7 +179018,7 @@
     "lastCommitDate": "2026-10-27T14:44:04Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:01.870Z"
+    "lastFetched": "2026-12-06T22:42:36.042Z"
   },
   {
     "id": "benelog/claude-mods",
@@ -179041,10 +179043,10 @@
     ],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-10-13T12:35:11Z",
+    "lastCommitDate": "2026-12-04T23:21:59Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:02.429Z"
+    "lastFetched": "2026-12-06T22:42:36.631Z"
   },
   {
     "id": "valoisinc-spec/session-activity",
@@ -179069,7 +179071,7 @@
     "lastCommitDate": "2026-10-20T14:07:55Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:03.025Z"
+    "lastFetched": "2026-12-06T22:42:37.277Z"
   },
   {
     "id": "IceThunder/claude-statusline",
@@ -179096,7 +179098,7 @@
     "lastCommitDate": "2026-10-12T17:06:27Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:03.602Z"
+    "lastFetched": "2026-12-06T22:42:37.923Z"
   },
   {
     "id": "semihozsoy/notch-us",
@@ -179126,7 +179128,7 @@
     "lastCommitDate": "2026-10-13T08:58:05Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:04.210Z",
+    "lastFetched": "2026-12-06T22:42:38.602Z",
     "latestRelease": "v1.3.1"
   },
   {
@@ -179156,7 +179158,7 @@
     "lastCommitDate": "2026-10-12T17:40:17Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:04.680Z"
+    "lastFetched": "2026-12-06T22:42:39.291Z"
   },
   {
     "id": "08hida28-bot/usage-meter",
@@ -179181,7 +179183,7 @@
     "lastCommitDate": "2026-10-12T17:27:45Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:05.316Z"
+    "lastFetched": "2026-12-06T22:42:39.955Z"
   },
   {
     "id": "t4t5u0/claude-statusline",
@@ -179210,7 +179212,7 @@
     "lastCommitDate": "2026-10-12T15:19:13Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:06.001Z"
+    "lastFetched": "2026-12-06T22:42:40.518Z"
   },
   {
     "id": "rikenpatel02/notchbar",
@@ -179239,7 +179241,7 @@
     "lastCommitDate": "2026-10-14T20:42:15Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:06.618Z",
+    "lastFetched": "2026-12-06T22:42:41.097Z",
     "latestRelease": "v0.1.4"
   },
   {
@@ -179268,7 +179270,7 @@
     "lastCommitDate": "2026-10-12T22:39:53Z",
     "openIssues": 0,
     "archived": true,
-    "lastFetched": "2026-11-26T00:05:07.046Z"
+    "lastFetched": "2026-12-06T22:42:41.648Z"
   },
   {
     "id": "samyn92/agent-meter",
@@ -179299,7 +179301,7 @@
     "lastCommitDate": "2026-10-12T21:49:46Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:07.414Z"
+    "lastFetched": "2026-12-06T22:42:42.057Z"
   },
   {
     "id": "laneboss-io/claudock",
@@ -179330,7 +179332,7 @@
     "lastCommitDate": "2026-11-09T13:00:33Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:08.096Z"
+    "lastFetched": "2026-12-06T22:42:42.720Z"
   },
   {
     "id": "onetrickollie/usage-battery",
@@ -179362,7 +179364,7 @@
     "lastCommitDate": "2026-10-29T02:25:32Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:08.710Z"
+    "lastFetched": "2026-12-06T22:42:43.316Z"
   },
   {
     "id": "edgarbaldemarmx/toknmon",
@@ -179391,10 +179393,10 @@
     ],
     "builtWithClaude": null,
     "stars": 2,
-    "lastCommitDate": "2026-11-16T16:15:03Z",
+    "lastCommitDate": "2026-12-01T17:02:31Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:09.346Z",
+    "lastFetched": "2026-12-06T22:42:43.921Z",
     "latestRelease": "v1.1.0"
   },
   {
@@ -206106,7 +206108,7 @@
     "lastCommitDate": "2026-11-16T04:01:22Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:25.050Z"
+    "lastFetched": "2026-12-06T22:41:57.018Z"
   },
   {
     "id": "remkobrenters/ai-monitor",
@@ -206132,11 +206134,11 @@
       "cached-tokens"
     ],
     "builtWithClaude": null,
-    "stars": 0,
+    "stars": 1,
     "lastCommitDate": "2026-11-09T07:28:54Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:26.106Z",
+    "lastFetched": "2026-12-06T22:41:57.670Z",
     "latestRelease": "v1.4.0"
   },
   {
@@ -206168,10 +206170,10 @@
     ],
     "builtWithClaude": true,
     "stars": 1,
-    "lastCommitDate": "2026-11-25T11:06:49Z",
+    "lastCommitDate": "2026-12-03T16:32:16Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:26.677Z"
+    "lastFetched": "2026-12-06T22:41:58.308Z"
   },
   {
     "id": "Solaimanx/claude-and-codex-usages-widgets",
@@ -206203,7 +206205,7 @@
     "lastCommitDate": "2026-10-30T04:55:32Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:27.274Z",
+    "lastFetched": "2026-12-06T22:41:58.957Z",
     "latestRelease": "v1.1.0"
   },
   {
@@ -206230,11 +206232,11 @@
     ],
     "builtWithClaude": null,
     "stars": 1,
-    "lastCommitDate": "2026-11-17T08:56:23Z",
+    "lastCommitDate": "2026-12-05T13:52:13Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:27.777Z",
-    "latestRelease": "v0.3.0"
+    "lastFetched": "2026-12-06T22:41:59.541Z",
+    "latestRelease": "v0.6.0"
   },
   {
     "id": "nicknotknack/claude-statusline",
@@ -206260,7 +206262,7 @@
     "lastCommitDate": "2026-11-20T08:43:00Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:28.346Z"
+    "lastFetched": "2026-12-06T22:42:00.097Z"
   },
   {
     "id": "zdraveski/claude-juice",
@@ -206286,11 +206288,11 @@
     ],
     "builtWithClaude": true,
     "stars": 0,
-    "lastCommitDate": "2026-11-25T11:09:23Z",
+    "lastCommitDate": "2026-11-30T11:28:41Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:28.967Z",
-    "latestRelease": "v1.5.8"
+    "lastFetched": "2026-12-06T22:42:00.711Z",
+    "latestRelease": "v1.8.0"
   },
   {
     "id": "sergemso/ai-tools.agent-status-line",
@@ -206318,7 +206320,7 @@
     "lastCommitDate": "2026-11-02T16:04:25Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:29.492Z",
+    "lastFetched": "2026-12-06T22:42:01.288Z",
     "latestRelease": "claude-code-v1.3.2"
   },
   {
@@ -206345,11 +206347,11 @@
     ],
     "builtWithClaude": null,
     "stars": 2,
-    "lastCommitDate": "2026-11-25T17:57:51Z",
-    "openIssues": 0,
+    "lastCommitDate": "2026-12-04T04:35:03Z",
+    "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:30.043Z",
-    "latestRelease": "hairline--v1.0.0"
+    "lastFetched": "2026-12-06T22:42:01.829Z",
+    "latestRelease": "hairline--v1.1.1"
   },
   {
     "id": "sprakash57/claude-usage-line",
@@ -206373,10 +206375,11 @@
     ],
     "builtWithClaude": true,
     "stars": 0,
-    "lastCommitDate": "2026-11-25T11:53:37Z",
+    "lastCommitDate": "2026-12-05T22:29:05Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:30.525Z"
+    "lastFetched": "2026-12-06T22:42:02.429Z",
+    "latestRelease": "v0.3.0"
   },
   {
     "id": "erineland/claude-code-guardrails",
@@ -206405,7 +206408,7 @@
     "lastCommitDate": "2026-11-10T14:37:13Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:31.248Z"
+    "lastFetched": "2026-12-06T22:42:03.025Z"
   },
   {
     "id": "redpop/agentkit",
@@ -206429,10 +206432,10 @@
     ],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-11-25T09:58:01Z",
+    "lastCommitDate": "2026-12-06T17:06:05Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:31.912Z"
+    "lastFetched": "2026-12-06T22:42:03.666Z"
   },
   {
     "id": "amontlabs/lastdrop",
@@ -206462,11 +206465,11 @@
     ],
     "builtWithClaude": null,
     "stars": 3,
-    "lastCommitDate": "2026-11-17T17:47:49Z",
+    "lastCommitDate": "2026-11-30T13:29:56Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:32.482Z",
-    "latestRelease": "v0.8.18"
+    "lastFetched": "2026-12-06T22:42:04.327Z",
+    "latestRelease": "v0.8.20"
   },
   {
     "id": "MoarLiu/Moa",
@@ -206494,11 +206497,11 @@
     ],
     "builtWithClaude": true,
     "stars": 2,
-    "lastCommitDate": "2026-11-25T19:58:03Z",
+    "lastCommitDate": "2026-11-26T10:45:54Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:32.985Z",
-    "latestRelease": "v1.8.1"
+    "lastFetched": "2026-12-06T22:42:04.929Z",
+    "latestRelease": "v1.10.0"
   },
   {
     "id": "SamuelZach/ai-usage-widget",
@@ -206529,7 +206532,7 @@
     "lastCommitDate": "2026-10-29T16:51:35Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:33.490Z"
+    "lastFetched": "2026-12-06T22:42:05.464Z"
   },
   {
     "id": "springmusk026/ClaudeMeter",
@@ -206557,10 +206560,10 @@
     ],
     "builtWithClaude": true,
     "stars": 0,
-    "lastCommitDate": "2026-10-29T16:40:23Z",
+    "lastCommitDate": "2026-12-05T09:05:34Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:34.193Z"
+    "lastFetched": "2026-12-06T22:42:06.045Z"
   },
   {
     "id": "murilo999-666/claude-usage-bar",
@@ -206593,7 +206596,7 @@
     "lastCommitDate": "2026-11-09T05:59:32Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:34.864Z",
+    "lastFetched": "2026-12-06T22:42:06.627Z",
     "latestRelease": "v2.0.0"
   },
   {
@@ -206624,11 +206627,11 @@
     ],
     "builtWithClaude": null,
     "stars": 8,
-    "lastCommitDate": "2026-11-24T01:28:35Z",
+    "lastCommitDate": "2026-12-05T18:04:02Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:35.425Z",
-    "latestRelease": "v2.7.2"
+    "lastFetched": "2026-12-06T22:42:07.223Z",
+    "latestRelease": "v2.7.7"
   },
   {
     "id": "highstar11/claude-code-multi-account-widget",
@@ -206660,7 +206663,7 @@
     "lastCommitDate": "2026-10-30T05:47:55Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:35.924Z"
+    "lastFetched": "2026-12-06T22:42:07.786Z"
   },
   {
     "id": "Amine-Akacha/claude-trove",
@@ -206692,7 +206695,7 @@
     "lastCommitDate": "2026-11-08T22:36:07Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:36.536Z"
+    "lastFetched": "2026-12-06T22:42:08.429Z"
   },
   {
     "id": "yskms/claude-meters",
@@ -206721,7 +206724,7 @@
     "lastCommitDate": "2026-11-01T09:48:55Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:37.176Z",
+    "lastFetched": "2026-12-06T22:42:09.047Z",
     "latestRelease": "v0.2.0"
   },
   {
@@ -206748,11 +206751,11 @@
     ],
     "builtWithClaude": true,
     "stars": 0,
-    "lastCommitDate": "2026-11-07T07:57:12Z",
+    "lastCommitDate": "2026-12-01T12:45:58Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:37.646Z",
-    "latestRelease": "v1.2.2"
+    "lastFetched": "2026-12-06T22:42:09.653Z",
+    "latestRelease": "v1.2.5"
   },
   {
     "id": "hopechen067/ai-usage-dashboard",
@@ -206784,10 +206787,10 @@
     ],
     "builtWithClaude": null,
     "stars": 7,
-    "lastCommitDate": "2026-11-22T05:05:20Z",
+    "lastCommitDate": "2026-12-06T07:37:02Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:38.238Z"
+    "lastFetched": "2026-12-06T22:42:10.289Z"
   },
   {
     "id": "mtvxlqq/claude-usage-widget",
@@ -213092,10 +213095,10 @@
     ],
     "builtWithClaude": null,
     "stars": 1,
-    "lastCommitDate": "2026-11-11T02:58:51Z",
+    "lastCommitDate": "2026-11-28T00:46:22Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:01.040Z",
+    "lastFetched": "2026-12-06T22:41:31.678Z",
     "latestRelease": "v1.1.0"
   },
   {
@@ -213128,7 +213131,7 @@
     "lastCommitDate": "2026-11-04T22:21:05Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:01.688Z"
+    "lastFetched": "2026-12-06T22:41:32.279Z"
   },
   {
     "id": "hanlinsun97/llm-usage-widget",
@@ -213155,7 +213158,7 @@
     "lastCommitDate": "2026-11-11T19:44:57Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:02.344Z"
+    "lastFetched": "2026-12-06T22:41:32.862Z"
   },
   {
     "id": "xmerik/claude-usage-plasmoid",
@@ -213183,11 +213186,11 @@
     ],
     "builtWithClaude": true,
     "stars": 0,
-    "lastCommitDate": "2026-11-05T21:03:49Z",
+    "lastCommitDate": "2026-12-01T13:33:15Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:02.971Z",
-    "latestRelease": "v1.3.1"
+    "lastFetched": "2026-12-06T22:41:33.468Z",
+    "latestRelease": "v1.4.1"
   },
   {
     "id": "alexand7e/macrodeck-claude-usage",
@@ -213216,7 +213219,7 @@
     "lastCommitDate": "2026-11-04T15:41:08Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:03.483Z",
+    "lastFetched": "2026-12-06T22:41:34.085Z",
     "latestRelease": "v1.3.0"
   },
   {
@@ -213246,7 +213249,7 @@
     "lastCommitDate": "2026-11-04T21:06:25Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:03.966Z"
+    "lastFetched": "2026-12-06T22:41:34.621Z"
   },
   {
     "id": "fahimbagar/claude-context-stats",
@@ -213274,7 +213277,7 @@
     "lastCommitDate": "2026-11-05T14:59:35Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:04.623Z"
+    "lastFetched": "2026-12-06T22:41:35.238Z"
   },
   {
     "id": "7ahery/claude-power-statusline",
@@ -213305,7 +213308,7 @@
     "lastCommitDate": "2026-11-04T17:08:20Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:05.213Z"
+    "lastFetched": "2026-12-06T22:41:35.851Z"
   },
   {
     "id": "lastnamesong/claude-usage-status",
@@ -213334,7 +213337,7 @@
     "lastCommitDate": "2026-11-04T15:19:25Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:05.852Z"
+    "lastFetched": "2026-12-06T22:41:36.429Z"
   },
   {
     "id": "tusharjayanti/agentmeter",
@@ -213362,11 +213365,11 @@
       "cached-tokens"
     ],
     "builtWithClaude": null,
-    "stars": 1,
+    "stars": 2,
     "lastCommitDate": "2026-11-24T22:21:17Z",
     "openIssues": 3,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:06.413Z"
+    "lastFetched": "2026-12-06T22:41:37.105Z"
   },
   {
     "id": "thinkofuture/TokSpeed",
@@ -213395,7 +213398,7 @@
     "lastCommitDate": "2026-11-24T15:46:43Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:07.082Z"
+    "lastFetched": "2026-12-06T22:41:37.700Z"
   },
   {
     "id": "lucasmm96/claude-usage-stats",
@@ -219115,7 +219118,7 @@
     "lastCommitDate": "2026-11-10T18:55:08Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:30.228Z"
+    "lastFetched": "2026-12-06T22:43:06.148Z"
   },
   {
     "id": "quinmarg/claude-usage-dashboard",
@@ -219145,7 +219148,7 @@
     "lastCommitDate": "2026-11-19T02:05:04Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:30.804Z"
+    "lastFetched": "2026-12-06T22:43:06.797Z"
   },
   {
     "id": "Carrot79PL/claude-usage-widget",
@@ -219175,7 +219178,7 @@
     "lastCommitDate": "2026-11-20T05:51:28Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:31.640Z",
+    "lastFetched": "2026-12-06T22:43:07.364Z",
     "latestRelease": "v1.6"
   },
   {
@@ -219206,7 +219209,7 @@
     "lastCommitDate": "2026-11-10T17:52:31Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:32.153Z"
+    "lastFetched": "2026-12-06T22:43:08.006Z"
   },
   {
     "id": "gtmn/claude-usage-meter",
@@ -219233,11 +219236,11 @@
     ],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-11-25T22:54:49Z",
+    "lastCommitDate": "2026-12-05T14:55:00Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:32.796Z",
-    "latestRelease": "v0.1.16"
+    "lastFetched": "2026-12-06T22:43:08.685Z",
+    "latestRelease": "v0.2.6"
   },
   {
     "id": "diego24lavabo-cpu/token-tracker-for-claude-code",
@@ -219265,11 +219268,11 @@
       "local-database"
     ],
     "builtWithClaude": true,
-    "stars": 0,
+    "stars": 2,
     "lastCommitDate": "2026-11-15T15:54:05Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:33.401Z",
+    "lastFetched": "2026-12-06T22:43:09.325Z",
     "latestRelease": "v0.1.2"
   },
   {
@@ -219302,7 +219305,7 @@
     "lastCommitDate": "2026-11-10T21:46:40Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:33.883Z"
+    "lastFetched": "2026-12-06T22:43:09.976Z"
   },
   {
     "id": "DominikGithub/claudecode-cli-statusline",
@@ -219332,7 +219335,7 @@
     "lastCommitDate": "2026-11-19T21:41:34Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:34.463Z"
+    "lastFetched": "2026-12-06T22:43:10.607Z"
   },
   {
     "id": "Kestrall/claude-token-bar",
@@ -219359,10 +219362,10 @@
     ],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-11-11T16:34:41Z",
+    "lastCommitDate": "2026-11-28T12:23:58Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:35.027Z",
+    "lastFetched": "2026-12-06T22:43:11.172Z",
     "latestRelease": "v1.0.0"
   },
   {
@@ -219394,7 +219397,7 @@
     "lastCommitDate": "2026-11-24T11:52:31Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:35.612Z"
+    "lastFetched": "2026-12-06T22:43:11.799Z"
   },
   {
     "id": "ctrivedi-ai/usage-mod",
@@ -219423,7 +219426,7 @@
     "lastCommitDate": "2026-11-24T23:26:08Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:36.214Z",
+    "lastFetched": "2026-12-06T22:43:12.430Z",
     "latestRelease": "v0.11.4"
   },
   {
@@ -219451,7 +219454,7 @@
     "lastCommitDate": "2026-11-11T06:58:02Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:36.660Z"
+    "lastFetched": "2026-12-06T22:43:13.000Z"
   },
   {
     "id": "Peter-Grishechkin/Limitwick",
@@ -219479,11 +219482,11 @@
     ],
     "builtWithClaude": null,
     "stars": 1,
-    "lastCommitDate": "2026-11-12T20:54:53Z",
-    "openIssues": 4,
+    "lastCommitDate": "2026-12-05T17:32:58Z",
+    "openIssues": 23,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:37.233Z",
-    "latestRelease": "v2.8.1"
+    "lastFetched": "2026-12-06T22:43:13.543Z",
+    "latestRelease": "v2.11.0"
   },
   {
     "id": "guicunhaa/manter-ativo",
@@ -219510,7 +219513,7 @@
     "lastCommitDate": "2026-11-10T17:27:09Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:37.719Z"
+    "lastFetched": "2026-12-06T22:43:14.091Z"
   },
   {
     "id": "matheusvelloso/ai-usage-bar",
@@ -219541,7 +219544,7 @@
     "lastCommitDate": "2026-11-19T13:04:25Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:38.344Z",
+    "lastFetched": "2026-12-06T22:43:14.623Z",
     "latestRelease": "v0.12.2"
   },
   {
@@ -219569,11 +219572,11 @@
     ],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-11-20T23:31:20Z",
+    "lastCommitDate": "2026-12-06T21:04:33Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:38.870Z",
-    "latestRelease": "v1.3.2"
+    "lastFetched": "2026-12-06T22:43:15.207Z",
+    "latestRelease": "v1.5.0"
   },
   {
     "id": "YOOZ-JP/queenfish",
@@ -219604,8 +219607,8 @@
     "stars": 0,
     "lastCommitDate": "2026-11-12T04:01:09Z",
     "openIssues": 0,
-    "archived": false,
-    "lastFetched": "2026-11-26T00:05:39.413Z",
+    "archived": true,
+    "lastFetched": "2026-12-06T22:43:15.735Z",
     "latestRelease": "v0.1.0"
   },
   {
@@ -219640,7 +219643,7 @@
     "lastCommitDate": "2026-11-10T17:53:21Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:39.889Z"
+    "lastFetched": "2026-12-06T22:43:16.205Z"
   },
   {
     "id": "ds-mrtq/claude-usage-tray",
@@ -219667,10 +219670,10 @@
     ],
     "builtWithClaude": true,
     "stars": 0,
-    "lastCommitDate": "2026-11-18T08:58:21Z",
+    "lastCommitDate": "2026-12-02T03:05:06Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:05:40.419Z"
+    "lastFetched": "2026-12-06T22:43:16.804Z"
   },
   {
     "id": "MateoPelassa/Claude-Usage-Meter-by-Datassa",
@@ -219700,7 +219703,7 @@
     "lastCommitDate": "2026-11-12T17:04:36Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:38:46.847Z"
+    "lastFetched": "2026-12-06T22:43:30.069Z"
   },
   {
     "id": "mrcgrtz/claude-usage-bar",
@@ -219728,7 +219731,7 @@
     "lastCommitDate": "2026-11-11T13:16:13Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:38:47.510Z",
+    "lastFetched": "2026-12-06T22:43:30.775Z",
     "latestRelease": "v0.6"
   },
   {
@@ -219761,7 +219764,7 @@
     "lastCommitDate": "2026-11-11T07:44:27Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:38:48.103Z",
+    "lastFetched": "2026-12-06T22:43:31.415Z",
     "latestRelease": "v0.2.0"
   },
   {
@@ -219788,10 +219791,10 @@
     ],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-11-16T10:20:43Z",
+    "lastCommitDate": "2026-12-02T10:25:45Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T13:38:48.695Z"
+    "lastFetched": "2026-12-06T22:43:32.075Z"
   },
   {
     "id": "Santiago-mnd/herdr-usage",
@@ -219818,10 +219821,10 @@
     ],
     "builtWithClaude": true,
     "stars": 2,
-    "lastCommitDate": "2026-11-18T19:58:01Z",
+    "lastCommitDate": "2026-12-06T16:50:18Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:38:49.270Z"
+    "lastFetched": "2026-12-06T22:43:32.640Z"
   },
   {
     "id": "Coachalex369/alexandria-scoreboard",
@@ -219852,7 +219855,7 @@
     "lastCommitDate": "2026-11-17T03:16:19Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:38:49.904Z"
+    "lastFetched": "2026-12-06T22:43:33.310Z"
   },
   {
     "id": "denygame/ai-over9",
@@ -219876,11 +219879,11 @@
     ],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-11-17T08:59:53Z",
+    "lastCommitDate": "2026-12-04T08:31:51Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:38:50.507Z",
-    "latestRelease": "v0.9.21"
+    "lastFetched": "2026-12-06T22:43:33.972Z",
+    "latestRelease": "v0.9.22"
   },
   {
     "id": "shawnweasley/threadlight-codex-claude",
@@ -219906,7 +219909,7 @@
     "lastCommitDate": "2026-11-11T03:28:34Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:38:51.023Z",
+    "lastFetched": "2026-12-06T22:43:34.606Z",
     "latestRelease": "v0.1.1"
   },
   {
@@ -219936,7 +219939,7 @@
     "lastCommitDate": "2026-11-25T00:16:53Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:38:51.579Z",
+    "lastFetched": "2026-12-06T22:43:35.183Z",
     "latestRelease": "v1.4.4"
   },
   {
@@ -219969,7 +219972,7 @@
     "lastCommitDate": "2026-11-15T14:24:40Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T13:38:52.145Z"
+    "lastFetched": "2026-12-06T22:43:35.782Z"
   },
   {
     "id": "yuhi-ando/claude-usage-monitor",
@@ -226838,10 +226841,10 @@
     ],
     "builtWithClaude": true,
     "stars": 0,
-    "lastCommitDate": "2026-11-17T07:14:14Z",
+    "lastCommitDate": "2026-12-02T08:49:22Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:45.972Z"
+    "lastFetched": "2026-12-06T22:42:18.735Z"
   },
   {
     "id": "DelDmc/claude-usage-widget",
@@ -226871,7 +226874,7 @@
     "lastCommitDate": "2026-11-17T08:59:26Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:46.641Z"
+    "lastFetched": "2026-12-06T22:42:19.383Z"
   },
   {
     "id": "nimrc/claude-usage-bar",
@@ -226902,7 +226905,7 @@
     "lastCommitDate": "2026-11-23T06:35:32Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:47.156Z"
+    "lastFetched": "2026-12-06T22:42:19.972Z"
   },
   {
     "id": "ignaciovillela/ai-usage-monitor",
@@ -226932,11 +226935,11 @@
       "local-only"
     ],
     "builtWithClaude": true,
-    "stars": 2,
-    "lastCommitDate": "2026-11-17T14:09:28Z",
+    "stars": 3,
+    "lastCommitDate": "2026-12-01T15:59:01Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:47.699Z",
+    "lastFetched": "2026-12-06T22:42:20.596Z",
     "latestRelease": "v0.5.0"
   },
   {
@@ -226967,7 +226970,7 @@
     "lastCommitDate": "2026-11-18T03:18:10Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:48.294Z",
+    "lastFetched": "2026-12-06T22:42:21.192Z",
     "latestRelease": "v2.17.8"
   },
   {
@@ -226996,11 +226999,11 @@
     ],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-11-23T01:22:03Z",
+    "lastCommitDate": "2026-12-05T15:19:14Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:48.798Z",
-    "latestRelease": "desktop-v0.5.0"
+    "lastFetched": "2026-12-06T22:42:21.865Z",
+    "latestRelease": "cli-v0.10.1"
   },
   {
     "id": "seandevai/launchpad-for-claude-code",
@@ -227029,7 +227032,7 @@
     "lastCommitDate": "2026-11-18T10:30:44Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:49.348Z",
+    "lastFetched": "2026-12-06T22:42:22.551Z",
     "latestRelease": "v1.1.0"
   },
   {
@@ -227056,7 +227059,7 @@
     "lastCommitDate": "2026-11-22T11:39:07Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:49.829Z"
+    "lastFetched": "2026-12-06T22:42:23.112Z"
   },
   {
     "id": "jruz/claude-statusline",
@@ -227084,10 +227087,10 @@
     ],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-11-25T09:05:24Z",
-    "openIssues": 2,
+    "lastCommitDate": "2026-12-06T09:04:42Z",
+    "openIssues": 3,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:50.462Z",
+    "lastFetched": "2026-12-06T22:42:23.742Z",
     "latestRelease": "v0.5.1"
   },
   {
@@ -227114,11 +227117,11 @@
     ],
     "builtWithClaude": null,
     "stars": 1,
-    "lastCommitDate": "2026-11-17T14:18:42Z",
+    "lastCommitDate": "2026-12-03T06:22:51Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:50.979Z",
-    "latestRelease": "v0.5.0"
+    "lastFetched": "2026-12-06T22:42:24.340Z",
+    "latestRelease": "v0.6.0"
   },
   {
     "id": "Maksasj/claude-statusline",
@@ -227146,7 +227149,7 @@
     "lastCommitDate": "2026-11-17T13:36:57Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:51.469Z"
+    "lastFetched": "2026-12-06T22:42:24.996Z"
   },
   {
     "id": "maxkwaaste/claude-ghostty-setup",
@@ -227171,7 +227174,7 @@
     "lastCommitDate": "2026-11-19T11:08:49Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:52.174Z"
+    "lastFetched": "2026-12-06T22:42:25.659Z"
   },
   {
     "id": "Sreenivas-Sadhu-Prabhakara/claude-code-tweaks",
@@ -227197,10 +227200,10 @@
     ],
     "builtWithClaude": true,
     "stars": 0,
-    "lastCommitDate": "2026-11-25T03:38:06Z",
+    "lastCommitDate": "2026-12-06T03:38:14Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:52.828Z"
+    "lastFetched": "2026-12-06T22:42:26.286Z"
   },
   {
     "id": "francefaraz/ClaudeLine",
@@ -227228,7 +227231,7 @@
     "lastCommitDate": "2026-11-17T11:13:02Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:53.399Z"
+    "lastFetched": "2026-12-06T22:42:26.884Z"
   },
   {
     "id": "YusukeIt0/tsai-usage-bar",
@@ -227253,12 +227256,12 @@
       "rate-limit-monitoring"
     ],
     "builtWithClaude": true,
-    "stars": 0,
-    "lastCommitDate": "2026-11-24T16:26:55Z",
+    "stars": 2,
+    "lastCommitDate": "2026-12-02T15:45:57Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:53.934Z",
-    "latestRelease": "v0.1.24"
+    "lastFetched": "2026-12-06T22:42:27.465Z",
+    "latestRelease": "v0.1.28"
   },
   {
     "id": "andeplane/swarmbell",
@@ -227287,7 +227290,7 @@
     "lastCommitDate": "2026-11-25T13:09:13Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:54.456Z",
+    "lastFetched": "2026-12-06T22:42:28.010Z",
     "latestRelease": "v0.5.2"
   },
   {
@@ -227318,7 +227321,7 @@
     "lastCommitDate": "2026-11-19T15:43:24Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:55.005Z"
+    "lastFetched": "2026-12-06T22:42:28.742Z"
   },
   {
     "id": "SuperCrafterTS/ccusage-bar",
@@ -227348,7 +227351,7 @@
     "lastCommitDate": "2026-11-17T22:49:42Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:55.637Z"
+    "lastFetched": "2026-12-06T22:42:29.363Z"
   },
   {
     "id": "hsxcix/AIUsageBar",
@@ -227377,7 +227380,7 @@
     "lastCommitDate": "2026-11-23T23:53:02Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:56.164Z",
+    "lastFetched": "2026-12-06T22:42:29.983Z",
     "latestRelease": "v0.3"
   },
   {
@@ -227402,10 +227405,10 @@
     ],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-11-24T05:20:12Z",
-    "openIssues": 0,
+    "lastCommitDate": "2026-12-01T10:04:30Z",
+    "openIssues": 2,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:56.674Z",
+    "lastFetched": "2026-12-06T22:42:30.580Z",
     "latestRelease": "v0.2.1"
   },
   {
@@ -227433,7 +227436,7 @@
     "lastCommitDate": "2026-11-17T09:59:22Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:57.285Z"
+    "lastFetched": "2026-12-06T22:42:31.207Z"
   },
   {
     "id": "MrSinux/ClaudeUsageMeter",
@@ -227463,7 +227466,7 @@
     "lastCommitDate": "2026-11-17T13:45:21Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:57.875Z",
+    "lastFetched": "2026-12-06T22:42:31.775Z",
     "latestRelease": "v1.0.0"
   },
   {
@@ -227493,10 +227496,10 @@
     ],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-11-18T09:56:42Z",
+    "lastCommitDate": "2026-12-01T04:29:25Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:58.384Z",
+    "lastFetched": "2026-12-06T22:42:32.426Z",
     "latestRelease": "v0.5.0"
   },
   {
@@ -227528,7 +227531,7 @@
     "lastCommitDate": "2026-11-21T09:17:10Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T00:04:58.915Z"
+    "lastFetched": "2026-12-06T22:42:33.092Z"
   },
   {
     "id": "FuzulsFriend/claude-usage-limits",
@@ -236932,10 +236935,11 @@
     ],
     "builtWithClaude": true,
     "stars": 0,
-    "lastCommitDate": "2026-11-26T06:55:24Z",
+    "lastCommitDate": "2026-12-04T12:53:15Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T07:10:26.833Z"
+    "lastFetched": "2026-12-06T22:43:17.517Z",
+    "latestRelease": "v0.6.17"
   },
   {
     "id": "vexsadev/claude-usage-widget",
@@ -236965,10 +236969,11 @@
     ],
     "builtWithClaude": true,
     "stars": 0,
-    "lastCommitDate": "2026-11-26T06:02:07Z",
+    "lastCommitDate": "2026-11-27T07:59:41Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T07:10:26.833Z"
+    "lastFetched": "2026-12-06T22:43:18.181Z",
+    "latestRelease": "v2.0.0"
   },
   {
     "id": "jhotzfoto/UsageBarApp",
@@ -236998,10 +237003,11 @@
     ],
     "builtWithClaude": true,
     "stars": 0,
-    "lastCommitDate": "2026-11-26T05:55:45Z",
+    "lastCommitDate": "2026-12-04T19:33:34Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T07:10:26.833Z"
+    "lastFetched": "2026-12-06T22:43:18.893Z",
+    "latestRelease": "v0.15.2"
   },
   {
     "id": "2giwon/claude-usage-bar",
@@ -237028,10 +237034,11 @@
     ],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-11-26T02:37:57Z",
+    "lastCommitDate": "2026-11-30T05:07:49Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T07:10:26.833Z"
+    "lastFetched": "2026-12-06T22:43:19.468Z",
+    "latestRelease": "v0.4.0"
   },
   {
     "id": "SXKDZ/usage-monitor",
@@ -237059,10 +237066,10 @@
     ],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-11-26T05:55:53Z",
+    "lastCommitDate": "2026-12-05T09:59:30Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T07:10:26.833Z"
+    "lastFetched": "2026-12-06T22:43:20.170Z"
   },
   {
     "id": "MDYUS/claude-extender",
@@ -237090,7 +237097,7 @@
     "lastCommitDate": "2026-11-26T05:37:03Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T07:10:26.833Z"
+    "lastFetched": "2026-12-06T22:43:20.743Z"
   },
   {
     "id": "kypexfly/switch",
@@ -237120,10 +237127,10 @@
     ],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-11-26T04:49:07Z",
+    "lastCommitDate": "2026-12-01T04:13:40Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T07:10:26.833Z"
+    "lastFetched": "2026-12-06T22:43:21.362Z"
   },
   {
     "id": "hiepkhach1005/VibeQuota",
@@ -237150,11 +237157,12 @@
       "multi-account"
     ],
     "builtWithClaude": true,
-    "stars": 1,
-    "lastCommitDate": "2026-11-26T05:26:51Z",
+    "stars": 0,
+    "lastCommitDate": "2026-12-01T06:51:45Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T07:10:26.833Z"
+    "lastFetched": "2026-12-06T22:43:21.955Z",
+    "latestRelease": "v1.0.11"
   },
   {
     "id": "ewan147/IA-Usage",
@@ -237179,11 +237187,11 @@
       "cursor-sync"
     ],
     "builtWithClaude": null,
-    "stars": 0,
-    "lastCommitDate": "2026-11-26T00:43:29Z",
+    "stars": 1,
+    "lastCommitDate": "2026-11-26T07:43:28Z",
     "openIssues": 1,
     "archived": false,
-    "lastFetched": "2026-11-26T07:10:26.833Z"
+    "lastFetched": "2026-12-06T22:43:22.561Z"
   },
   {
     "id": "cesarkali/ai-usage-file",
@@ -237210,11 +237218,11 @@
       "desktop-app"
     ],
     "builtWithClaude": null,
-    "stars": 0,
+    "stars": 1,
     "lastCommitDate": "2026-11-26T00:10:03Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T07:10:26.833Z"
+    "lastFetched": "2026-12-06T22:43:23.373Z"
   },
   {
     "id": "the-arma-of-owl/plasma-ai-quota",
@@ -237246,7 +237254,7 @@
     "lastCommitDate": "2026-11-25T23:14:14Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T07:10:26.833Z"
+    "lastFetched": "2026-12-06T22:43:23.991Z"
   },
   {
     "id": "bestbrian/claude-usage-line",
@@ -237274,10 +237282,10 @@
     ],
     "builtWithClaude": null,
     "stars": 1,
-    "lastCommitDate": "2026-11-26T05:40:21Z",
+    "lastCommitDate": "2026-12-01T19:54:36Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T07:10:26.833Z"
+    "lastFetched": "2026-12-06T22:43:24.617Z"
   },
   {
     "id": "d4kshn/claude-statusline",
@@ -237306,7 +237314,7 @@
     "lastCommitDate": "2026-11-26T02:31:04Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T07:10:26.833Z"
+    "lastFetched": "2026-12-06T22:43:25.204Z"
   },
   {
     "id": "StevenNaliwajka/claude-accounts",
@@ -237332,10 +237340,11 @@
     ],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-11-26T06:39:04Z",
+    "lastCommitDate": "2026-12-03T00:57:50Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T07:10:26.833Z"
+    "lastFetched": "2026-12-06T22:43:25.787Z",
+    "latestRelease": "v0.2.0"
   },
   {
     "id": "Cpleasance/token-runway",
@@ -237362,10 +237371,11 @@
     ],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-11-26T04:32:16Z",
+    "lastCommitDate": "2026-11-28T03:20:30Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T07:10:26.833Z"
+    "lastFetched": "2026-12-06T22:43:26.371Z",
+    "latestRelease": "v0.2.7"
   },
   {
     "id": "PikaChewey/Tutto",
@@ -237388,38 +237398,10 @@
     ],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-11-26T03:10:04Z",
+    "lastCommitDate": "2026-11-28T18:48:24Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T07:10:26.833Z"
-  },
-  {
-    "id": "codeaz-org/UsageBar",
-    "name": "UsageBar",
-    "author": "codeaz-org",
-    "repoURL": "https://github.com/codeaz-org/UsageBar",
-    "description": "macOS menu bar meters for your Claude, Amp and Grok usage",
-    "category": "macOS Native",
-    "platforms": [
-      "macos"
-    ],
-    "language": "Swift",
-    "authMethod": [
-      "Browser Cookie Auto-detect"
-    ],
-    "features": [
-      "menu-bar-meters",
-      "multi-provider",
-      "session-persistence",
-      "live-reload",
-      "visual-alerts"
-    ],
-    "builtWithClaude": true,
-    "stars": 0,
-    "lastCommitDate": "2026-11-26T07:06:50Z",
-    "openIssues": 0,
-    "archived": false,
-    "lastFetched": "2026-11-26T07:10:26.833Z"
+    "lastFetched": "2026-12-06T22:43:26.977Z"
   },
   {
     "id": "bilibalashadowpaw/PawGauge",
@@ -237448,10 +237430,11 @@
     ],
     "builtWithClaude": true,
     "stars": 0,
-    "lastCommitDate": "2026-11-26T04:47:35Z",
+    "lastCommitDate": "2026-11-27T03:53:49Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T07:10:26.833Z"
+    "lastFetched": "2026-12-06T22:43:28.173Z",
+    "latestRelease": "v0.4.43"
   },
   {
     "id": "nhh216/claude-quota-menubar",
@@ -237481,7 +237464,7 @@
     "lastCommitDate": "2026-11-26T04:41:56Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T07:10:26.833Z"
+    "lastFetched": "2026-12-06T22:43:28.823Z"
   },
   {
     "id": "oz20matto/Tokenmaxxing",
@@ -237509,10 +237492,10 @@
     ],
     "builtWithClaude": null,
     "stars": 0,
-    "lastCommitDate": "2026-11-26T04:21:50Z",
+    "lastCommitDate": "2026-12-06T12:21:19Z",
     "openIssues": 0,
     "archived": false,
-    "lastFetched": "2026-11-26T07:10:26.833Z"
+    "lastFetched": "2026-12-06T22:43:29.431Z"
   },
   {
     "id": "fabianimv/claude-usage-extension",
