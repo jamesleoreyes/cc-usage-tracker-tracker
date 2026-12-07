@@ -3478,5 +3478,23 @@
     "reason": "This is a configuration manager for Claude Code agent rules, not a usage tracker; it manages team rule application but does not display, measure, or report Claude usage metrics.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-06T19:59:19.069Z"
+  },
+  {
+    "id": "danielc852/claudeswitch",
+    "reason": "ClaudeSwitch is an account switcher/manager with no usage display, measurement, or reporting features; it only manages which Claude Code account is active, not Claude usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-07T06:40:05.775Z"
+  },
+  {
+    "id": "hufuman/LidKeeper",
+    "reason": "LidKeeper is a macOS utility to keep machines awake for running AI agents like Claude Code, but it does not display, measure, or report Claude usage (tokens, cost, rate limits) as a feature — it only enables the infrastructure for long-running tasks.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-07T06:40:09.405Z"
+  },
+  {
+    "id": "justinwilliames/comet-by-orbit",
+    "reason": "Comet is a voice dictation tool for macOS that integrates with Claude Code for hands-free control, but does not display, measure, or report Claude usage metrics as a feature—it is a productivity/accessibility tool, not a usage tracker.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-07T06:40:13.462Z"
   }
 ]
