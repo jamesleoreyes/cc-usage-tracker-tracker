@@ -3526,5 +3526,53 @@
     "reason": "Lidawake is a Mac sleep-prevention utility for Claude Code sessions, not a usage tracker—it monitors Claude Code activity to control system sleep, not to measure or display Claude usage metrics.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-08T01:28:18.711Z"
+  },
+  {
+    "id": "armadavalor/armada-of-claude-public",
+    "reason": "Armada of Claude is a Claude Code setup kit and plugin system with statusline quota display, but its primary purpose is configuration, orchestration, and project memory management rather than usage tracking; the statusline shows quota percentage but does not substantially measure or report Claude usage.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-08T17:49:06.331Z"
+  },
+  {
+    "id": "YaroslavMatushevych/matushevych-skills",
+    "reason": "This is a collection of Claude Code skills/plugins for code review, commits, and presentations — none of which display or measure Claude usage as a feature; the context-budget-statusline shows token count but is a utility for context management, not a usage tracker.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-08T17:49:14.301Z"
+  },
+  {
+    "id": "Viprasol-Tech/api-security-review",
+    "reason": "This is an AI agent skill for API security review against OWASP standards, not a Claude usage tracker; it does not display, measure, or report Claude/Claude Code usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-08T17:49:24.970Z"
+  },
+  {
+    "id": "k4riot/sway",
+    "reason": "Sway is a multi-model orchestration tool that switches between Claude Code and other models on rate limits, but does not display or report Claude usage (tokens, cost, quotas) as a substantial feature—it is an agent runner, not a usage tracker.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-08T17:49:29.200Z"
+  },
+  {
+    "id": "kuznetsov-digital/agent-handoff",
+    "reason": "This project is a session handoff and task state manager for Claude Code and other agents, not a Claude usage tracker; it does not display, measure, or report Claude token usage, costs, or quotas as a feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-08T17:49:32.904Z"
+  },
+  {
+    "id": "plumbnote/plumbcode",
+    "reason": "PlumbCode is a task orchestrator and provider router that detects rate limits and hands off work between AI coding providers, but does not display, measure, or report Claude usage (tokens, cost, quotas) as a feature—it only manages failover when limits occur.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-08T17:49:37.184Z"
+  },
+  {
+    "id": "wjayesh/spaceguard",
+    "reason": "SpaceGuard is a disk management and space recovery tool for macOS agents, not a Claude usage tracker; it manages disk resources for agents but does not display, measure, or report Claude token usage, costs, or quotas.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-08T17:49:51.983Z"
+  },
+  {
+    "id": "usongon/ember",
+    "reason": "Ember is a power management utility that detects Claude Code activity to prevent sleep, not a usage tracker that measures, displays, or reports Claude consumption metrics like tokens, cost, or quotas.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-08T17:49:55.299Z"
   }
 ]
