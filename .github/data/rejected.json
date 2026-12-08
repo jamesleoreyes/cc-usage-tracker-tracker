@@ -3496,5 +3496,35 @@
     "reason": "Comet is a voice dictation tool for macOS that integrates with Claude Code for hands-free control, but does not display, measure, or report Claude usage metrics as a feature—it is a productivity/accessibility tool, not a usage tracker.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-07T06:40:13.462Z"
+  },
+  {
+    "id": "ShowerThoughtAlchemist/alfred-claude-usage-toggle",
+    "reason": "This is a toggle/launcher for a Claude usage tracker (Usage Monitor for Claude AI), not itself a tracker—it displays no usage data, only controls visibility of another app's panel.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-08T01:27:11.015Z"
+  },
+  {
+    "id": "mikaeltorni/linux_coding_agents_status_bar",
+    "reason": "This is a statusline/TUI configuration toolkit for multiple coding agents (Claude Code, Codex, Qwen, etc.) but does not display, measure, or report Claude usage metrics as a primary feature—it configures display fields for agent CLIs without tracking usage data.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-12-08T01:27:48.060Z"
+  },
+  {
+    "id": "srinixrao/agenthandoff",
+    "reason": "This is an agent handoff/context-switching tool that helps manage transitions between AI coding assistants when rate limits are hit, not a tracker that measures or reports Claude usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-08T01:28:05.815Z"
+  },
+  {
+    "id": "AcrylicMadness/NoSleepTillClaude",
+    "reason": "This project prevents sleep while Claude is running but does not display, measure, or report Claude usage; it is a utility that reacts to Claude's presence, not a tracker of its consumption.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-08T01:28:08.720Z"
+  },
+  {
+    "id": "coldboxer007/lidawake",
+    "reason": "Lidawake is a Mac sleep-prevention utility for Claude Code sessions, not a usage tracker—it monitors Claude Code activity to control system sleep, not to measure or display Claude usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-08T01:28:18.711Z"
   }
 ]
