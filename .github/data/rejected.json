@@ -3574,5 +3574,23 @@
     "reason": "Ember is a power management utility that detects Claude Code activity to prevent sleep, not a usage tracker that measures, displays, or reports Claude consumption metrics like tokens, cost, or quotas.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-08T17:49:55.299Z"
+  },
+  {
+    "id": "jorden-parker/cc-settings",
+    "reason": "This project is a terminal UI for editing Claude Code settings and building status lines, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a feature—it manages configuration only.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-09T20:07:30.913Z"
+  },
+  {
+    "id": "edouardpagnier/greenhouse",
+    "reason": "Greenhouse is a Claude Code session manager and topic organizer, not a Claude usage tracker—it displays session state and plant vigor but does not measure, display, or report Claude token usage, costs, rate limits, or consumption metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-09T20:07:37.522Z"
+  },
+  {
+    "id": "alexandre2120/turnos",
+    "reason": "Turnos is an account switcher/profile manager for running multiple Claude accounts simultaneously, not a usage tracker; it displays no Claude usage metrics, tokens, costs, or rate limits.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-09T20:07:44.003Z"
   }
 ]
