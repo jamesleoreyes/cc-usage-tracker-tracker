@@ -3592,5 +3592,35 @@
     "reason": "Turnos is an account switcher/profile manager for running multiple Claude accounts simultaneously, not a usage tracker; it displays no Claude usage metrics, tokens, costs, or rate limits.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-09T20:07:44.003Z"
+  },
+  {
+    "id": "bcom-foundation/bcom-agent-faces",
+    "reason": "This project displays agent session state (valence, arousal, planning metrics) in status lines and a floating window, but does not track Claude usage metrics like tokens, costs, rate limits, or quotas—it visualizes agent behavioral state instead.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-10T13:23:26.766Z"
+  },
+  {
+    "id": "workforankityadav-netizen/time-left",
+    "reason": "This is a progress and ETA tracking skill for AI agents (Claude Code, Antigravity, Codex) that monitors video rendering tasks—not Claude usage itself (tokens, costs, rate limits, or consumption metrics).",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-10T13:23:30.229Z"
+  },
+  {
+    "id": "milad-ahmd/api-auth-auditor",
+    "reason": "This is an agent skill for API security auditing that does not display, measure, or report Claude usage; it is a utility skill for Claude Code and similar agents, not a usage tracker.",
+    "confidence": 0.98,
+    "rejectedAt": "2026-12-10T13:23:40.052Z"
+  },
+  {
+    "id": "danielbelter/slopi-site",
+    "reason": "This repository is the website and update feed infrastructure for Slopi, not the tracker application itself; it contains no usage-tracking functionality, only static site and release pipeline metadata.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-10T13:23:42.765Z"
+  },
+  {
+    "id": "LeiZiKang/fuck-anthropic-guard",
+    "reason": "This is a network security/filtering tool for routing Claude Desktop and Claude Code traffic through Surge; it does not display, measure, or report Claude usage (tokens, cost, rate limits, quotas) as a feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-10T13:23:49.507Z"
   }
 ]
