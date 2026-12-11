@@ -3622,5 +3622,11 @@
     "reason": "This is a network security/filtering tool for routing Claude Desktop and Claude Code traffic through Surge; it does not display, measure, or report Claude usage (tokens, cost, rate limits, quotas) as a feature.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-10T13:23:49.507Z"
+  },
+  {
+    "id": "rafaelcesartec/claude-switcher",
+    "reason": "This is an account switcher/pooler for Claude, not a usage tracker—it manages multiple accounts but does not display, measure, or report Claude usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-11T08:59:46.066Z"
   }
 ]
