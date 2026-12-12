@@ -3652,5 +3652,41 @@
     "reason": "walle is a cleanup utility for Claude Code artifacts that does not display, measure, or report Claude usage as a substantial feature; it manages disk space instead.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-12T05:18:46.158Z"
+  },
+  {
+    "id": "IanButterworth/claude-progress",
+    "reason": "This is a Claude Code plugin for displaying job progress in the status line, not for tracking Claude usage itself; it optimizes Claude's interaction patterns but does not measure, display, or report Claude token/cost/usage metrics.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-12-12T21:43:59.001Z"
+  },
+  {
+    "id": "YousifSarmad/claude-pet",
+    "reason": "Claude Pet is a gamified wellness companion in Claude Code that reacts to commits and coding patterns, but it does not display, measure, or report Claude usage (tokens, cost, rate limits, quotas, sessions, context) as a substantial feature—it tracks developer habits and health instead.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-12T21:44:05.745Z"
+  },
+  {
+    "id": "mmmmmmmadman/Trans3",
+    "reason": "Trans3 is a translation and currency conversion tool powered by Claude; it does not display, measure, or report Claude usage metrics as a feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-12T21:44:14.416Z"
+  },
+  {
+    "id": "CJHwong/remote-come-troll",
+    "reason": "This project monitors Claude Code and Codex session status across machines but does not display, measure, or report Claude usage metrics (tokens, cost, rate limits); it tracks session activity and notifications instead.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-12-12T21:44:20.815Z"
+  },
+  {
+    "id": "nasiridrishi/claude-spaces",
+    "reason": "Claude Spaces is an account manager and profile launcher for multiple Claude Desktop instances, not a usage tracker—it does not display, measure, or report Claude usage, tokens, costs, or rate limits.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-12T21:44:29.278Z"
+  },
+  {
+    "id": "antwllm/router-for-claude",
+    "reason": "Router for Claude is an account/instance multiplexer that routes sign-ins and links between Claude Desktop instances, but does not display, measure, or report Claude usage (tokens, cost, rate limits, quotas, or sessions) as a feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-12T21:44:32.201Z"
   }
 ]
