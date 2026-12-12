@@ -3628,5 +3628,29 @@
     "reason": "This is an account switcher/pooler for Claude, not a usage tracker—it manages multiple accounts but does not display, measure, or report Claude usage metrics.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-11T08:59:46.066Z"
+  },
+  {
+    "id": "fischerlord/claudeCode",
+    "reason": "Appears to be a personal collection of statusline and UI modifications for Claude interaction, but lacks evidence of usage tracking as a substantial feature.",
+    "confidence": 0.75,
+    "rejectedAt": "2026-12-12T05:18:23.553Z"
+  },
+  {
+    "id": "hugomrdz/agent-beacon",
+    "reason": "Agent Beacon monitors and displays the status of Codex, Claude Code, and Antigravity CLI agent sessions in a menu bar UI, but does not measure, display, or report Claude usage metrics (tokens, cost, rate limits, quotas) — it tracks agent activity and approval/input states rather than usage data.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-12T05:18:41.062Z"
+  },
+  {
+    "id": "gem7318/smallknock",
+    "reason": "SmallKnock aggregates and displays Claude Code questions but does not track, measure, or report Claude usage metrics (tokens, cost, rate limits, quotas, or sessions); it is a question management interface, not a usage tracker.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-12T05:18:43.814Z"
+  },
+  {
+    "id": "sidharthrajaram/walle",
+    "reason": "walle is a cleanup utility for Claude Code artifacts that does not display, measure, or report Claude usage as a substantial feature; it manages disk space instead.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-12T05:18:46.158Z"
   }
 ]
