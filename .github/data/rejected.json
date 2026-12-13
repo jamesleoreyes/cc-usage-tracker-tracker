@@ -3688,5 +3688,23 @@
     "reason": "Router for Claude is an account/instance multiplexer that routes sign-ins and links between Claude Desktop instances, but does not display, measure, or report Claude usage (tokens, cost, rate limits, quotas, or sessions) as a feature.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-12T21:44:32.201Z"
+  },
+  {
+    "id": "ruban-24/snoozy",
+    "reason": "Snoozy is a keep-awake utility for coding agents, not a Claude usage tracker—it monitors agent work state to prevent sleep, not track tokens, cost, or usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-13T12:00:36.327Z"
+  },
+  {
+    "id": "ardakaano/tangbell",
+    "reason": "Tangbell is a session status monitor and notification companion for Claude Code and OpenCode, but does not display, measure, or report Claude usage metrics (tokens, cost, rate limits) as a substantial feature—it tracks agent session lifecycle state only.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-12-13T12:00:47.980Z"
+  },
+  {
+    "id": "JayWu07291/agy-statusline",
+    "reason": "This is a statusline plugin for Google Antigravity CLI that displays Gemini and third-party model usage metrics, not Claude usage—it does not track Claude specifically and thus does not qualify for the Claude tracker registry.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-13T12:00:58.451Z"
   }
 ]
