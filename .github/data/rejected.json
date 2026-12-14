@@ -3706,5 +3706,17 @@
     "reason": "This is a statusline plugin for Google Antigravity CLI that displays Gemini and third-party model usage metrics, not Claude usage—it does not track Claude specifically and thus does not qualify for the Claude tracker registry.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-13T12:00:58.451Z"
+  },
+  {
+    "id": "Eric-Jalal/ZellijChad",
+    "reason": "ZellijChad is a terminal multiplexer enhancement with Claude Code session management and display, but does not measure or report Claude usage metrics (tokens, cost, rate limits), making it a session manager rather than a usage tracker.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-12-14T03:42:38.893Z"
+  },
+  {
+    "id": "Aayush9029/RamDisk",
+    "reason": "RamDisk is a storage optimization tool for coding agents (including Claude Code) that manages temporary files in RAM, but does not display, measure, or report Claude usage metrics as a feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-14T03:43:00.429Z"
   }
 ]
