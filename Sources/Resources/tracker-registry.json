@@ -255416,5 +255416,874 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2026-12-14T03:43:22.504Z"
+  },
+  {
+    "id": "prateeekphukar/claude-usage-monitor",
+    "name": "claude-usage-monitor",
+    "author": "prateeekphukar",
+    "repoURL": "https://github.com/prateeekphukar/claude-usage-monitor",
+    "description": "See your Claude 5-hour and weekly limits live on Android, iPhone, Windows and the web, with pace forecasts, alerts, history and a home-screen widget. Unofficial and free.",
+    "category": "Web Dashboard",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux",
+      "android",
+      "ios",
+      "web"
+    ],
+    "language": "HTML",
+    "authMethod": [
+      "Browser Cookie Auto-detect",
+      "OAuth Token"
+    ],
+    "features": [
+      "5-hour-limits",
+      "weekly-limits",
+      "pace-forecasts",
+      "usage-history",
+      "alerts",
+      "android-widget",
+      "multi-provider",
+      "rate-limit-tracking"
+    ],
+    "builtWithClaude": true,
+    "stars": 1,
+    "lastCommitDate": "2026-12-14T16:39:03Z",
+    "openIssues": 8,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "Rubyadvice/Coda",
+    "name": "Coda",
+    "author": "Rubyadvice",
+    "repoURL": "https://github.com/Rubyadvice/Coda",
+    "description": "Claude usage widget for Mac and iPhone",
+    "category": "macOS Native",
+    "platforms": [
+      "macos",
+      "ios"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Key",
+      "API Key"
+    ],
+    "features": [
+      "5-hour-session-limit",
+      "weekly-quota",
+      "model-specific-limits",
+      "menu-bar-display",
+      "lock-screen-widgets",
+      "pace-tracking",
+      "icloud-sync"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-14T20:57:10Z",
+    "openIssues": 1,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "vaishnavi-sundar/claude-usage-widget",
+    "name": "claude-usage-widget",
+    "author": "vaishnavi-sundar",
+    "repoURL": "https://github.com/vaishnavi-sundar/claude-usage-widget",
+    "description": "macOS menu bar widget showing your Claude plan usage, including Claude Duet credit",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "HTML",
+    "authMethod": [
+      "Session Cookie",
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "menu-bar-widget",
+      "usage-visualization",
+      "session-tracking",
+      "rate-limit-display",
+      "promotional-credit-tracking",
+      "weekly-limits",
+      "24-hour-caps",
+      "dark-mode"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-14T17:41:55Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "MustaphaAlioglou/claude-glass-usage",
+    "name": "claude-glass-usage",
+    "author": "MustaphaAlioglou",
+    "repoURL": "https://github.com/MustaphaAlioglou/claude-glass-usage",
+    "description": "Unofficial Claude usage widget for KDE Plasma 6 in liquid-glass style",
+    "category": "Statusline",
+    "platforms": [
+      "linux"
+    ],
+    "language": "QML",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "usage-rings",
+      "weekly-breakdown",
+      "context-size",
+      "rate-limits",
+      "session-tracking",
+      "glass-aesthetic"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-14T12:29:37Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "mg-i-roc-maz/ai-limits",
+    "name": "ai-limits",
+    "author": "mg-i-roc-maz",
+    "repoURL": "https://github.com/mg-i-roc-maz/ai-limits",
+    "description": "macOS menu bar app showing your Claude usage limits (5-hour, weekly, Fable) with time to reset",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "5-hour-window",
+      "weekly-limit",
+      "burn-rate-alerts",
+      "multi-provider",
+      "menu-bar-display",
+      "auto-update",
+      "per-model-limits"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-14T18:08:32Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "kitsunejai/AiUsageMonitor",
+    "name": "AiUsageMonitor",
+    "author": "kitsunejai",
+    "repoURL": "https://github.com/kitsunejai/AiUsageMonitor",
+    "description": "Windows 11 taskbar usage monitor (5h / weekly rings + Fluent popup) for Claude Code, Antigravity (Gemini & Claude/GPT), and Codex — EN/JA bilingual",
+    "category": "Statusline",
+    "platforms": [
+      "windows"
+    ],
+    "language": "C#",
+    "authMethod": [
+      "Session Key"
+    ],
+    "features": [
+      "5h-rolling-window",
+      "7-day-quota",
+      "multi-provider",
+      "taskbar-rings",
+      "fluent-ui",
+      "bilingual",
+      "auto-updater"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-14T21:30:22Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "woinsilva/agent-monitor",
+    "name": "agent-monitor",
+    "author": "woinsilva",
+    "repoURL": "https://github.com/woinsilva/agent-monitor",
+    "description": "Local dashboard that visualizes Claude Code, Codex and other AI coding agents as a live pixel-art office. Tracks session activity, approval requests, file conflicts, tests, token usage and reports, with optional desktop and phone notifications.",
+    "category": "Web Dashboard",
+    "platforms": [
+      "web"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "JSONL Log Parsing",
+      "Traffic Capture"
+    ],
+    "features": [
+      "token-usage",
+      "cost-estimation",
+      "multi-agent-tracking",
+      "session-monitoring",
+      "approval-alerts",
+      "test-run-tracking",
+      "file-conflict-detection",
+      "desktop-notifications"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-14T20:47:48Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "pargee/plasma2000-ai-quota",
+    "name": "plasma2000-ai-quota",
+    "author": "pargee",
+    "repoURL": "https://github.com/pargee/plasma2000-ai-quota",
+    "description": "Windows 2000 / Plasma2000 styled KDE Plasma 6 widget tracking Antigravity, Codex, and Claude Code usage limits and burn rates",
+    "category": "Übersicht Widget",
+    "platforms": [
+      "linux"
+    ],
+    "language": "QML",
+    "authMethod": [
+      "API Key",
+      "Session Key",
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "multi-provider-tracking",
+      "burn-rate-alerts",
+      "pace-ratio-telemetry",
+      "eta-to-limit",
+      "local-caching",
+      "themeable-ui"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-14T20:45:06Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "andremorata/fumes",
+    "name": "fumes",
+    "author": "andremorata",
+    "repoURL": "https://github.com/andremorata/fumes",
+    "description": "Menu bar usage tracker for Claude Code, Codex and Gemini on macOS",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "multi-provider-tracking",
+      "usage-percentages",
+      "quota-windows",
+      "alert-thresholds",
+      "history-30-days",
+      "forecast-predictions",
+      "menu-bar-display"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-14T18:54:10Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "mikouaji/usage-stats",
+    "name": "usage-stats",
+    "author": "mikouaji",
+    "repoURL": "https://github.com/mikouaji/usage-stats",
+    "description": "a simple widget app for previewing claude code and opencode usage",
+    "category": "Waybar Module",
+    "platforms": [
+      "linux"
+    ],
+    "language": "Go",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "claude-code-limits",
+      "opencode-limits",
+      "5-hour-window",
+      "weekly-limits",
+      "monthly-limits",
+      "compact-mode",
+      "cli-status",
+      "rate-limit-awareness"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-14T22:22:21Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "Oli-thorn/claude-plasma-widgets",
+    "name": "claude-plasma-widgets",
+    "author": "Oli-thorn",
+    "repoURL": "https://github.com/Oli-thorn/claude-plasma-widgets",
+    "description": "KDE Plasma 6 widgets for Claude Code: a pixel crab per session, plus 5h/weekly usage bars",
+    "category": "Waybar Module",
+    "platforms": [
+      "linux"
+    ],
+    "language": "QML",
+    "authMethod": [
+      "Traffic Capture"
+    ],
+    "features": [
+      "session-status",
+      "usage-bars",
+      "rate-limit-tracking",
+      "session-animations",
+      "desktop-notifications",
+      "usage-estimates"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-14T19:52:09Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "dnrjke/AIquota",
+    "name": "AIquota",
+    "author": "dnrjke",
+    "repoURL": "https://github.com/dnrjke/AIquota",
+    "description": "A lightweight Windows desktop widget for monitoring remaining usage quotas and reset times across Claude Code, Codex, Antigravity, and Cursor.",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "windows"
+    ],
+    "language": "C#",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "multi-provider-quota",
+      "reset-countdown",
+      "customizable-layout",
+      "visual-bars",
+      "multiple-languages"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-14T09:38:56Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "windagency/cc-statusline",
+    "name": "cc-statusline",
+    "author": "windagency",
+    "repoURL": "https://github.com/windagency/cc-statusline",
+    "description": "A global Claude Code statusline for keeping an eye on context, cache, cost and plan limits while you work",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "language": "Unknown",
+    "authMethod": [],
+    "features": [
+      "context-tracking",
+      "cache-monitoring",
+      "cost-tracking",
+      "plan-limits"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-15T00:43:41Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "yazi-dev/yAI-Usage",
+    "name": "yAI-Usage",
+    "author": "yazi-dev",
+    "repoURL": "https://github.com/yazi-dev/yAI-Usage",
+    "description": "Claude Code ve Codex limitlerinin ne kadarı kaldığını, Claude, Codex ve Gemini token kullanımını gösteren Windows tepsi paneli. Oturum jetonu kullanmaz, yalnızca Python standart kütüphanesi.",
+    "category": "Statusline",
+    "platforms": [
+      "windows"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "claude-code-limits",
+      "token-usage",
+      "rate-limits",
+      "multi-provider",
+      "cost-estimation",
+      "daily-graph",
+      "demo-mode",
+      "privacy-first"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-15T00:06:29Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "kenhuangus/agent-statusline",
+    "name": "agent-statusline",
+    "author": "kenhuangus",
+    "repoURL": "https://github.com/kenhuangus/agent-statusline",
+    "description": "Session-awareness status lines (context, cost, plan quota used vs left) for Grok Build/Cursor agent, agy and Claude Code on Windows",
+    "category": "Statusline",
+    "platforms": [
+      "windows"
+    ],
+    "language": "PowerShell",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "context-window-display",
+      "cost-tracking",
+      "plan-quota-tracking",
+      "multi-agent-support",
+      "session-awareness",
+      "token-usage-bar"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-15T00:05:59Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "LaBDF/claude-plugins",
+    "name": "claude-plugins",
+    "author": "LaBDF",
+    "repoURL": "https://github.com/LaBDF/claude-plugins",
+    "description": "Claude Code plugins: quota in your status line (quota-bar), a guard against hidden quota spend (guard-lite), and the Quota Saver Kit.",
+    "category": "Claude Code Plugin",
+    "platforms": [],
+    "language": "Python",
+    "authMethod": [],
+    "features": [
+      "quota-status-line",
+      "usage-warnings",
+      "rate-limit-alerts",
+      "hidden-call-guard",
+      "command-blocker",
+      "autosave-git"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-14T16:58:13Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "LittlePlanetoid/tokenbar",
+    "name": "tokenbar",
+    "author": "LittlePlanetoid",
+    "repoURL": "https://github.com/LittlePlanetoid/tokenbar",
+    "description": "Claude Code plugin: the status line bar with context fill, tokens and the 5-hour window, around your own status line text.",
+    "category": "Claude Code Plugin",
+    "platforms": [],
+    "language": "TypeScript",
+    "authMethod": [],
+    "features": [
+      "context-window-fill",
+      "token-count",
+      "rate-limit-window",
+      "5-hour-quota",
+      "idle-countdown",
+      "custom-statusline-integration"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-14T22:23:36Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "TristanMaurier98/claude-windows-kit",
+    "name": "claude-windows-kit",
+    "author": "TristanMaurier98",
+    "repoURL": "https://github.com/TristanMaurier98/claude-windows-kit",
+    "description": "Kit Claude Code pour Windows : WezTerm, status line, analyseur d'usage, skills et agents sur mesure",
+    "category": "CLI/Terminal",
+    "platforms": [
+      "windows"
+    ],
+    "language": "PowerShell",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "usage-analysis",
+      "context-window-monitoring",
+      "cost-tracking",
+      "cache-tracking",
+      "rate-limit-monitoring",
+      "statusline-display",
+      "custom-skills",
+      "session-persistence"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-14T18:30:43Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "Gilmar666-git/claude-barra-retomar",
+    "name": "claude-barra-retomar",
+    "author": "Gilmar666-git",
+    "repoURL": "https://github.com/Gilmar666-git/claude-barra-retomar",
+    "description": "Barra de estado para Claude Code en Windows: retomar sesiones, control remoto y límites de uso. Status line for Claude Code on Windows.",
+    "category": "Statusline",
+    "platforms": [
+      "windows"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "session-resumption",
+      "remote-control-status",
+      "usage-limits",
+      "token-tracking",
+      "cost-estimation",
+      "context-display"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-14T14:12:02Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "ahuili/cli-statusline",
+    "name": "cli-statusline",
+    "author": "ahuili",
+    "repoURL": "https://github.com/ahuili/cli-statusline",
+    "description": "Unified, mobile-responsive 2-row status line for Antigravity CLI, Codex CLI, and Claude Code (speed, TTFT, cost, cache, quota, git)",
+    "category": "Statusline",
+    "platforms": [
+      "web"
+    ],
+    "language": "Python",
+    "authMethod": [],
+    "features": [
+      "usage-display",
+      "cost-tracking",
+      "token-speed",
+      "ttft-latency",
+      "cache-percentage",
+      "quota-countdown",
+      "multi-cli-support",
+      "mobile-responsive"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-14T14:09:32Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "enspyrco/claude_code_as_model",
+    "name": "claude_code_as_model",
+    "author": "enspyrco",
+    "repoURL": "https://github.com/enspyrco/claude_code_as_model",
+    "description": "Claude Code as a model you call, not an agent: every tool off, turns in exactly as given, a reply or proposed tool calls out, with usage and rate limits. Formerly claude_code_runner.",
+    "category": "CLI/Terminal",
+    "platforms": [
+      "macos",
+      "linux",
+      "windows"
+    ],
+    "language": "Dart",
+    "authMethod": [
+      "Session Key"
+    ],
+    "features": [
+      "token-usage-reporting",
+      "rate-limit-tracking",
+      "claude-code-integration",
+      "cost-breakdown",
+      "model-selection"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-14T15:33:20Z",
+    "openIssues": 2,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "ndmik-dev/wanebar",
+    "name": "wanebar",
+    "author": "ndmik-dev",
+    "repoURL": "https://github.com/ndmik-dev/wanebar",
+    "description": "AI coding subscription limits (Claude Code, Codex, Gemini, OpenCode) one glance from the macOS menu bar, read through the official CLIs.",
+    "category": "Statusline",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "API Key",
+      "Session Key"
+    ],
+    "features": [
+      "multi-provider",
+      "menu-bar-display",
+      "rate-limit-alerts",
+      "notification-based",
+      "cli-interface",
+      "no-token-logging"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-14T23:04:08Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "josbez/usage-meter",
+    "name": "usage-meter",
+    "author": "josbez",
+    "repoURL": "https://github.com/josbez/usage-meter",
+    "description": "Usage Meter: macOS menu bar app that shows how much of your AI plan is left — Claude, Claude Code, ChatGPT and Cursor. 5-hour, weekly and monthly limits, with alerts.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "multi-provider-tracking",
+      "usage-alerts",
+      "session-limits",
+      "weekly-limits",
+      "menu-bar-display",
+      "notification-thresholds"
+    ],
+    "builtWithClaude": true,
+    "stars": 1,
+    "lastCommitDate": "2026-12-14T21:46:08Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "ultr4nerd/pi-quota-footer",
+    "name": "pi-quota-footer",
+    "author": "ultr4nerd",
+    "repoURL": "https://github.com/ultr4nerd/pi-quota-footer",
+    "description": "A pi footer showing your Claude and ChatGPT subscription quota with pace markers, plus model and context usage.",
+    "category": "Statusline",
+    "platforms": [
+      "web"
+    ],
+    "language": "TypeScript",
+    "authMethod": [
+      "OAuth Token",
+      "Traffic Capture"
+    ],
+    "features": [
+      "quota-bars",
+      "pace-markers",
+      "context-window",
+      "multi-provider",
+      "rate-limit-headers",
+      "responsive-terminal"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-15T00:17:21Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "qrux/usagelet",
+    "name": "usagelet",
+    "author": "qrux",
+    "repoURL": "https://github.com/qrux/usagelet",
+    "description": "Menu bar pill showing weekly Claude subscription usage. Not made or endorsed by Anthropic.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Ruby",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "weekly-usage-display",
+      "menu-bar-pill",
+      "adaptive-refresh",
+      "rate-limit-tracking",
+      "color-coded-pace"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-14T21:44:44Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "Kallin/ai-usage-meter",
+    "name": "ai-usage-meter",
+    "author": "Kallin",
+    "repoURL": "https://github.com/Kallin/ai-usage-meter",
+    "description": "Native macOS menu-bar app, CLI, and MCP server for tracking AI coding quotas across Claude, Codex, and Antigravity",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "multi-provider-tracking",
+      "burn-rate-forecasting",
+      "menubar-display",
+      "cli-interface",
+      "mcp-server",
+      "trend-charts",
+      "risk-alerts",
+      "quota-tracking"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-14T19:29:05Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "pmillsaps/ai-usage-meter",
+    "name": "ai-usage-meter",
+    "author": "pmillsaps",
+    "repoURL": "https://github.com/pmillsaps/ai-usage-meter",
+    "description": "Windows tray app that shows Claude Code, Codex and other AI usage limits (.NET 10)",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "windows"
+    ],
+    "language": "C#",
+    "authMethod": [
+      "API Key",
+      "Session Cookie",
+      "Traffic Capture"
+    ],
+    "features": [
+      "multi-provider",
+      "usage-alerts",
+      "tray-widget",
+      "draggable-strip",
+      "custom-scripts",
+      "account-pooling"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-14T23:17:26Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "ZahoorAhmad/metered-mcp",
+    "name": "metered-mcp",
+    "author": "ZahoorAhmad",
+    "repoURL": "https://github.com/ZahoorAhmad/metered-mcp",
+    "description": "MCP server with OAuth-style bearer auth, scopes, per-user usage metering, quotas and idempotent LLM billing, plus a hand-written Claude agent loop that bills its own tokens.",
+    "category": "CLI/Terminal",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "OAuth Token",
+      "API Key"
+    ],
+    "features": [
+      "usage-metering",
+      "token-billing",
+      "quota-enforcement",
+      "idempotent-requests",
+      "agent-loop",
+      "multi-scope-auth"
+    ],
+    "builtWithClaude": null,
+    "stars": 1,
+    "lastCommitDate": "2026-12-14T18:18:51Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
+  },
+  {
+    "id": "WakeUpJeff-AI/mac-ai-usage-bar",
+    "name": "mac-ai-usage-bar",
+    "author": "WakeUpJeff-AI",
+    "repoURL": "https://github.com/WakeUpJeff-AI/mac-ai-usage-bar",
+    "description": "Mac 菜单栏小工具：Claude 和 Codex 的订阅额度用了多少，抬头就能看到。Menu bar meter for Claude and Codex subscription limits. Unofficial.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "claude-usage-display",
+      "codex-usage-display",
+      "subscription-quota-tracking",
+      "menu-bar-widget",
+      "usage-alerts",
+      "multi-tool-support",
+      "7-day-quota",
+      "5-hour-quota"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-14T15:17:13Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-15T00:49:39.738Z"
   }
 ]

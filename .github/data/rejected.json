@@ -3718,5 +3718,41 @@
     "reason": "RamDisk is a storage optimization tool for coding agents (including Claude Code) that manages temporary files in RAM, but does not display, measure, or report Claude usage metrics as a feature.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-14T03:43:00.429Z"
+  },
+  {
+    "id": "utkudarilmaz/claude-pray",
+    "reason": "This is a Claude Code plugin that displays Islamic prayer times in the statusline, not a Claude usage tracker—it does not measure, display, or report Claude API usage, tokens, costs, or quotas.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-15T00:48:41.269Z"
+  },
+  {
+    "id": "jiuqiaoy/waitroom",
+    "reason": "Waitroom is a Claude Code plugin that gamifies predictions about turn outcomes with scoring and calibration tracking, but does not display Claude usage metrics like tokens, costs, or rate limits.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-15T00:48:43.815Z"
+  },
+  {
+    "id": "ac-bridge/claude-codex-notify-hooks",
+    "reason": "This project provides notification hooks and statusline scripts for Claude Code/Codex CLI, but does not display, measure, or report Claude usage (tokens, cost, rate limits, etc.) as a substantial feature; it only integrates with Claude Code's existing hook system for notifications and status display.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-15T00:48:47.761Z"
+  },
+  {
+    "id": "yangchenghan2515/paper-snowball-no-s2",
+    "reason": "This is a Claude Code skill for literature research expansion; it does not track or display Claude usage, costs, tokens, or quotas as a feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-15T00:49:05.023Z"
+  },
+  {
+    "id": "dombers777/keyshifter",
+    "reason": "KeyShifter is an API key manager and proxy with automatic failover for AI coding agents, not a Claude usage tracker—it manages and rotates keys but does not display, measure, or report Claude usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-15T00:49:11.439Z"
+  },
+  {
+    "id": "cihancelen/ccpilot",
+    "reason": "ccpilot is a Claude Code permission prompt manager and session monitor, not a usage tracker—it displays session state and lifecycle events but does not measure, display, or report Claude token usage, costs, rate limits, or quota metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-15T00:49:18.664Z"
   }
 ]
