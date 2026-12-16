@@ -3754,5 +3754,35 @@
     "reason": "ccpilot is a Claude Code permission prompt manager and session monitor, not a usage tracker—it displays session state and lifecycle events but does not measure, display, or report Claude token usage, costs, rate limits, or quota metrics.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-15T00:49:18.664Z"
+  },
+  {
+    "id": "luport-ai/statusline",
+    "reason": "This is a website/documentation repository for Claude Code Statusline, not the statusline tracker itself; the actual implementation lives in a separate repository (claude-code-statusline).",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-16T02:01:01.067Z"
+  },
+  {
+    "id": "gethash/sulky",
+    "reason": "sulky is a cockpit/orchestrator for running multiple coding agents (Claude Code, OpenCode, Codex, Antigravity) across projects with session management, approval queues, and error tracking—but it does not display, measure, or report Claude usage (tokens, cost, rate limits as a primary feature) as a substantial tracker feature; it surfaces rate limits in an inbox context, not as a usage analytics display.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-16T02:01:11.831Z"
+  },
+  {
+    "id": "ysixian-png/auto-tier-orchestrator-v2",
+    "reason": "This is a router/orchestrator for distributing Claude requests across multiple providers to avoid quota exhaustion, not a usage tracker or display—it manages quotas but does not display, measure, or report usage as a feature.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-12-16T02:01:15.374Z"
+  },
+  {
+    "id": "dc7303/jugi",
+    "reason": "jugi is a job scheduler and executor for Claude Code that shows job status in the menu bar, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a feature—it only monitors job execution state and login expiry.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-16T02:01:18.887Z"
+  },
+  {
+    "id": "AtaOzeren/Yee-haw",
+    "reason": "This is an account switcher/router for Claude Desktop and Claude Code with no usage tracking, measurement, or reporting features—it manages multiple logins but does not display or track Claude usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-16T02:01:22.375Z"
   }
 ]
