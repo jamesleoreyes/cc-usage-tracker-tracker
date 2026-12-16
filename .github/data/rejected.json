@@ -3814,5 +3814,11 @@
     "reason": "This project monitors Google Antigravity quotas (5h and weekly), not Claude usage; it includes Gemini and other models but is not a Claude-specific tracker.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-16T16:50:12.718Z"
+  },
+  {
+    "id": "yazidhadni/claude-sessions-monitor",
+    "reason": "This is a Claude Code session manager/monitor that displays live session state and controls but does not measure, display, or report Claude usage metrics (tokens, cost, rate limits, quotas) as a feature—it tracks session activity and approvals instead.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-16T23:51:25.375Z"
   }
 ]
