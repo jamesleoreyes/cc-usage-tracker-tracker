@@ -3784,5 +3784,35 @@
     "reason": "This is an account switcher/router for Claude Desktop and Claude Code with no usage tracking, measurement, or reporting features—it manages multiple logins but does not display or track Claude usage metrics.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-16T02:01:22.375Z"
+  },
+  {
+    "id": "madarco/agentbox",
+    "reason": "AgentBox is an agent orchestration and sandbox platform for running Claude Code and other agents, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature—it manages execution and resource allocation instead.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-16T16:49:50.829Z"
+  },
+  {
+    "id": "xgfd/snip",
+    "reason": "Snip is a screenshot-to-agent composer for multiple AI backends including Claude, but it does not display, measure, or report Claude usage (tokens, cost, rate limits, quotas) as a substantial feature—it is primarily a UI tool for sending screenshots to various agents.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-16T16:50:00.903Z"
+  },
+  {
+    "id": "nicolasakf/AgentBell",
+    "reason": "AgentBell is an inbox/notification manager for coding agents (Claude Code, Codex, Cursor, Antigravity) that tracks agent state and pending requests, but does not display, measure, or report Claude usage metrics (tokens, cost, rate limits, quotas) as a substantial feature.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-12-16T16:50:04.035Z"
+  },
+  {
+    "id": "s0undt3ch/herdr-claude-statusline",
+    "reason": "This is a Herdr mod that *displays* Claude usage bars from claude-statusline, but it is not itself a tracker—it only renders data computed by the upstream claude-statusline project without measuring or collecting usage.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-12-16T16:50:09.139Z"
+  },
+  {
+    "id": "Mike-Teng/ubuntu-antigravity-usage",
+    "reason": "This project monitors Google Antigravity quotas (5h and weekly), not Claude usage; it includes Gemini and other models but is not a Claude-specific tracker.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-16T16:50:12.718Z"
   }
 ]
