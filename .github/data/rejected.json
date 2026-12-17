@@ -3820,5 +3820,11 @@
     "reason": "This is a Claude Code session manager/monitor that displays live session state and controls but does not measure, display, or report Claude usage metrics (tokens, cost, rate limits, quotas) as a feature—it tracks session activity and approvals instead.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-16T23:51:25.375Z"
+  },
+  {
+    "id": "weiguangzhao1990/opencode-claude-code-status",
+    "reason": "This is a UI plugin for OpenCode that displays session activity and file changes, but does not measure, display, or report Claude usage metrics (tokens, cost, rate limits) as a substantial feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-17T04:54:46.693Z"
   }
 ]
