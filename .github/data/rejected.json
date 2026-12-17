@@ -3850,5 +3850,17 @@
     "reason": "QuickCommit is a Git client designed to review AI-written code changes, but does not display, measure, or report Claude usage metrics—it is a workflow tool for committing, not a usage tracker.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-17T12:33:22.354Z"
+  },
+  {
+    "id": "ANome1/widget_hub",
+    "reason": "This is a widget hub manager for installing and configuring desktop widgets (including Claude Usage), but the hub itself does not display or measure Claude usage—it merely manages other widgets that may do so.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-12-17T21:52:54.692Z"
+  },
+  {
+    "id": "aaronbcarlisle/abc-claude",
+    "reason": "This is a Claude Code configuration management and installer tool, not a usage tracker—it manages setup, plugins, and settings without displaying or measuring Claude usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-17T21:53:14.460Z"
   }
 ]
