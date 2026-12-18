@@ -3910,5 +3910,11 @@
     "reason": "This is a session synchronization and backup tool for Claude Desktop, not a Claude usage tracker — it manages conversation history across accounts and devices without displaying usage metrics, tokens, costs, or rate limits.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-18T12:07:43.447Z"
+  },
+  {
+    "id": "shibbirweb/bugbell",
+    "reason": "Bugbell is a Sentry issue monitor and Claude Code launcher, not a Claude usage tracker; it displays Sentry issue counts, not Claude token/cost/usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-18T21:42:12.443Z"
   }
 ]
