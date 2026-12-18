@@ -260127,5 +260127,273 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2026-12-17T21:53:48.531Z"
+  },
+  {
+    "id": "balekki/claude-statusline",
+    "name": "claude-statusline",
+    "author": "balekki",
+    "repoURL": "https://github.com/balekki/claude-statusline",
+    "description": "A living terminal for Claude Code: animated status line, live tab titles, notifications with their own icon",
+    "category": "Statusline",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Shell",
+    "authMethod": [],
+    "features": [
+      "live-context-tokens",
+      "session-cost-display",
+      "prompt-cache-tracking",
+      "rate-limit-alerts",
+      "animated-status-line",
+      "tab-notifications",
+      "multi-model-display",
+      "weekly-reset-limits"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-18T01:48:59Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-18T04:15:47.191Z"
+  },
+  {
+    "id": "avatorl/forclaude-cli-status-line",
+    "name": "forclaude-cli-status-line",
+    "author": "avatorl",
+    "repoURL": "https://github.com/avatorl/forclaude-cli-status-line",
+    "description": "Dependency-free PowerShell 7+ status line for Claude Code on Windows",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "windows"
+    ],
+    "language": "PowerShell",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "context-usage-bar",
+      "token-tracking",
+      "cost-display",
+      "rate-limit-monitoring",
+      "session-tokens",
+      "pace-calendar",
+      "git-integration"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-18T03:54:52Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-18T04:15:47.191Z"
+  },
+  {
+    "id": "ahnaf-lab/pacecard",
+    "name": "pacecard",
+    "author": "ahnaf-lab",
+    "repoURL": "https://github.com/ahnaf-lab/pacecard",
+    "description": "A Claude Code plugin that benchmarks each session's tool-call latency and turnaround against your own historical baseline, rendering a live photo-finish racetrack in the status line showing whether…",
+    "category": "Claude Code Plugin",
+    "platforms": [],
+    "language": "JavaScript",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "tool-call-latency",
+      "baseline-benchmarking",
+      "session-tracking",
+      "racetrack-visualization",
+      "per-tool-metrics",
+      "rolling-window",
+      "local-storage"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-17T23:03:11Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-18T04:15:47.191Z"
+  },
+  {
+    "id": "asenju/Rollcall",
+    "name": "Rollcall",
+    "author": "asenju",
+    "repoURL": "https://github.com/asenju/Rollcall",
+    "description": "Track Codex and Claude Code threads, checklists and questions from the macOS menu bar.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "track-codex-threads",
+      "track-claude-code",
+      "activity-monitoring",
+      "checklist-tracking",
+      "menu-bar-display",
+      "local-data-only"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-18T03:14:52Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-18T04:15:47.191Z"
+  },
+  {
+    "id": "MrsP-W/agent-monitor",
+    "name": "agent-monitor",
+    "author": "MrsP-W",
+    "repoURL": "https://github.com/MrsP-W/agent-monitor",
+    "description": "macOS menu bar app to watch Codex, Claude Code and Antigravity sessions and quotas in one window · 一个窗口看三家编程助手的会话和额度",
+    "category": "Electron/Desktop",
+    "platforms": [
+      "macos"
+    ],
+    "language": "TypeScript",
+    "authMethod": [
+      "Browser Cookie Auto-detect",
+      "Traffic Capture"
+    ],
+    "features": [
+      "multi-assistant-monitoring",
+      "quota-tracking",
+      "session-timeline",
+      "token-usage-breakdown",
+      "notification-alerts",
+      "quick-replies"
+    ],
+    "builtWithClaude": true,
+    "stars": 1,
+    "lastCommitDate": "2026-12-18T04:12:47Z",
+    "openIssues": 1,
+    "archived": false,
+    "lastFetched": "2026-12-18T04:15:47.191Z"
+  },
+  {
+    "id": "freehoon/usage-tray-for-claude-code",
+    "name": "usage-tray-for-claude-code",
+    "author": "freehoon",
+    "repoURL": "https://github.com/freehoon/usage-tray-for-claude-code",
+    "description": "Unofficial Windows tray / macOS menu bar app that shows your Claude Code subscription usage (5-hour, weekly, per-model limits).",
+    "category": "Statusline",
+    "platforms": [
+      "windows",
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "session-usage-display",
+      "weekly-quota-tracking",
+      "model-specific-limits",
+      "tray-integration",
+      "menu-bar-widget",
+      "auto-refresh",
+      "error-resilience"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-18T02:12:30Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-18T04:15:47.191Z"
+  },
+  {
+    "id": "parteeksingh24/agent-meter",
+    "name": "agent-meter",
+    "author": "parteeksingh24",
+    "repoURL": "https://github.com/parteeksingh24/agent-meter",
+    "description": "Native macOS menu-bar app for Claude Code, Codex, Grok, and Antigravity usage limits",
+    "category": "Statusline",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Cookie",
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "multi-provider",
+      "quota-tracking",
+      "token-history",
+      "cost-estimates",
+      "menu-bar-display",
+      "account-management",
+      "local-storage"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-18T01:05:17Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-18T04:15:47.191Z"
+  },
+  {
+    "id": "yaoshundennis/ai-usage",
+    "name": "ai-usage",
+    "author": "yaoshundennis",
+    "repoURL": "https://github.com/yaoshundennis/ai-usage",
+    "description": "macOS menu bar app for Claude and Codex usage limits",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Cookie",
+      "API Key",
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "claude-usage-display",
+      "codex-usage-display",
+      "menu-bar-app",
+      "subscription-limits",
+      "reset-time-tracking",
+      "multi-provider"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-18T02:53:13Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-18T04:15:47.191Z"
+  },
+  {
+    "id": "jmorg/usage-bar",
+    "name": "usage-bar",
+    "author": "jmorg",
+    "repoURL": "https://github.com/jmorg/usage-bar",
+    "description": "macOS menu-bar meter for Claude and Codex plan limits: pace and reset times",
+    "category": "Statusline",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Cookie",
+      "API Key"
+    ],
+    "features": [
+      "multi-account",
+      "pace-tracking",
+      "reset-countdown",
+      "menu-bar-display",
+      "usage-projection"
+    ],
+    "builtWithClaude": null,
+    "stars": 1,
+    "lastCommitDate": "2026-12-18T00:07:33Z",
+    "openIssues": 1,
+    "archived": false,
+    "lastFetched": "2026-12-18T04:15:47.191Z"
   }
 ]

@@ -3862,5 +3862,35 @@
     "reason": "This is a Claude Code configuration management and installer tool, not a usage tracker—it manages setup, plugins, and settings without displaying or measuring Claude usage metrics.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-17T21:53:14.460Z"
+  },
+  {
+    "id": "bertigerr/agent-rig",
+    "reason": "agent-rig is a guardrails and lifecycle-hook framework for coding agents that includes a live status line displaying tokens, KV-cache, and quotas, but its primary purpose is safety enforcement rather than usage tracking—it does not display, measure, or report Claude usage as a substantial feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-18T04:15:12.255Z"
+  },
+  {
+    "id": "leeming728/claude-code-accounts-win",
+    "reason": "This is an account switcher and profile manager for Claude Code that auto-rotates when rate limits are hit, but does not display, measure, or report Claude usage (tokens, cost, quotas) as a substantial feature—it only detects rate-limit errors to trigger account rotation.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-18T04:15:18.705Z"
+  },
+  {
+    "id": "tipo0407/MacQueue",
+    "reason": "MacQueue is a task queue and resource monitor for macOS that manages heavy builds from Claude Code and other tools, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-18T04:15:22.022Z"
+  },
+  {
+    "id": "nstnn/vitals",
+    "reason": "Vitals monitors system performance and identifies slow processes including Claude Code sessions, but does not display, measure, or report Claude usage (tokens, costs, rate limits) as a substantial feature—it only names active Claude Code sessions as one type of process contributor to slowness.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-12-18T04:15:27.485Z"
+  },
+  {
+    "id": "cepheiden/MakroPad",
+    "reason": "MakroPad is a USB macropad configurator with Claude Code and Codex CLI preset keymaps, but it does not display, measure, or report Claude usage; it only provides keyboard shortcuts for interacting with these tools.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-18T04:15:33.312Z"
   }
 ]
