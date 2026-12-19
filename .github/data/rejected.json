@@ -3934,5 +3934,17 @@
     "reason": "This is a personal website portfolio builder with an admin dashboard and AI assistant, not a Claude usage tracker—it displays no Claude tokens, costs, or usage metrics.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-19T04:09:38.091Z"
+  },
+  {
+    "id": "leondgarse/switchboard",
+    "reason": "While switchboard monitors Claude Code sessions across machines and displays live session state, its primary purpose is session coordination and messaging between agents, not measuring or reporting Claude usage (tokens, cost, rate limits, quotas); it tracks sessions themselves, not usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-19T11:37:35.843Z"
+  },
+  {
+    "id": "rampagege/rex-lights",
+    "reason": "Rex Lights is a status monitor and UI for AI coding agents (Claude Code, Codex) running in Rex, but does not track, measure, or report Claude usage (tokens, cost, rate limits); it displays agent state (working/blocked/failed/done) and terminal output, which is agent orchestration, not usage tracking.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-19T11:37:38.966Z"
   }
 ]

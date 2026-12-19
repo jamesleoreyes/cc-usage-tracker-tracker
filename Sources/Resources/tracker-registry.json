@@ -261480,5 +261480,417 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2026-12-19T04:09:46.562Z"
+  },
+  {
+    "id": "jiho264/claude-usage-bar",
+    "name": "claude-usage-bar",
+    "author": "jiho264",
+    "repoURL": "https://github.com/jiho264/claude-usage-bar",
+    "description": "macOS menu bar widget: Claude Code 5-hour usage bar with elapsed-time marker",
+    "category": "Statusline",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing",
+      "OAuth Token"
+    ],
+    "features": [
+      "5h-usage-bar",
+      "7d-usage-bar",
+      "rate-limit-display",
+      "color-coded-alerts",
+      "keychain-oauth",
+      "local-cache"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-19T07:59:02Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-19T11:37:52.863Z"
+  },
+  {
+    "id": "luxontw/ai-usage-bar",
+    "name": "ai-usage-bar",
+    "author": "luxontw",
+    "repoURL": "https://github.com/luxontw/ai-usage-bar",
+    "description": "Weather, Codex usage and Claude usage in the menu bar.",
+    "category": "Statusline",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "claude-usage",
+      "codex-usage",
+      "weather-display",
+      "menu-bar",
+      "usage-details"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-19T07:17:10Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-19T11:37:52.863Z"
+  },
+  {
+    "id": "Moge800/Claudial",
+    "name": "Claudial",
+    "author": "Moge800",
+    "repoURL": "https://github.com/Moge800/Claudial",
+    "description": "A physical Claude Code usage monitor for M5Stack Dial, powered by ESP32-S3, LVGL, BLE, and a Go daemon.",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "language": "Go",
+    "authMethod": [
+      "API Key"
+    ],
+    "features": [
+      "usage-monitor",
+      "rate-limit-alerts",
+      "session-tracking",
+      "weekly-quota",
+      "hardware-display",
+      "ble-sync",
+      "threshold-adjustment",
+      "rotary-control"
+    ],
+    "builtWithClaude": true,
+    "stars": 11,
+    "lastCommitDate": "2026-12-19T05:32:33Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-19T11:37:52.863Z"
+  },
+  {
+    "id": "longfe1yang/agent-usage",
+    "name": "agent-usage",
+    "author": "longfe1yang",
+    "repoURL": "https://github.com/longfe1yang/agent-usage",
+    "description": "Native macOS SwiftUI dashboard & GitHub-style heatmap for tracking local AI Agent token usage (Codex, Antigravity, WorkBuddy, DeepSeek, Claude Code, etc.)",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "multi-agent-tracking",
+      "github-heatmap",
+      "token-analytics",
+      "menubar-widget",
+      "local-only"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-19T06:49:16Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-19T11:37:52.863Z"
+  },
+  {
+    "id": "ordaolmayanadam/kde-ai-usage-monitor",
+    "name": "kde-ai-usage-monitor",
+    "author": "ordaolmayanadam",
+    "repoURL": "https://github.com/ordaolmayanadam/kde-ai-usage-monitor",
+    "description": "KDE Plasma 6 panel widget: Claude 5-hour and weekly limits plus Claude Code token usage",
+    "category": "Waybar Module",
+    "platforms": [
+      "linux"
+    ],
+    "language": "QML",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "5h-limit-tracking",
+      "weekly-limit-tracking",
+      "claude-code-tokens",
+      "cost-estimation",
+      "per-model-breakdown",
+      "session-logs",
+      "reset-times"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-18T11:13:06Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-19T11:37:52.863Z"
+  },
+  {
+    "id": "PokerFaceErza/claude-statusline",
+    "name": "claude-statusline",
+    "author": "PokerFaceErza",
+    "repoURL": "https://github.com/PokerFaceErza/claude-statusline",
+    "description": "Claude Code icin renkli status line: proje, model, effort ve baglam dolulugu anlamina gore renklenir.",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "language": "Shell",
+    "authMethod": [],
+    "features": [
+      "context-usage-display",
+      "model-indicator",
+      "effort-level",
+      "session-identifier",
+      "color-coded-output"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-19T10:18:09Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-19T11:37:52.863Z"
+  },
+  {
+    "id": "arye-zamir/claude-code-hud",
+    "name": "claude-code-hud",
+    "author": "arye-zamir",
+    "repoURL": "https://github.com/arye-zamir/claude-code-hud",
+    "description": "A heads-up status line mod for the Claude Code terminal",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "vscode"
+    ],
+    "language": "TypeScript",
+    "authMethod": [],
+    "features": [
+      "token-usage-display",
+      "cost-estimation",
+      "context-window-bar",
+      "burn-rate-tracking",
+      "session-telemetry",
+      "rate-limit-display",
+      "subagent-monitoring",
+      "prompt-cache-stats"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-19T06:34:59Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-19T11:37:52.863Z"
+  },
+  {
+    "id": "amjadjibon/TokenBar",
+    "name": "TokenBar",
+    "author": "amjadjibon",
+    "repoURL": "https://github.com/amjadjibon/TokenBar",
+    "description": "Know your AI limits — a macOS menu bar app showing quota and reset times for Claude Code, Codex and Antigravity",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Key"
+    ],
+    "features": [
+      "multi-provider",
+      "quota-display",
+      "reset-countdown",
+      "usage-percentage",
+      "pace-analysis",
+      "menu-bar",
+      "notifications",
+      "local-only"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-19T11:12:35Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-19T11:37:52.863Z"
+  },
+  {
+    "id": "Adonis0123/sideby",
+    "name": "sideby",
+    "author": "Adonis0123",
+    "repoURL": "https://github.com/Adonis0123/sideby",
+    "description": "Run multiple Claude Code, Codex, Grok Build, pi & Antigravity accounts side by side with shared skills, live 5h/7d quota panel & macOS menu bar. Local-only.",
+    "category": "CLI/Terminal",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "language": "TypeScript",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "multi-account",
+      "live-quota-panel",
+      "5h-7d-quota",
+      "menu-bar-widget",
+      "shared-skills",
+      "auto-handoff"
+    ],
+    "builtWithClaude": null,
+    "stars": 4,
+    "lastCommitDate": "2026-12-19T11:31:13Z",
+    "openIssues": 3,
+    "archived": false,
+    "lastFetched": "2026-12-19T11:37:52.863Z"
+  },
+  {
+    "id": "Teneva-ai/smartreminder",
+    "name": "smartreminder",
+    "author": "Teneva-ai",
+    "repoURL": "https://github.com/Teneva-ai/smartreminder",
+    "description": "Follow your coding agents' work from anywhere. Open-source Mac menu bar bell for Codex & Claude Code.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "C",
+    "authMethod": [
+      "Session Key"
+    ],
+    "features": [
+      "agent-notifications",
+      "approval-prompts",
+      "multi-device-sync",
+      "offline-mode",
+      "hardware-pairing",
+      "conversation-grouping"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-19T10:06:29Z",
+    "openIssues": 1,
+    "archived": false,
+    "lastFetched": "2026-12-19T11:37:52.863Z"
+  },
+  {
+    "id": "skoroapps-hq/MultiClaudeBar",
+    "name": "MultiClaudeBar",
+    "author": "skoroapps-hq",
+    "repoURL": "https://github.com/skoroapps-hq/MultiClaudeBar",
+    "description": "macOS menu bar app showing Claude Code 5-hour and 7-day usage for every account on your Mac",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "multi-account",
+      "5h-limit-tracking",
+      "7d-limit-tracking",
+      "menu-bar-display",
+      "usage-percentages",
+      "keychain-integration"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-19T07:13:52Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-19T11:37:52.863Z"
+  },
+  {
+    "id": "marcelrgberger/tokenini",
+    "name": "tokenini",
+    "author": "marcelrgberger",
+    "repoURL": "https://github.com/marcelrgberger/tokenini",
+    "description": "Native macOS menu bar app to monitor AI usage across Codex, Claude, Grok, and other local AI tools",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Unknown",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "multi-provider",
+      "usage-display",
+      "subscription-status",
+      "reset-countdown",
+      "menu-bar"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-19T10:47:06Z",
+    "openIssues": 11,
+    "archived": false,
+    "lastFetched": "2026-12-19T11:37:52.863Z"
+  },
+  {
+    "id": "linuxb/AgentQuotaBar",
+    "name": "AgentQuotaBar",
+    "author": "linuxb",
+    "repoURL": "https://github.com/linuxb/AgentQuotaBar",
+    "description": "macOS menu bar app showing remaining Claude, Codex and Antigravity usage quota",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing",
+      "Traffic Capture"
+    ],
+    "features": [
+      "multi-agent-quota",
+      "menu-bar-display",
+      "ring-gauges",
+      "low-quota-alerts",
+      "reset-countdown",
+      "time-windows",
+      "settings-panel"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-19T10:01:34Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-19T11:37:52.864Z"
+  },
+  {
+    "id": "Abrar118/macos-ai-usage-monitor",
+    "name": "macos-ai-usage-monitor",
+    "author": "Abrar118",
+    "repoURL": "https://github.com/Abrar118/macos-ai-usage-monitor",
+    "description": "Native macOS SwiftUI menu bar monitor for Claude, Antigravity (AGY) quotas, and running AI agents",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Key"
+    ],
+    "features": [
+      "live-quota-rings",
+      "dynamic-island-display",
+      "menu-bar-icon",
+      "reset-countdowns",
+      "agent-tracking",
+      "multi-provider"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-19T05:03:39Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-19T11:37:52.864Z"
   }
 ]
