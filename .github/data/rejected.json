@@ -3946,5 +3946,23 @@
     "reason": "Rex Lights is a status monitor and UI for AI coding agents (Claude Code, Codex) running in Rex, but does not track, measure, or report Claude usage (tokens, cost, rate limits); it displays agent state (working/blocked/failed/done) and terminal output, which is agent orchestration, not usage tracking.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-19T11:37:38.966Z"
+  },
+  {
+    "id": "fcomoglu/opencode-cc",
+    "reason": "This is a UI enhancement patch for OpenCode that displays token usage in a status line, but its primary purpose is visual customization rather than measuring or tracking Claude usage as a substantial feature—it merely displays tokens incidentally within a larger UI redesign.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-19T20:58:09.134Z"
+  },
+  {
+    "id": "supronivelo/macos-suprowire",
+    "reason": "SuproWire is a menu bar app for managing agent connections and sending messages to agents, not a Claude usage tracker; it displays agent status and activity but does not measure or report Claude token usage, costs, or quotas.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-19T20:58:24.304Z"
+  },
+  {
+    "id": "neethanwu/yap",
+    "reason": "yap is a voice interface for AI agents rather than a Claude usage tracker; it facilitates agent communication but does not display, measure, or report Claude token usage, costs, or quotas as a feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-19T20:58:27.244Z"
   }
 ]
