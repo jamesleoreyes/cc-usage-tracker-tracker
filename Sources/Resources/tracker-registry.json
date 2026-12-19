@@ -261209,5 +261209,276 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2026-12-18T21:42:25.609Z"
+  },
+  {
+    "id": "Sethndd/claude-code-statusline",
+    "name": "claude-code-statusline",
+    "author": "Sethndd",
+    "repoURL": "https://github.com/Sethndd/claude-code-statusline",
+    "description": "Cross-platform Claude Code status line (bash + jq), installable by Claude Code itself",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "linux",
+      "windows"
+    ],
+    "language": "Shell",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "context-usage-gauge",
+      "rate-limit-gauge",
+      "reset-countdown",
+      "model-display",
+      "effort-level",
+      "diff-stats",
+      "repo-branch"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-19T02:18:26Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-19T04:09:46.562Z"
+  },
+  {
+    "id": "benjamincwhite99/claude-usage-statusline",
+    "name": "claude-usage-statusline",
+    "author": "benjamincwhite99",
+    "repoURL": "https://github.com/benjamincwhite99/claude-usage-statusline",
+    "description": "A native-looking Claude Code status line: context %, Claude usage %, and GPT/Codex usage %",
+    "category": "Statusline",
+    "platforms": [
+      "web"
+    ],
+    "language": "Shell",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "context-window-usage",
+      "rate-limit-tracking",
+      "multi-provider-usage",
+      "time-window-analytics",
+      "color-alerts"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-19T01:14:59Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-19T04:09:46.562Z"
+  },
+  {
+    "id": "shubhankarmondal/claude-statusline",
+    "name": "claude-statusline",
+    "author": "shubhankarmondal",
+    "repoURL": "https://github.com/shubhankarmondal/claude-statusline",
+    "description": "Portable Claude Code status line: git state, profile, account, model, context and 5H/7D limits. Python 3 + POSIX sh, macOS and Linux.",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "language": "Shell",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "usage-limits-5h-7d",
+      "context-window-percent",
+      "git-state",
+      "profile-label",
+      "account-email",
+      "model-reasoning-effort",
+      "cache-fallback",
+      "ascii-mode"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-18T22:59:40Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-19T04:09:46.562Z"
+  },
+  {
+    "id": "jdavidcab/claude-context-health",
+    "name": "claude-context-health",
+    "author": "jdavidcab",
+    "repoURL": "https://github.com/jdavidcab/claude-context-health",
+    "description": "Advisory context-window and compaction monitor for Claude Code: status line, compaction history, and checkpoint/handoff/new-session recommendations. Local, stdlib-only Python.",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "linux",
+      "windows"
+    ],
+    "language": "Python",
+    "authMethod": [],
+    "features": [
+      "context-window-monitor",
+      "compaction-history",
+      "session-recommendations",
+      "checkpoint-tracking",
+      "handoff-ready-detection",
+      "multi-state-advisory",
+      "deterministic-rules",
+      "local-only"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-18T22:12:12Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-19T04:09:46.562Z"
+  },
+  {
+    "id": "zimfelix/agent-cockpit",
+    "name": "agent-cockpit",
+    "author": "zimfelix",
+    "repoURL": "https://github.com/zimfelix/agent-cockpit",
+    "description": "Claude Code add-ons: output style for improved learning, completion sound + tab status via hooks (also for Pi), status line with tok/s and context usage, handoff guard at 200k/250k tokens.",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "macos",
+      "windows"
+    ],
+    "language": "Python",
+    "authMethod": [],
+    "features": [
+      "context-usage-display",
+      "token-rate-tracking",
+      "handoff-guard",
+      "tab-status-indicator",
+      "completion-sound",
+      "output-styling"
+    ],
+    "builtWithClaude": true,
+    "stars": 1,
+    "lastCommitDate": "2026-12-19T00:08:43Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-19T04:09:46.562Z"
+  },
+  {
+    "id": "leegeng/paceleft",
+    "name": "paceleft",
+    "author": "leegeng",
+    "repoURL": "https://github.com/leegeng/paceleft",
+    "description": "See how much of your Claude Code, Codex and Grok subscription limits are left. Mac menu bar app, iPhone app and widget. No sign-in, no server.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos",
+      "ios"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Traffic Capture"
+    ],
+    "features": [
+      "5h-and-weekly-limits",
+      "pace-gauge",
+      "multi-account",
+      "icloud-sync",
+      "no-signin",
+      "widget"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-19T04:05:09Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-19T04:09:46.562Z"
+  },
+  {
+    "id": "mihailupasco/fivehour",
+    "name": "fivehour",
+    "author": "mihailupasco",
+    "repoURL": "https://github.com/mihailupasco/fivehour",
+    "description": "Claude Code usage in your menu bar, and a hand-off to your next account before you hit the limit.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Browser Cookie Auto-detect",
+      "Session Cookie"
+    ],
+    "features": [
+      "usage-display",
+      "account-switching",
+      "rate-limit-alerts",
+      "multi-account",
+      "token-estimation",
+      "auto-switch"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-18T23:52:08Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-19T04:09:46.562Z"
+  },
+  {
+    "id": "amsg2000/QuotaPer",
+    "name": "QuotaPer",
+    "author": "amsg2000",
+    "repoURL": "https://github.com/amsg2000/QuotaPer",
+    "description": "Native macOS menu bar app (Swift, AppKit) showing your remaining Claude, ChatGPT (Codex) and Antigravity usage quotas.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "multi-provider-quotas",
+      "menu-bar-display",
+      "usage-reset-timers",
+      "offline-resilience",
+      "configurable-polling"
+    ],
+    "builtWithClaude": true,
+    "stars": 1,
+    "lastCommitDate": "2026-12-19T00:13:41Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-19T04:09:46.562Z"
+  },
+  {
+    "id": "shichirouji21/nokori-meter",
+    "name": "nokori-meter",
+    "author": "shichirouji21",
+    "repoURL": "https://github.com/shichirouji21/nokori-meter",
+    "description": "Nokori Meter shows how much of your AI allowance is left: the usage windows of OpenAI Codex, the quotas of GitHub Copilot, and the windows and personal spend of Claude.",
+    "category": "CLI/Terminal",
+    "platforms": [
+      "macos",
+      "linux",
+      "windows"
+    ],
+    "language": "Haskell",
+    "authMethod": [
+      "Browser Cookie Auto-detect",
+      "Session Cookie"
+    ],
+    "features": [
+      "multi-provider-tracking",
+      "claude-usage",
+      "rate-limit-windows",
+      "spend-tracking",
+      "json-output",
+      "statusline-format"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-18T20:14:20Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-19T04:09:46.562Z"
   }
 ]

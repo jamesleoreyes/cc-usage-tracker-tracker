@@ -3916,5 +3916,23 @@
     "reason": "Bugbell is a Sentry issue monitor and Claude Code launcher, not a Claude usage tracker; it displays Sentry issue counts, not Claude token/cost/usage metrics.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-18T21:42:12.443Z"
+  },
+  {
+    "id": "sj03090309/ContextOS",
+    "reason": "ContextOS is a context-engineering tool that optimizes code selection for Claude Code but does not display, measure, or report Claude usage as a substantial feature—it focuses on reducing context size, not tracking usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-19T04:09:32.611Z"
+  },
+  {
+    "id": "a1964378/claudo",
+    "reason": "Claudo is a task management app that reads Claude Code sessions to organize priorities, but it does not display, measure, or report Claude usage (tokens, cost, rate limits) as a feature—it uses session data as input to a to-do system.",
+    "confidence": 0.75,
+    "rejectedAt": "2026-12-19T04:09:35.145Z"
+  },
+  {
+    "id": "a1964378/a1964378.github.io",
+    "reason": "This is a personal website portfolio builder with an admin dashboard and AI assistant, not a Claude usage tracker—it displays no Claude tokens, costs, or usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-19T04:09:38.091Z"
   }
 ]
