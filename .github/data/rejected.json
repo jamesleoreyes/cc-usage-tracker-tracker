@@ -4006,5 +4006,23 @@
     "reason": "AIShot is a screenshot utility that routes captures to various AI apps and terminals, but does not display, measure, or report Claude usage as a substantial feature—it is a productivity tool, not a usage tracker.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-20T16:58:26.920Z"
+  },
+  {
+    "id": "cryptoblinx/claude-session-kit",
+    "reason": "This project manages MCP servers and displays session status for Claude Code, but does not track, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature—it is a configuration and session management tool.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-20T21:12:04.763Z"
+  },
+  {
+    "id": "liamo94/pockagent",
+    "reason": "pockagent is a general-purpose AI chat client for macOS that supports multiple models including Claude, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature—it is a chat interface, not a usage tracker.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-20T21:12:07.833Z"
+  },
+  {
+    "id": "mariochavez/heraldo-mac",
+    "reason": "Heraldo is an agent orchestrator and workflow manager for Claude Code and Codex that monitors agent states and queues tasks, but does not display, measure, or report Claude usage metrics (tokens, cost, rate limits) as a substantial feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-20T21:12:10.552Z"
   }
 ]

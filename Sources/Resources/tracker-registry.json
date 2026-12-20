@@ -263734,5 +263734,126 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2026-12-20T16:58:33.407Z"
+  },
+  {
+    "id": "Lucas02-lab/claude-usage-monitor",
+    "name": "claude-usage-monitor",
+    "author": "Lucas02-lab",
+    "repoURL": "https://github.com/Lucas02-lab/claude-usage-monitor",
+    "description": "Monitor LLM API usage in macOS menu bar",
+    "category": "Statusline",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "API Key",
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "real-time-usage",
+      "menu-bar-display",
+      "admin-api-integration",
+      "claude-code-scanning",
+      "token-cost-estimation",
+      "auto-refresh",
+      "cache-token-pricing"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-20T19:15:22Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-20T21:12:16.237Z"
+  },
+  {
+    "id": "karthikodes/claude-usage-monitor",
+    "name": "claude-usage-monitor",
+    "author": "karthikodes",
+    "repoURL": "https://github.com/karthikodes/claude-usage-monitor",
+    "description": "Your Claude Code usage limits in the macOS menu bar or terminal: session and weekly use, reset timers, alerts.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "session-usage-display",
+      "weekly-usage-display",
+      "progress-bars",
+      "reset-timers",
+      "smart-notifications",
+      "usage-projection",
+      "multi-tier-limits"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-20T18:12:02Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-20T21:12:16.237Z"
+  },
+  {
+    "id": "simoneamico-ux-dev/allowance",
+    "name": "allowance",
+    "author": "simoneamico-ux-dev",
+    "repoURL": "https://github.com/simoneamico-ux-dev/allowance",
+    "description": "Claude Code and Codex usage limits in the macOS menu bar without touching your credentials",
+    "category": "Statusline",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "claude-code-usage",
+      "codex-usage",
+      "rate-limits",
+      "session-window",
+      "weekly-window",
+      "multi-device-sync",
+      "menu-bar-display",
+      "auto-update"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-20T19:23:42Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-20T21:12:16.238Z"
+  },
+  {
+    "id": "w00ing/pacer",
+    "name": "pacer",
+    "author": "w00ing",
+    "repoURL": "https://github.com/w00ing/pacer",
+    "description": "Lightweight macOS menu bar app for Claude, Codex, Gemini and OpenCode Go usage limits",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Unknown",
+    "authMethod": [
+      "Session Key"
+    ],
+    "features": [
+      "menu-bar-display",
+      "usage-limits",
+      "reset-countdowns",
+      "burn-rate-alerts",
+      "multi-provider",
+      "threshold-notifications"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-20T21:02:54Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-20T21:12:16.238Z"
   }
 ]
