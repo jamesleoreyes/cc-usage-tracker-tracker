@@ -3976,5 +3976,11 @@
     "reason": "AgentAwake is a macOS utility that *responds to* Claude Code activity (keeping the Mac awake during agent work) but does not display, measure, or report Claude usage as a substantial feature—it has no dashboard, metrics, tokens, costs, or usage analytics; it simply detects and reacts to agent work status.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-20T03:56:11.262Z"
+  },
+  {
+    "id": "Streamize-llc/vibemon-desktop-releases",
+    "reason": "Vibemon monitors Claude Code/Codex sessions and generates social media drafts from them, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature—it is fundamentally a content-generation tool for build-in-public marketing, not a usage tracker.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-12-20T11:45:55.807Z"
   }
 ]
