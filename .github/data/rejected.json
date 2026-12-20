@@ -3982,5 +3982,29 @@
     "reason": "Vibemon monitors Claude Code/Codex sessions and generates social media drafts from them, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature—it is fundamentally a content-generation tool for build-in-public marketing, not a usage tracker.",
     "confidence": 0.85,
     "rejectedAt": "2026-12-20T11:45:55.807Z"
+  },
+  {
+    "id": "grimmerk/codev",
+    "reason": "CodeV is a VS Code/Cursor project switcher and session manager with embedded terminal and multi-account support, but does not display, measure, or report Claude usage metrics (tokens, cost, rate limits, quotas) as a substantial feature—it manages sessions and project switching rather than tracking usage.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-20T16:58:09.503Z"
+  },
+  {
+    "id": "linghedev/dispatch",
+    "reason": "Dispatch is an AI dispatch center for routing GitHub/GitLab issues and PRs to Claude Code agents, but does not display or measure Claude usage metrics; it orchestrates agent execution without usage tracking as a core feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-20T16:58:18.857Z"
+  },
+  {
+    "id": "ApricotEater/MacFan",
+    "reason": "MacFan is a fan control utility with no usage tracking or Claude-related metrics display; it manages system fans via SMC but does not measure or report Claude usage.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-20T16:58:21.162Z"
+  },
+  {
+    "id": "techjuicelab/aishot",
+    "reason": "AIShot is a screenshot utility that routes captures to various AI apps and terminals, but does not display, measure, or report Claude usage as a substantial feature—it is a productivity tool, not a usage tracker.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-20T16:58:26.920Z"
   }
 ]
