@@ -3964,5 +3964,17 @@
     "reason": "yap is a voice interface for AI agents rather than a Claude usage tracker; it facilitates agent communication but does not display, measure, or report Claude token usage, costs, or quotas as a feature.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-19T20:58:27.244Z"
+  },
+  {
+    "id": "LintaoAmons/local-agent-ime",
+    "reason": "This is a dictation app that uses Claude Code as a polishing step, not a Claude usage tracker; it does not display, measure, or report Claude usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-20T03:56:08.215Z"
+  },
+  {
+    "id": "sukumaaarr/agentawake",
+    "reason": "AgentAwake is a macOS utility that *responds to* Claude Code activity (keeping the Mac awake during agent work) but does not display, measure, or report Claude usage as a substantial feature—it has no dashboard, metrics, tokens, costs, or usage analytics; it simply detects and reacts to agent work status.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-20T03:56:11.262Z"
   }
 ]
