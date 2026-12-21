@@ -4024,5 +4024,11 @@
     "reason": "Heraldo is an agent orchestrator and workflow manager for Claude Code and Codex that monitors agent states and queues tasks, but does not display, measure, or report Claude usage metrics (tokens, cost, rate limits) as a substantial feature.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-20T21:12:10.552Z"
+  },
+  {
+    "id": "maquina-app/heraldo-releases",
+    "reason": "Heraldo is a menu bar app for Claude Code agents, but the repository is only a releases/downloads distribution point with no usage tracking, measurement, or reporting functionality described.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-21T04:21:38.036Z"
   }
 ]
