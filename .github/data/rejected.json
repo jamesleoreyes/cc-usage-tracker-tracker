@@ -4030,5 +4030,23 @@
     "reason": "Heraldo is a menu bar app for Claude Code agents, but the repository is only a releases/downloads distribution point with no usage tracking, measurement, or reporting functionality described.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-21T04:21:38.036Z"
+  },
+  {
+    "id": "duckop102/skill-router",
+    "reason": "This Claude Code plugin helps users select and track which skill/MCP is being used in each turn via statusline display and routing suggestions, but does not measure Claude usage metrics like tokens, costs, or rate limits—it tracks skill selection rather than usage quantitatively.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-12-21T14:28:54.882Z"
+  },
+  {
+    "id": "blockpepper807/cloudflare-waf-rate-limit-cloudflare-zero-trust-kit",
+    "reason": "This is a collection of agent skills for Claude Code and other AI editors focused on Cloudflare WAF/Zero Trust configuration, not a Claude usage tracker.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-21T14:28:57.239Z"
+  },
+  {
+    "id": "SharonWoodard/claude-error-retry-backoff-claude-rate-limit-handling-kit",
+    "reason": "This is an agent skills kit for Claude Code that provides patterns and best practices for error handling and rate limit management, not a tracker of Claude usage metrics or consumption.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-21T14:28:59.518Z"
   }
 ]
