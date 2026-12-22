@@ -4054,5 +4054,17 @@
     "reason": "Telic is an AI feedback loop framework for pointing at UI elements and having Claude Code make changes, not a usage tracker; it measures work progress and feedback, not Claude token consumption or cost.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-22T00:09:49.082Z"
+  },
+  {
+    "id": "poisons77/cc-account",
+    "reason": "This is an account switcher/manager for Claude Code that stores and rotates between separate logins, but does not display, measure, or report Claude usage (tokens, cost, rate limits, etc.) as a feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-22T13:38:18.229Z"
+  },
+  {
+    "id": "pgrekovich/afkd",
+    "reason": "This is a menu bar app that enables remote Claude Code sessions from a phone, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature—it is a session launcher and folder manager, not a usage tracker.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-22T13:38:45.741Z"
   }
 ]
