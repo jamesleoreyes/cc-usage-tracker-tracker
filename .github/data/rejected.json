@@ -4048,5 +4048,11 @@
     "reason": "This is an agent skills kit for Claude Code that provides patterns and best practices for error handling and rate limit management, not a tracker of Claude usage metrics or consumption.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-21T14:28:59.518Z"
+  },
+  {
+    "id": "calebgrimes/telic",
+    "reason": "Telic is an AI feedback loop framework for pointing at UI elements and having Claude Code make changes, not a usage tracker; it measures work progress and feedback, not Claude token consumption or cost.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-22T00:09:49.082Z"
   }
 ]
