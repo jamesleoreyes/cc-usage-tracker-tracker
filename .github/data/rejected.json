@@ -4066,5 +4066,29 @@
     "reason": "This is a menu bar app that enables remote Claude Code sessions from a phone, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature—it is a session launcher and folder manager, not a usage tracker.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-22T13:38:45.741Z"
+  },
+  {
+    "id": "kenilam/plan-progress",
+    "reason": "This project displays session progress and task completion status, but does not track Claude usage (tokens, cost, rate limits, quotas, or sessions) as a substantial feature—it tracks plan execution progress instead.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-22T22:50:15.216Z"
+  },
+  {
+    "id": "ceckert/cuttlecouncil",
+    "reason": "CuttleCouncil is a code review orchestrator that uses Claude Code as one provider among many, but does not display, measure, or report Claude usage as a substantial feature—quota awareness applies to multiple providers generically.",
+    "confidence": 0.9,
+    "rejectedAt": "2026-12-22T22:50:21.118Z"
+  },
+  {
+    "id": "simonaOancea/lid-awake",
+    "reason": "This is a utility that monitors Claude Code activity to control sleep behavior, but does not display, measure, or report Claude usage as a feature—it merely reacts to Claude Code's presence for power management purposes.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-22T22:50:26.265Z"
+  },
+  {
+    "id": "taylorpemberton/deload",
+    "reason": "While Deload can detect Claude Code sessions running and their CPU usage, its core purpose is git worktree and process management; Claude usage tracking is not a substantial feature of the application.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-22T22:50:32.132Z"
   }
 ]
