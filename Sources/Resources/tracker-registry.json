@@ -266224,5 +266224,571 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2026-12-22T22:50:41.726Z"
+  },
+  {
+    "id": "sachabayle/cc-glass-usage-tracker",
+    "name": "cc-glass-usage-tracker",
+    "author": "sachabayle",
+    "repoURL": "https://github.com/sachabayle/cc-glass-usage-tracker",
+    "description": "Your Claude usage limits in the Mac menu bar: live rings, a GitHub-style usage calendar, desktop widgets and notifications.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Key"
+    ],
+    "features": [
+      "menu-bar-rings",
+      "usage-calendar",
+      "desktop-widgets",
+      "notifications",
+      "daily-slots",
+      "streak-counter",
+      "refresh-every-2min"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T04:54:34Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T05:02:40.614Z"
+  },
+  {
+    "id": "pixelss8/ClaudeUsageMonitor",
+    "name": "ClaudeUsageMonitor",
+    "author": "pixelss8",
+    "repoURL": "https://github.com/pixelss8/ClaudeUsageMonitor",
+    "description": "A small desktop widget plus a taskbar (tray) meter for your Claude plan usage. It refreshes every minute.",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "windows"
+    ],
+    "language": "C#",
+    "authMethod": [
+      "Browser Cookie Auto-detect",
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "session-usage-meter",
+      "weekly-limits",
+      "claude-code-tokens",
+      "tray-indicator",
+      "refresh-every-minute"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T03:18:31Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T05:02:40.615Z"
+  },
+  {
+    "id": "solerc/claude-usage",
+    "name": "claude-usage",
+    "author": "solerc",
+    "repoURL": "https://github.com/solerc/claude-usage",
+    "description": "VS Code extension: Claude plan usage (5h / weekly) in the status bar. Unofficial.",
+    "category": "VS Code Extension",
+    "platforms": [
+      "vscode"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "status-bar-display",
+      "usage-limits",
+      "hourly-quota",
+      "weekly-quota",
+      "refresh-on-demand",
+      "multi-account",
+      "visual-alerts",
+      "hover-tooltips"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T01:12:41Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T05:02:40.615Z"
+  },
+  {
+    "id": "venaciteam/akhet",
+    "name": "akhet",
+    "author": "venaciteam",
+    "repoURL": "https://github.com/venaciteam/akhet",
+    "description": "Votre quota Claude, d'un coup d'œil : barre de menu du Mac, zone de notification de Windows, touches de Stream Deck. Libre, sans jeton. · Claude usage at a glance: macOS menu bar, Windows tray, Stream Deck.",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "windows"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "usage-quota-display",
+      "rate-limit-alerts",
+      "multi-window-usage",
+      "burn-rate-forecast",
+      "stream-deck-integration",
+      "customizable-styles",
+      "5h-7d-windows"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T00:54:24Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T05:02:40.615Z"
+  },
+  {
+    "id": "rupicat/ai-cli-monitoring",
+    "name": "ai-cli-monitoring",
+    "author": "rupicat",
+    "repoURL": "https://github.com/rupicat/ai-cli-monitoring",
+    "description": "Monitor Claude Code, Codex, and Antigravity sessions and usage limits in one small desktop window. See which AI is working, done, or waiting for you.",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "windows",
+      "macos"
+    ],
+    "language": "Python",
+    "authMethod": [],
+    "features": [
+      "multi-service-monitoring",
+      "usage-limits-display",
+      "session-status-tracking",
+      "alerts",
+      "stream-deck-integration",
+      "plugin-integrations",
+      "language-support"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T01:27:19Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T05:02:40.615Z"
+  },
+  {
+    "id": "DerekW00/agentledger",
+    "name": "agentledger",
+    "author": "DerekW00",
+    "repoURL": "https://github.com/DerekW00/agentledger",
+    "description": "Local usage and cost monitor for AI coding agents (Claude Code, Codex CLI, Antigravity) across machines",
+    "category": "CLI/Terminal",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "multi-machine-sync",
+      "cost-breakdown",
+      "cache-analysis",
+      "model-routing",
+      "effort-levels",
+      "session-tracking",
+      "dashboard",
+      "ssh-remote"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T00:28:39Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T05:02:40.615Z"
+  },
+  {
+    "id": "fm221221/aiquota",
+    "name": "aiquota",
+    "author": "fm221221",
+    "repoURL": "https://github.com/fm221221/aiquota",
+    "description": "Local usage & cost tracker for AI coding agents (Codex CLI, Claude Code, Gemini CLI). Zero dependencies, fully offline.",
+    "category": "CLI/Terminal",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "multi-agent-support",
+      "cost-estimation",
+      "offline-analysis",
+      "budget-alerts",
+      "token-counting",
+      "project-grouping",
+      "json-output",
+      "price-customization"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T03:21:13Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T05:02:40.615Z"
+  },
+  {
+    "id": "shreyasskasetty/cctune",
+    "name": "cctune",
+    "author": "shreyasskasetty",
+    "repoURL": "https://github.com/shreyasskasetty/cctune",
+    "description": "Observe and tune Claude Code token usage in multi-agent workflows, without hurting task accuracy. Local dashboard, waste detectors, live hook, plan-limit tracking.",
+    "category": "CLI/Terminal",
+    "platforms": [
+      "macos",
+      "linux",
+      "windows"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "token-usage-measurement",
+      "cost-tracking",
+      "waste-detection",
+      "live-hook-intervention",
+      "multi-agent-workflows",
+      "dashboard",
+      "plan-limit-tracking",
+      "config-optimization"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T02:41:23Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T05:02:40.615Z"
+  },
+  {
+    "id": "edgarwch/agent-usage",
+    "name": "agent-usage",
+    "author": "edgarwch",
+    "repoURL": "https://github.com/edgarwch/agent-usage",
+    "description": "Small desktop widget showing plan usage for Claude, ChatGPT/Codex and Grok, and what your Claude Code sessions are doing",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "Session Key"
+    ],
+    "features": [
+      "multi-agent-tracking",
+      "claude-code-sessions",
+      "plan-usage-display",
+      "always-on-top-widget",
+      "custom-themes",
+      "tray-integration"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-22T23:39:25Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T05:02:40.615Z"
+  },
+  {
+    "id": "ppmend/claude-cli-statusline",
+    "name": "claude-cli-statusline",
+    "author": "ppmend",
+    "repoURL": "https://github.com/ppmend/claude-cli-statusline",
+    "description": "Barra de status para o Claude Code com um mascote animado: 42 animações, 8 figurinos de época e contador de compactações.",
+    "category": "Statusline",
+    "platforms": [
+      "web"
+    ],
+    "language": "TypeScript",
+    "authMethod": [],
+    "features": [
+      "usage-display",
+      "context-counter",
+      "cost-display",
+      "rate-limits",
+      "session-info",
+      "animated-mascot",
+      "seasonal-themes",
+      "git-integration"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T02:03:48Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T05:02:40.615Z"
+  },
+  {
+    "id": "tbshiki/claude-codex-status-for-vscode",
+    "name": "claude-codex-status-for-vscode",
+    "author": "tbshiki",
+    "repoURL": "https://github.com/tbshiki/claude-codex-status-for-vscode",
+    "description": "Show your remaining Claude Code and OpenAI Codex CLI rate limits (5-hour and weekly) in the VS Code status bar",
+    "category": "VS Code Extension",
+    "platforms": [
+      "vscode"
+    ],
+    "language": "TypeScript",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "rate-limit-display",
+      "multi-provider",
+      "status-bar",
+      "poll-interval",
+      "warning-alerts",
+      "usage-percentage",
+      "5-hour-weekly-quotas",
+      "colorized-alerts"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T04:57:27Z",
+    "openIssues": 1,
+    "archived": false,
+    "lastFetched": "2026-12-23T05:02:40.615Z"
+  },
+  {
+    "id": "lvdamaceno/tokentide",
+    "name": "tokentide",
+    "author": "lvdamaceno",
+    "repoURL": "https://github.com/lvdamaceno/tokentide",
+    "description": "Claude Code and Codex usage limits in one place: dashboard, CLI, macOS menu bar, reset alerts, AI handoff and reset queue.",
+    "category": "Web Dashboard",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "rate-limit-tracking",
+      "reset-alerts",
+      "multi-account",
+      "usage-breakdown",
+      "ai-handoff",
+      "reset-queue",
+      "menubar-app",
+      "cli"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T04:56:35Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T05:02:40.615Z"
+  },
+  {
+    "id": "aerialascent/claude-live",
+    "name": "claude-live",
+    "author": "aerialascent",
+    "repoURL": "https://github.com/aerialascent/claude-live",
+    "description": "A Live Activity for Claude Code in your Mac's menu bar",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "live-activity-display",
+      "token-count",
+      "model-info",
+      "chat-state",
+      "subagent-tracking",
+      "multiple-choice-answers",
+      "dropdown-menu",
+      "menu-bar-integration"
+    ],
+    "builtWithClaude": true,
+    "stars": 2,
+    "lastCommitDate": "2026-12-23T04:46:48Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T05:02:40.615Z"
+  },
+  {
+    "id": "osambt2/tokenring",
+    "name": "tokenring",
+    "author": "osambt2",
+    "repoURL": "https://github.com/osambt2/tokenring",
+    "description": "Mac menu bar app that shows your Claude Code and Codex usage limits.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Browser Cookie Auto-detect",
+      "API Key"
+    ],
+    "features": [
+      "menu-bar-display",
+      "usage-limits",
+      "token-counts",
+      "hourly-reset-tracking",
+      "weekly-limits",
+      "24h-chart",
+      "multi-tool-support"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T04:20:49Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T05:02:40.615Z"
+  },
+  {
+    "id": "dwagwd/coderation",
+    "name": "coderation",
+    "author": "dwagwd",
+    "repoURL": "https://github.com/dwagwd/coderation",
+    "description": "See your Codex and Claude Code quota, reset times and which agent to use next. macOS menu bar app, Windows tray app and CLI for macOS, Linux and Windows. Free, open source, no telemetry.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Browser Cookie Auto-detect",
+      "Traffic Capture"
+    ],
+    "features": [
+      "quota-tracking",
+      "reset-countdown",
+      "burn-rate-forecast",
+      "multi-agent-router",
+      "native-menu-bar",
+      "cross-platform-cli",
+      "anonymous-sharing"
+    ],
+    "builtWithClaude": true,
+    "stars": 1,
+    "lastCommitDate": "2026-12-23T04:20:18Z",
+    "openIssues": 2,
+    "archived": false,
+    "lastFetched": "2026-12-23T05:02:40.615Z"
+  },
+  {
+    "id": "barrystone/claude-waiting",
+    "name": "claude-waiting",
+    "author": "barrystone",
+    "repoURL": "https://github.com/barrystone/claude-waiting",
+    "description": "Get notified on Mac and phone when Claude Code is waiting for you, with per-session wait times and usage limits in the macOS menu bar.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "wait-time-tracking",
+      "usage-limit-display",
+      "session-notifications",
+      "menu-bar-status",
+      "phone-alerts",
+      "resume-command",
+      "stall-detection",
+      "health-check"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T03:50:56Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T05:02:40.615Z"
+  },
+  {
+    "id": "taylormaguire/pulsarbar",
+    "name": "pulsarbar",
+    "author": "taylormaguire",
+    "repoURL": "https://github.com/taylormaguire/pulsarbar",
+    "description": "Local-first, zero-telemetry menu bar, tray, desktop widget, Raycast, VS Code, and terminal TUI/CLI monitor for AI usage limits and coding agent telemetry.",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux",
+      "vscode",
+      "raycast"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "API Key",
+      "Session Cookie"
+    ],
+    "features": [
+      "multi-account-isolation",
+      "burn-rate-alerts",
+      "26-week-history",
+      "zero-telemetry",
+      "local-first",
+      "mcp-server"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T04:57:53Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T05:02:40.615Z"
+  },
+  {
+    "id": "daza1234/herdr-usage-meter",
+    "name": "herdr-usage-meter",
+    "author": "daza1234",
+    "repoURL": "https://github.com/daza1234/herdr-usage-meter",
+    "description": "Herdr mod: Claude Code, Codex and Antigravity usage limits plus CPU and memory in the sidebar.",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "JSONL Log Parsing",
+      "Session Key"
+    ],
+    "features": [
+      "multi-agent-tracking",
+      "usage-limits",
+      "cpu-memory-monitor",
+      "5h-and-weekly-limits",
+      "time-to-reset",
+      "color-coded-levels",
+      "foldable-ui",
+      "local-only"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T01:54:20Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T05:02:40.615Z"
   }
 ]
