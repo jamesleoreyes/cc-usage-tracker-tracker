@@ -266792,5 +266792,450 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2026-12-23T05:02:40.615Z"
+  },
+  {
+    "id": "tiendat13ns/agwidget",
+    "name": "agwidget",
+    "author": "tiendat13ns",
+    "repoURL": "https://github.com/tiendat13ns/agwidget",
+    "description": "Mac-style desktop widgets for Windows 11: Claude usage, GitHub and GitLab activity, calendar, weather and photos. No account needed.",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "windows"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "claude-usage-display",
+      "claude-code-activity",
+      "github-integration",
+      "gitlab-integration",
+      "calendar-widget",
+      "weather-widget",
+      "liquid-glass-ui",
+      "multi-widget"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T09:11:22Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T13:15:20.714Z"
+  },
+  {
+    "id": "mercydeez/clawd-companion-widget",
+    "name": "clawd-companion-widget",
+    "author": "mercydeez",
+    "repoURL": "https://github.com/mercydeez/clawd-companion-widget",
+    "description": "Windows desktop widget for your Claude usage limits, with pixel companions that react to your Claude Code sessions and local token stats. PowerShell + WPF, no backend, no tokens spent.",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "windows"
+    ],
+    "language": "PowerShell",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "usage-display",
+      "pixel-companions",
+      "token-stats",
+      "session-monitor",
+      "7-day-chart",
+      "local-parsing"
+    ],
+    "builtWithClaude": true,
+    "stars": 1,
+    "lastCommitDate": "2026-12-23T05:53:48Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T13:15:20.714Z"
+  },
+  {
+    "id": "Dimuha1989/Trundle",
+    "name": "Trundle",
+    "author": "Dimuha1989",
+    "repoURL": "https://github.com/Dimuha1989/Trundle",
+    "description": "Slow and steady: a macOS menu bar app that shows your Claude usage limits, with a pace forecast and weekly chart. Unofficial.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "session-usage-display",
+      "weekly-usage-chart",
+      "pace-forecast",
+      "usage-alerts",
+      "menu-bar-widget",
+      "history-tracking"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T13:06:12Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T13:15:20.714Z"
+  },
+  {
+    "id": "ludvignion/claude-usage",
+    "name": "claude-usage",
+    "author": "ludvignion",
+    "repoURL": "https://github.com/ludvignion/claude-usage",
+    "description": "Claude Code limits and token usage in the Omarchy bar, the VS Code and Cursor status bar, and the macOS and Windows tray",
+    "category": "Übersicht Widget",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux",
+      "vscode"
+    ],
+    "language": "TypeScript",
+    "authMethod": [
+      "Session Cookie",
+      "API Key"
+    ],
+    "features": [
+      "token-counting",
+      "session-limits",
+      "weekly-quotas",
+      "7-day-history",
+      "all-time-totals",
+      "multi-platform",
+      "omarchy-widget",
+      "vs-code-extension"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T09:10:46Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T13:15:20.714Z"
+  },
+  {
+    "id": "donquixote1910/claude-context-monitor",
+    "name": "claude-context-monitor",
+    "author": "donquixote1910",
+    "repoURL": "https://github.com/donquixote1910/claude-context-monitor",
+    "description": "A tiny Windows desktop widget that shows Claude Code's context window usage in real time",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "windows"
+    ],
+    "language": "PowerShell",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "real-time-context-window",
+      "percentage-display",
+      "color-thresholds",
+      "auto-session-tracking",
+      "zero-dependencies",
+      "draggable-overlay"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T06:48:43Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T13:15:20.714Z"
+  },
+  {
+    "id": "wycoding/ai-usage-receipt",
+    "name": "ai-usage-receipt",
+    "author": "wycoding",
+    "repoURL": "https://github.com/wycoding/ai-usage-receipt",
+    "description": "AI 消费小票 · 离线统计 Claude Code、Codex、Gemini CLI 等 27 种 AI 编程工具的 Token 用量与 API 估价，导出 PNG 小票。Offline AI usage tracker and API cost estimator for macOS and Windows.",
+    "category": "Electron/Desktop",
+    "platforms": [
+      "macos",
+      "windows"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "multi-tool-support",
+      "token-counting",
+      "api-cost-estimation",
+      "offline-analysis",
+      "receipt-export",
+      "daily-trends",
+      "cachehit-rate"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T09:19:14Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T13:15:20.714Z"
+  },
+  {
+    "id": "Hariketsu/NerdLine",
+    "name": "NerdLine",
+    "author": "Hariketsu",
+    "repoURL": "https://github.com/Hariketsu/NerdLine",
+    "description": "A status line built as a tribute to Nerd Font icons (Antigravity, Claude Code, Pi)",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "linux",
+      "windows"
+    ],
+    "language": "TypeScript",
+    "authMethod": [],
+    "features": [
+      "multi-harness-support",
+      "nerd-font-icons",
+      "git-integration",
+      "context-quota-display",
+      "model-selection",
+      "effort-tracking"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T10:36:48Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T13:15:20.714Z"
+  },
+  {
+    "id": "AmplifiedEngineer/aetop",
+    "name": "aetop",
+    "author": "AmplifiedEngineer",
+    "repoURL": "https://github.com/AmplifiedEngineer/aetop",
+    "description": "Terminal dashboard of Claude Code and Codex token use, cost and rate limits. Local, private, one binary.",
+    "category": "Terminal UI",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "cost-tracking",
+      "token-breakdown",
+      "rate-limit-alerts",
+      "multi-model",
+      "burn-rate",
+      "session-history",
+      "local-only",
+      "telemetry-receiver"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T12:53:00Z",
+    "openIssues": 3,
+    "archived": false,
+    "lastFetched": "2026-12-23T13:15:20.714Z"
+  },
+  {
+    "id": "Chance6969-hue/chance6969-hue.github.io",
+    "name": "chance6969-hue.github.io",
+    "author": "Chance6969-hue",
+    "repoURL": "https://github.com/Chance6969-hue/chance6969-hue.github.io",
+    "description": "Monitor remaining pooled Claude Code and Codex limits in your macOS menu bar via CLIProxyAPI.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Unknown",
+    "authMethod": [
+      "API Key"
+    ],
+    "features": [
+      "pooled-limits",
+      "menu-bar-display",
+      "code-quota-monitoring"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T12:46:34Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T13:15:20.714Z"
+  },
+  {
+    "id": "Chance6969-hue/ebb",
+    "name": "ebb",
+    "author": "Chance6969-hue",
+    "repoURL": "https://github.com/Chance6969-hue/ebb",
+    "description": "Monitor pooled Claude Code and Codex limits in your macOS menu bar via CLIProxyAPI.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Jupyter Notebook",
+    "authMethod": [
+      "Session Cookie",
+      "Traffic Capture"
+    ],
+    "features": [
+      "pooled-limits",
+      "account-rotation",
+      "5h-and-weekly-tracking",
+      "menu-bar-display",
+      "usage-notifications",
+      "multi-account"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T12:44:57Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T13:15:20.714Z"
+  },
+  {
+    "id": "macacacacaca/lingfire",
+    "name": "lingfire",
+    "author": "macacacacaca",
+    "repoURL": "https://github.com/macacacacaca/lingfire",
+    "description": "在 Mac 選單列或 Windows 系統匣，隨時看到 Claude Code 用了多少 token、還剩多少額度、等於多少美元，還能用這些 token 修仙。 Claude Code usage in your menu bar or system tray, with a small cultivation game.",
+    "category": "Electron/Desktop",
+    "platforms": [
+      "macos",
+      "windows"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "token-usage-display",
+      "quota-tracking",
+      "cost-calculation",
+      "cultivation-game",
+      "cloud-sync",
+      "multi-computer"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T12:33:04Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T13:15:20.714Z"
+  },
+  {
+    "id": "p2sk8/punpun-me-token",
+    "name": "punpun-me-token",
+    "author": "p2sk8",
+    "repoURL": "https://github.com/p2sk8/punpun-me-token",
+    "description": "macOS menu bar app showing Claude and Antigravity usage",
+    "category": "Statusline",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Key"
+    ],
+    "features": [
+      "claude-usage",
+      "antigravity-usage",
+      "menu-bar-display",
+      "rate-limit-tracking",
+      "multi-provider",
+      "theme-customization",
+      "statusline-hook"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T12:39:48Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T13:15:20.714Z"
+  },
+  {
+    "id": "drjinhyeokchoi-sketch/aiusage-releases",
+    "name": "aiusage-releases",
+    "author": "drjinhyeokchoi-sketch",
+    "repoURL": "https://github.com/drjinhyeokchoi-sketch/aiusage-releases",
+    "description": "AI 사용량 (AI Usage) — macOS menu bar app that shows Claude and Codex usage limits. Release downloads only. Independent app, not affiliated with Anthropic or OpenAI.",
+    "category": "Statusline",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Unknown",
+    "authMethod": [],
+    "features": [
+      "usage-limits-display",
+      "claude-tracking",
+      "codex-tracking",
+      "menu-bar-app"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T10:58:51Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T13:15:20.714Z"
+  },
+  {
+    "id": "namecoder1/usager-releases",
+    "name": "usager-releases",
+    "author": "namecoder1",
+    "repoURL": "https://github.com/namecoder1/usager-releases",
+    "description": "Downloads for Usager: your Claude limits in the Mac menu bar",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Unknown",
+    "authMethod": [
+      "OAuth Token"
+    ],
+    "features": [
+      "multi-account",
+      "menu-bar-display",
+      "rate-limit-tracking",
+      "reset-countdown"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T12:18:48Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T13:15:20.714Z"
+  },
+  {
+    "id": "yoonaling520/IamBoss",
+    "name": "IamBoss",
+    "author": "yoonaling520",
+    "repoURL": "https://github.com/yoonaling520/IamBoss",
+    "description": "🏠 Turn your Codex sessions into a living pixel art studio. Track token usage and estimated costs across devices with ccusage. ｜ 把你的 Codex 变成一间会动的像素工作室，跨设备查看 Token 用量与预估费用。",
+    "category": "Electron/Desktop",
+    "platforms": [
+      "macos",
+      "windows"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "token-usage-dashboard",
+      "cross-device-sync",
+      "cache-hit-tracking",
+      "cost-estimation",
+      "session-monitoring",
+      "model-analytics",
+      "pixel-art-ui",
+      "csv-export"
+    ],
+    "builtWithClaude": null,
+    "stars": 7,
+    "lastCommitDate": "2026-12-23T06:04:31Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-23T13:15:20.714Z"
   }
 ]

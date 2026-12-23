@@ -4090,5 +4090,23 @@
     "reason": "While Deload can detect Claude Code sessions running and their CPU usage, its core purpose is git worktree and process management; Claude usage tracking is not a substantial feature of the application.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-22T22:50:32.132Z"
+  },
+  {
+    "id": "thisismairaj/statusline-tips",
+    "reason": "This is a tips display tool for Claude Code's status line, not a Claude usage tracker; it shows lifestyle advice, not metrics or usage data.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-23T13:14:52.146Z"
+  },
+  {
+    "id": "flaviojfpereira/tackroom",
+    "reason": "Tackroom is a configuration manager for coding agent instructions and settings across multiple AI tools, not a Claude usage tracker—it displays instructions and MCP servers but does not measure, display, or report Claude token usage, costs, rate limits, or sessions.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-23T13:15:00.615Z"
+  },
+  {
+    "id": "letrams/lebase-app",
+    "reason": "Lebase is a productivity app that uses Claude Code as an agent for task collection, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature—it is a tool that uses Claude, not a usage tracker.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-23T13:15:11.031Z"
   }
 ]
