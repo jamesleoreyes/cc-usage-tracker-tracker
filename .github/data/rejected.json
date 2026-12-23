@@ -4108,5 +4108,29 @@
     "reason": "Lebase is a productivity app that uses Claude Code as an agent for task collection, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature—it is a tool that uses Claude, not a usage tracker.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-23T13:15:11.031Z"
+  },
+  {
+    "id": "Orbit-Labs-AI/mcp-pool",
+    "reason": "This is an account pooler and load balancer for Exa and Tavily with spend tracking capabilities, but spend display/reporting is not a substantial feature—it's a secondary byproduct of load balancing, not the primary purpose.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-23T22:40:09.188Z"
+  },
+  {
+    "id": "ashishnanda19/DiffLoom",
+    "reason": "DiffLoom is a change-review and coordination tool for Claude Code sessions, not a usage tracker—it monitors what agents changed, not their token consumption, costs, or quotas.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-12-23T22:40:13.992Z"
+  },
+  {
+    "id": "kmpflr/feedback-recorder",
+    "reason": "This is a feedback recording tool for software reviews that integrates with Claude Code as an optional destination for transcripts, not a Claude usage tracker; it does not display, measure, or report Claude token/cost/quota data.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-23T22:40:19.546Z"
+  },
+  {
+    "id": "ye-dev/cchelm",
+    "reason": "CCHelm monitors and displays Claude Code session status (busy/waiting/idle) but does not measure, track, or report usage metrics like tokens, cost, or quotas—it is a session manager and window switcher, not a usage tracker.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-23T22:40:22.029Z"
   }
 ]
