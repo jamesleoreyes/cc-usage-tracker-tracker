@@ -4156,5 +4156,17 @@
     "reason": "lampdesk is a visual UI plugin for Claude Code that formats and colors replies for readability, not a usage tracker—it does not display, measure, or report Claude usage metrics like tokens, costs, or rate limits.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-24T13:24:49.597Z"
+  },
+  {
+    "id": "open-free-llm-api/awesome-freellm-apis",
+    "reason": "This is a curated directory and aggregator of free LLM APIs across multiple providers—it catalogs access methods and models but does not track, measure, or report Claude usage as a feature; it lists Claude among many LLM options without displaying usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-24T22:34:49.513Z"
+  },
+  {
+    "id": "athm793/buggie-skill",
+    "reason": "Buggie is a Claude Code review skill focused on automated code analysis and quality checking, not a tracker of Claude usage metrics like tokens, costs, or rate limits.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-24T22:34:52.110Z"
   }
 ]
