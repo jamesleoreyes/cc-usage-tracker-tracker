@@ -4150,5 +4150,11 @@
     "reason": "This is a UI compaction plugin for Tern's existing usage widgets, not a tracker itself—it modifies display formatting of Claude usage data already measured by other components, lacking the core tracking functionality.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-24T05:09:34.209Z"
+  },
+  {
+    "id": "shubhamxb/lampdesk",
+    "reason": "lampdesk is a visual UI plugin for Claude Code that formats and colors replies for readability, not a usage tracker—it does not display, measure, or report Claude usage metrics like tokens, costs, or rate limits.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-24T13:24:49.597Z"
   }
 ]
