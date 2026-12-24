@@ -267780,5 +267780,248 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2026-12-23T22:40:48.720Z"
+  },
+  {
+    "id": "Assassinofcreed/TrafficMonitor-Plugins",
+    "name": "TrafficMonitor-Plugins",
+    "author": "Assassinofcreed",
+    "repoURL": "https://github.com/Assassinofcreed/TrafficMonitor-Plugins",
+    "description": "TrafficMonitor plugins for Codex, Gemini and Claude usage limits (5h / 7d) and free disk space on C: and D:.",
+    "category": "Statusline",
+    "platforms": [
+      "windows"
+    ],
+    "language": "C++",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "claude-usage-display",
+      "codex-usage-display",
+      "gemini-usage-display",
+      "5h-7d-quota",
+      "multi-provider",
+      "taskbar-integration"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-24T04:41:39Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-24T05:09:45.672Z"
+  },
+  {
+    "id": "Vaula-Tecnologia/vaula-statusline",
+    "name": "vaula-statusline",
+    "author": "Vaula-Tecnologia",
+    "repoURL": "https://github.com/Vaula-Tecnologia/vaula-statusline",
+    "description": "Painel da Vaula para a statusline do Claude Code: contexto, limites, custo, cache e git com gráficos no terminal",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "vscode"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "OpenTelemetry"
+    ],
+    "features": [
+      "context-usage",
+      "rate-limits",
+      "cost-estimation",
+      "cache-tracking",
+      "git-status",
+      "terminal-graphs",
+      "compact-mode"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-24T03:55:23Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-24T05:09:45.672Z"
+  },
+  {
+    "id": "MaxPrehoda/claude-code-statusline",
+    "name": "claude-code-statusline",
+    "author": "MaxPrehoda",
+    "repoURL": "https://github.com/MaxPrehoda/claude-code-statusline",
+    "description": "A Claude Code status line: model, folder, git branch, a context bar and your 5-hour limit. One Bash script.",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "vscode"
+    ],
+    "language": "Shell",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "context-usage-bar",
+      "token-limit-display",
+      "model-info",
+      "git-branch",
+      "session-info"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-24T00:48:26Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-24T05:09:45.672Z"
+  },
+  {
+    "id": "Achilles822/resetdial",
+    "name": "resetdial",
+    "author": "Achilles822",
+    "repoURL": "https://github.com/Achilles822/resetdial",
+    "description": "Native Apple Liquid Glass menu-bar & system-tray dial for tracking Antigravity, Cursor, OpenAI Codex, and Claude Code quotas and official global resets — local-first, zero credential upload.",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "windows"
+    ],
+    "language": "TypeScript",
+    "authMethod": [
+      "Browser Cookie Auto-detect",
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "multi-provider-tracking",
+      "5h-rolling-window",
+      "7-day-weekly-caps",
+      "cursor-billing-seats",
+      "global-reset-radar",
+      "local-first",
+      "liquid-glass-ui"
+    ],
+    "builtWithClaude": null,
+    "stars": 1,
+    "lastCommitDate": "2026-12-24T02:38:31Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-24T05:09:45.672Z"
+  },
+  {
+    "id": "ohmygodjim/agent-usage-bar",
+    "name": "agent-usage-bar",
+    "author": "ohmygodjim",
+    "repoURL": "https://github.com/ohmygodjim/agent-usage-bar",
+    "description": "macOS menu bar app showing Claude Code and Antigravity usage limits, inspired by Omarchy's agents panel",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "claude-quota-tracking",
+      "antigravity-usage",
+      "7-day-token-history",
+      "rate-limit-alerts",
+      "weekly-pace-projection",
+      "multi-agent-support",
+      "menu-bar-display",
+      "auto-updater"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-24T00:55:31Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-24T05:09:45.672Z"
+  },
+  {
+    "id": "cypl0x/tallystick",
+    "name": "tallystick",
+    "author": "cypl0x",
+    "repoURL": "https://github.com/cypl0x/tallystick",
+    "description": "Agent usage at a glance: Claude Code and Codex limits, pace and tokens in a GTK 4 panel. Written in Lean 4.",
+    "category": "Waybar Module",
+    "platforms": [
+      "linux"
+    ],
+    "language": "Lean",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "claude-code-limits",
+      "session-tracking",
+      "token-usage",
+      "pace-alerts",
+      "daily-breakdown",
+      "multi-model"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T23:51:45Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-24T05:09:45.672Z"
+  },
+  {
+    "id": "Sergio-prog/ai-usage-widget",
+    "name": "ai-usage-widget",
+    "author": "Sergio-prog",
+    "repoURL": "https://github.com/Sergio-prog/ai-usage-widget",
+    "description": "Raycast widget for Codex, Claude and OpenCode Go usage limits and reset times",
+    "category": "Raycast Extension",
+    "platforms": [
+      "macos"
+    ],
+    "language": "TypeScript",
+    "authMethod": [
+      "Browser Cookie Auto-detect",
+      "API Key",
+      "Session Cookie"
+    ],
+    "features": [
+      "multi-provider-usage",
+      "daily-token-charts",
+      "rate-limit-tracking",
+      "pace-estimation",
+      "interactive-charts",
+      "cache-analysis"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-23T22:58:02Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-24T05:09:45.672Z"
+  },
+  {
+    "id": "Cerberus-Lab-de/cerberus-usage",
+    "name": "cerberus-usage",
+    "author": "Cerberus-Lab-de",
+    "repoURL": "https://github.com/Cerberus-Lab-de/cerberus-usage",
+    "description": "Claude usage tray app for Windows: Max limits (5h/week) and API costs, plus launching Obsidian with Max, API key or FreeLLM.",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "windows"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "Session Cookie",
+      "API Key",
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "max-limits",
+      "cost-tracking",
+      "session-tracking",
+      "weekly-limits",
+      "local-cost-estimation",
+      "api-costs",
+      "balance-estimation",
+      "budget-alerts"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-24T02:50:42Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-24T05:09:45.672Z"
   }
 ]
