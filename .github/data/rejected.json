@@ -4174,5 +4174,17 @@
     "reason": "Gitika is a notification and task manager for GitHub/GitLab with Claude Code agent integration, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature—it manages work items and coordinates with agents rather than tracking usage metrics.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-25T04:55:36.698Z"
+  },
+  {
+    "id": "Mirix-Software/mirix-cleaner",
+    "reason": "While this app includes an AI Tool Cleanup feature that removes Claude Code sessions and caches, its primary purpose is general system cleaning and monitoring, not tracking or displaying Claude usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-25T22:32:52.261Z"
+  },
+  {
+    "id": "zhamann/jericho",
+    "reason": "Jericho is a human-in-the-loop task coordinator for coding agents, not a Claude usage tracker; it manages agent workflows and task handoffs, not usage metrics or consumption data.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-25T22:32:54.312Z"
   }
 ]
