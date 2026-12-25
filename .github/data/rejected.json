@@ -4168,5 +4168,11 @@
     "reason": "Buggie is a Claude Code review skill focused on automated code analysis and quality checking, not a tracker of Claude usage metrics like tokens, costs, or rate limits.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-24T22:34:52.110Z"
+  },
+  {
+    "id": "pantafive/gitika",
+    "reason": "Gitika is a notification and task manager for GitHub/GitLab with Claude Code agent integration, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature—it manages work items and coordinates with agents rather than tracking usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-25T04:55:36.698Z"
   }
 ]
