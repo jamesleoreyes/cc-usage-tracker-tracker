@@ -4192,5 +4192,17 @@
     "reason": "Tintara is a theme switcher for multiple apps including Claude Code, not a Claude usage tracker; it does not display, measure, or report Claude usage metrics.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-26T04:53:18.693Z"
+  },
+  {
+    "id": "ihzamahendra182-bit/claude-code-plugin-suite",
+    "reason": "This is a Claude Code plugin suite for bounty hunters that includes UI customization and workflow tools, but does not display, measure, or report Claude usage metrics as a core feature.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-12-26T12:34:47.432Z"
+  },
+  {
+    "id": "ksjc1995/twin",
+    "reason": "Twin is an app cloner/account switcher with no usage tracking or display features; it manages multiple instances of Claude and other apps but does not track, measure, or report Claude usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-26T12:34:55.655Z"
   }
 ]
