@@ -4186,5 +4186,11 @@
     "reason": "Jericho is a human-in-the-loop task coordinator for coding agents, not a Claude usage tracker; it manages agent workflows and task handoffs, not usage metrics or consumption data.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-25T22:32:54.312Z"
+  },
+  {
+    "id": "htgylzhq/Tintara",
+    "reason": "Tintara is a theme switcher for multiple apps including Claude Code, not a Claude usage tracker; it does not display, measure, or report Claude usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-26T04:53:18.693Z"
   }
 ]
