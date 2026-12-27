@@ -4240,5 +4240,23 @@
     "reason": "Lookout is a control/approval dashboard for AI coding agents (Claude Code, Codex, Copilot CLI) but does not display, measure, or report Claude usage metrics (tokens, cost, rate limits, quotas); it monitors permissions and sessions without usage tracking as a substantial feature.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-27T04:40:55.292Z"
+  },
+  {
+    "id": "yashkgp/cclive",
+    "reason": "cclive displays stock quotes and sports scores in Claude Code's status line—a visual enhancement tool, not a Claude usage tracker; it does not measure, display, or report Claude tokens, costs, or rate limits.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-27T21:57:13.890Z"
+  },
+  {
+    "id": "Maksim-Burtsev/claude-code-clock",
+    "reason": "This is a Claude Code plugin that displays the time in the UI, not Claude usage metrics; it does not track or report Claude usage, tokens, costs, or rate limits.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-27T21:57:18.842Z"
+  },
+  {
+    "id": "EnthusiastXBT/claude-code-settings",
+    "reason": "While it includes a fuel gauge statusline showing token usage and cost, the primary purpose is configuration presets for Claude Code settings, not usage tracking or measurement as a substantial feature.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-12-27T21:57:21.279Z"
   }
 ]
