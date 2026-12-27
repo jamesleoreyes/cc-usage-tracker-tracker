@@ -271691,5 +271691,309 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2026-12-26T21:29:27.702Z"
+  },
+  {
+    "id": "puneetindersingh/linux-mint-taskbar-widgets",
+    "name": "linux-mint-taskbar-widgets",
+    "author": "puneetindersingh",
+    "repoURL": "https://github.com/puneetindersingh/linux-mint-taskbar-widgets",
+    "description": "Linux Mint taskbar widgets: system monitor applet for the Cinnamon panel with CPU, RAM, GPU, temperature, weather, battery, network, disk and Claude Code usage",
+    "category": "Statusline",
+    "platforms": [
+      "linux"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "Session Key"
+    ],
+    "features": [
+      "claude-usage-display",
+      "weekly-limit-tracking",
+      "reset-countdown",
+      "system-monitor",
+      "multi-widget",
+      "cinnamon-panel"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-27T04:14:19Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-27T04:40:58.383Z"
+  },
+  {
+    "id": "alejandro-meza/telltales",
+    "name": "telltales",
+    "author": "alejandro-meza",
+    "repoURL": "https://github.com/alejandro-meza/telltales",
+    "description": "Status line for Claude Code and Codex CLI: context, limits, plugins, handoff and skills, told by colour.",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "linux",
+      "windows"
+    ],
+    "language": "Rust",
+    "authMethod": [],
+    "features": [
+      "context-usage-display",
+      "quota-tracking",
+      "plugin-status",
+      "session-duration",
+      "multi-tool-support",
+      "color-coded-alerts"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-27T04:36:53Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-27T04:40:58.383Z"
+  },
+  {
+    "id": "Szmelc-INC/Agentic",
+    "name": "Agentic",
+    "author": "Szmelc-INC",
+    "repoURL": "https://github.com/Szmelc-INC/Agentic",
+    "description": "Agentic (formerly Agentic-101): public handbook + toolbox for AI agents: agentic CLI/TUI (status, ARMY limits, profiles, snapshots, backups), claude-budget, Claude Code add-ons (ctp, teleprompter, statusbar-10k)",
+    "category": "CLI/Terminal",
+    "platforms": [
+      "macos",
+      "linux",
+      "windows"
+    ],
+    "language": "Go",
+    "authMethod": [
+      "API Key"
+    ],
+    "features": [
+      "claude-usage-budget",
+      "burn-rate-alerts",
+      "multi-provider",
+      "status-display",
+      "session-management",
+      "quota-tracking",
+      "cost-projection"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-27T04:17:54Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-27T04:40:58.383Z"
+  },
+  {
+    "id": "roest1/claude-statusline",
+    "name": "claude-statusline",
+    "author": "roest1",
+    "repoURL": "https://github.com/roest1/claude-statusline",
+    "description": "A status line for Claude Code and Antigravity CLI: model, repo and branch, a context bar with its auto-compact mark, and the plan's weekly limits.",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "linux",
+      "windows"
+    ],
+    "language": "Shell",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "context-window-display",
+      "weekly-limits",
+      "model-info",
+      "auto-compact-mark",
+      "real-time-refresh",
+      "git-status-integration"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-27T03:05:04Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-27T04:40:58.383Z"
+  },
+  {
+    "id": "volchan/claude-setup",
+    "name": "claude-setup",
+    "author": "volchan",
+    "repoURL": "https://github.com/volchan/claude-setup",
+    "description": "Portable Claude Code setup (macOS, Linux, Windows) with agent install procedure",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "macos",
+      "linux",
+      "windows"
+    ],
+    "language": "JavaScript",
+    "authMethod": [],
+    "features": [
+      "statusline-display",
+      "context-gauges",
+      "quota-monitoring",
+      "burn-rate-alerts",
+      "session-snapshots",
+      "usage-refresh"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-27T02:53:43Z",
+    "openIssues": 23,
+    "archived": false,
+    "lastFetched": "2026-12-27T04:40:58.383Z"
+  },
+  {
+    "id": "duccuong2808/claude-statusbar-rs",
+    "name": "claude-statusbar-rs",
+    "author": "duccuong2808",
+    "repoURL": "https://github.com/duccuong2808/claude-statusbar-rs",
+    "description": "Fast single-binary Claude Code status line (aurora/graphite look of claude-statusbar)",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "quota-bars",
+      "5h-7d-windows",
+      "prompt-cache-tracking",
+      "context-bar",
+      "reasoning-effort",
+      "git-status",
+      "multi-theme",
+      "low-latency"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-27T03:16:38Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-27T04:40:58.383Z"
+  },
+  {
+    "id": "buttaball/claude-code-usage",
+    "name": "claude-code-usage",
+    "author": "buttaball",
+    "repoURL": "https://github.com/buttaball/claude-code-usage",
+    "description": "Where your Claude Code tokens actually went — a stdlib-only analyzer for local transcripts: context re-sent per day, share per model, worst sessions, and observed rate limits.",
+    "category": "CLI/Terminal",
+    "platforms": [
+      "macos",
+      "linux",
+      "windows"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "context-re-sent-analysis",
+      "daily-breakdown",
+      "model-share",
+      "worst-sessions",
+      "rate-limit-tracking",
+      "sleep-poll-detection",
+      "json-export",
+      "multi-day-windows"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-26T23:14:11Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-27T04:40:58.383Z"
+  },
+  {
+    "id": "whiterabbit74/limits",
+    "name": "limits",
+    "author": "whiterabbit74",
+    "repoURL": "https://github.com/whiterabbit74/limits",
+    "description": "macOS menu bar app that shows how much of your Codex, Claude Code, OpenRouter and OpenAI limits is left, with a pace mark and reset notifications. Native Swift.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Cookie",
+      "API Key",
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "rate-limits-display",
+      "pace-mark",
+      "reset-notifications",
+      "multi-provider",
+      "window-pings",
+      "mcp-server"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-27T04:22:38Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-27T04:40:58.383Z"
+  },
+  {
+    "id": "sabuz796/peeknotch",
+    "name": "peeknotch",
+    "author": "sabuz796",
+    "repoURL": "https://github.com/sabuz796/peeknotch",
+    "description": "See what your coding agents, Pi and Claude Code, are doing right now, in your Mac's notch or menu bar.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "real-time-status",
+      "token-usage",
+      "cost-tracking",
+      "session-monitoring",
+      "activity-dashboard",
+      "multi-session-view",
+      "touch-bar-support",
+      "time-tracking"
+    ],
+    "builtWithClaude": null,
+    "stars": 1,
+    "lastCommitDate": "2026-12-27T01:20:26Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-27T04:40:58.383Z"
+  },
+  {
+    "id": "nandahadymulya/corepeek",
+    "name": "corepeek",
+    "author": "nandahadymulya",
+    "repoURL": "https://github.com/nandahadymulya/corepeek",
+    "description": "Your Mac's vitals in the menu bar, for about 10 MB of memory. CPU, memory, swap, storage and Claude disk usage. Native Swift, macOS 26+.",
+    "category": "Statusline",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [],
+    "features": [
+      "claude-disk-usage",
+      "cpu-monitor",
+      "memory-monitor",
+      "storage-monitor",
+      "menu-bar-display",
+      "lightweight"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-26T23:43:22Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-27T04:40:58.383Z"
   }
 ]

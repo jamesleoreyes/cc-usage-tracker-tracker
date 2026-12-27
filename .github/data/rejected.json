@@ -4222,5 +4222,23 @@
     "reason": "This app monitors Claude Code session state and notifications but does not display, measure, or report Claude usage metrics (tokens, cost, rate limits, quotas) as a substantial feature—it tracks session lifecycle and status instead.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-26T21:29:15.142Z"
+  },
+  {
+    "id": "FreemanX/Homeword",
+    "reason": "Homeword is a macOS app for on-device LLM suggestions and proofreading using Apple's models, not a Claude usage tracker; it integrates with Claude Code as a consumer application, not to measure Claude usage.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-27T04:40:47.328Z"
+  },
+  {
+    "id": "afluffywaffle/session-viewer-for-claude-code",
+    "reason": "This is a session manager for Claude Code that displays session status and helps navigate between them, but does not track or measure Claude usage metrics like tokens, costs, or rate limits.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-27T04:40:49.711Z"
+  },
+  {
+    "id": "sampathmora/agent-bar",
+    "reason": "Lookout is a control/approval dashboard for AI coding agents (Claude Code, Codex, Copilot CLI) but does not display, measure, or report Claude usage metrics (tokens, cost, rate limits, quotas); it monitors permissions and sessions without usage tracking as a substantial feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-27T04:40:55.292Z"
   }
 ]
