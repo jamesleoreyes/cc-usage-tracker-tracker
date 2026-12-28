@@ -272952,5 +272952,257 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2026-12-27T21:57:41.270Z"
+  },
+  {
+    "id": "euMts/ai-usage-visualizer",
+    "name": "ai-usage-visualizer",
+    "author": "euMts",
+    "repoURL": "https://github.com/euMts/ai-usage-visualizer",
+    "description": "An open-source ESP32 touchscreen dashboard for monitoring Claude Code and OpenAI Codex usage in real time, powered by LVGL with a native macOS simulator.",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Unknown",
+    "authMethod": [
+      "API Key"
+    ],
+    "features": [
+      "claude-code-usage",
+      "openai-codex-usage",
+      "real-time-monitoring",
+      "5-hour-window",
+      "weekly-usage",
+      "esp32-hardware",
+      "touchscreen-display"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-28T04:44:51Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-28T05:03:23.082Z"
+  },
+  {
+    "id": "thelifeofgame/tokencostbar",
+    "name": "tokencostbar",
+    "author": "thelifeofgame",
+    "repoURL": "https://github.com/thelifeofgame/tokencostbar",
+    "description": "Local-first macOS & Windows menu bar monitor for AI subscription quotas, burn-rate pace, and Claude Code / Codex token usage.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos",
+      "windows"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "Browser Cookie Auto-detect",
+      "Session Cookie"
+    ],
+    "features": [
+      "token-usage-monitor",
+      "burn-rate-forecast",
+      "multi-provider-quotas",
+      "menu-bar-display",
+      "grok-integration",
+      "process-cleanup"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-28T01:20:12Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-28T05:03:23.083Z"
+  },
+  {
+    "id": "akashsarkar101/agent-watcher",
+    "name": "agent-watcher",
+    "author": "akashsarkar101",
+    "repoURL": "https://github.com/akashsarkar101/agent-watcher",
+    "description": "AgentWatcher — real-time observability dashboard for AI coding agents (Claude Code, OpenCode, Codex, Hermes). Watch every tool call live, replay sessions, and track token usage and cost.",
+    "category": "Web Dashboard",
+    "platforms": [
+      "web"
+    ],
+    "language": "TypeScript",
+    "authMethod": [
+      "JSONL Log Parsing",
+      "Traffic Capture"
+    ],
+    "features": [
+      "real-time-observability",
+      "token-usage-tracking",
+      "cost-breakdown",
+      "multi-agent-replay",
+      "event-filtering",
+      "session-stats",
+      "tool-call-monitoring",
+      "agent-hierarchy"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-28T04:55:30Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-28T05:03:23.083Z"
+  },
+  {
+    "id": "ghrqd/Tokenflow",
+    "name": "Tokenflow",
+    "author": "ghrqd",
+    "repoURL": "https://github.com/ghrqd/Tokenflow",
+    "description": "Windows desktop dashboard for tracking local AI token usage and estimating API costs across Codex, Claude Code, Gemini CLI and imported data.",
+    "category": "Electron/Desktop",
+    "platforms": [
+      "windows"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "multi-provider-tracking",
+      "token-counting",
+      "cost-estimation",
+      "local-data-only",
+      "dark-mode",
+      "csv-export",
+      "custom-pricing"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-28T04:11:20Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-28T05:03:23.083Z"
+  },
+  {
+    "id": "trojanGoat/overwatch",
+    "name": "overwatch",
+    "author": "trojanGoat",
+    "repoURL": "https://github.com/trojanGoat/overwatch",
+    "description": "Local, private time tracker for apps you build with AI coding agents: time using vs. working on each app, by you, agents (Claude Code, Antigravity) or the system, plus token usage",
+    "category": "CLI/Terminal",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "time-tracking",
+      "token-usage",
+      "multi-agent",
+      "activity-logging",
+      "session-breakdown",
+      "sqlite-local",
+      "privacy-first"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-28T01:15:07Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-28T05:03:23.083Z"
+  },
+  {
+    "id": "vatanzngn/ClaudeCode-GnomeWidget",
+    "name": "ClaudeCode-GnomeWidget",
+    "author": "vatanzngn",
+    "repoURL": "https://github.com/vatanzngn/ClaudeCode-GnomeWidget",
+    "description": "Claude Code in your GNOME top bar: a popup with voice dictation, keyboard shortcuts and a usage ring. Unofficial.",
+    "category": "Statusline",
+    "platforms": [
+      "linux"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "usage-ring",
+      "voice-dictation",
+      "multi-conversation",
+      "keyboard-shortcuts",
+      "approval-flow",
+      "15-color-palettes",
+      "5-hour-plan-tracking",
+      "weekly-usage"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-27T23:50:07Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-28T05:03:23.083Z"
+  },
+  {
+    "id": "tokenmonitor/token_monitor",
+    "name": "token_monitor",
+    "author": "tokenmonitor",
+    "repoURL": "https://github.com/tokenmonitor/token_monitor",
+    "description": "Menu bar app that tracks AI usage allowances across connected providers in real time. macOS, Windows and Linux.",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "OAuth Token",
+      "API Key",
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "multi-provider",
+      "real-time-usage",
+      "daily-budget-charts",
+      "usage-forecast",
+      "hourly-overview",
+      "per-model-breakdown",
+      "local-history",
+      "notifications"
+    ],
+    "builtWithClaude": true,
+    "stars": 5,
+    "lastCommitDate": "2026-12-28T04:47:31Z",
+    "openIssues": 7,
+    "archived": false,
+    "lastFetched": "2026-12-28T05:03:23.083Z"
+  },
+  {
+    "id": "grittan/claude-turbo",
+    "name": "claude-turbo",
+    "author": "grittan",
+    "repoURL": "https://github.com/grittan/claude-turbo",
+    "description": "Zero-dependency Claude Code optimizer, local AST MCP server, auto smart workflows, and live Token Usage & Remaining-Quota UI (Claude Desktop MCP App + browser + terminal HUD).",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "web",
+      "vscode"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "live-token-usage",
+      "quota-tracking",
+      "efficiency-scoring",
+      "burn-rate-forecast",
+      "session-analytics",
+      "token-optimization",
+      "auto-workflows",
+      "cost-breakdown"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-28T04:53:23Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-28T05:03:23.083Z"
   }
 ]

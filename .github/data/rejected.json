@@ -4258,5 +4258,29 @@
     "reason": "While it includes a fuel gauge statusline showing token usage and cost, the primary purpose is configuration presets for Claude Code settings, not usage tracking or measurement as a substantial feature.",
     "confidence": 0.85,
     "rejectedAt": "2026-12-27T21:57:21.279Z"
+  },
+  {
+    "id": "kc01-8/ClaudeCustomizer",
+    "reason": "ClaudeCustomizer is a visual customization and UI enhancement tool for Claude Code with live graphs and animated companions, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature—it tracks project work metrics instead.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-28T05:03:09.491Z"
+  },
+  {
+    "id": "saideao/Mochi",
+    "reason": "Mochi is a status monitor for multiple coding agents (Claude Code, Codex, etc.) showing their approval/session states, but does not display Claude token usage, costs, rate limits, or quota metrics—the core criteria for inclusion in a usage tracker registry.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-12-28T05:03:12.067Z"
+  },
+  {
+    "id": "SyncEdge/agentawake-releases",
+    "reason": "AgentAwake is a keep-awake utility for running AI agents with the MacBook lid closed, not a Claude usage tracker—it manages system power state, not Claude usage metrics or costs.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-28T05:03:14.528Z"
+  },
+  {
+    "id": "Toyzcool/leafsweep",
+    "reason": "Leafsweep is a cleanup utility for Claude Code artifacts, not a usage tracker—it manages disk space consumed by Claude Code's development artifacts rather than measuring or reporting Claude API usage, tokens, or costs.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-28T05:03:17.127Z"
   }
 ]
