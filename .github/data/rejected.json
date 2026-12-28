@@ -4282,5 +4282,47 @@
     "reason": "Leafsweep is a cleanup utility for Claude Code artifacts, not a usage tracker—it manages disk space consumed by Claude Code's development artifacts rather than measuring or reporting Claude API usage, tokens, or costs.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-28T05:03:17.127Z"
+  },
+  {
+    "id": "klakiers/claude-code-session-kit",
+    "reason": "This project manages multiple Claude Code sessions with visual identification (names, colors, status lines) but does not display, measure, or report Claude usage as a substantial feature—the status line shows context and usage percentages as secondary metadata, not as the primary purpose of the tool.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-28T15:45:47.547Z"
+  },
+  {
+    "id": "xeij/readback",
+    "reason": "readback is a text-to-speech tool for Claude Code replies that displays session status via a badge, but does not measure, display, or report Claude usage metrics (tokens, cost, rate limits, quotas) as a feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-28T15:45:50.128Z"
+  },
+  {
+    "id": "ozanayrikan/cswitchdeck",
+    "reason": "CSwitchDeck is an account switcher and session manager for Claude Code with rate-limit detection, but does not display, measure, or report Claude usage (tokens, cost, quotas) as a feature—it only switches accounts before limits are hit.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-28T15:45:58.383Z"
+  },
+  {
+    "id": "amazingcoderpro/keycloak-admin",
+    "reason": "This is a Keycloak user administration skill for Claude Code with no usage tracking or measurement features; it performs account management operations but does not display, measure, or report Claude usage.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-28T15:46:00.984Z"
+  },
+  {
+    "id": "rroossaarroossaa/Veglia",
+    "reason": "Veglia is a sleep-prevention utility that detects and monitors coding agents (including Claude Code) running on macOS, but does not display, measure, or report Claude usage metrics, tokens, costs, or quotas as a feature—it only keeps the Mac awake during agent sessions.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-28T15:46:06.176Z"
+  },
+  {
+    "id": "mdrzn/macos-screenshot-uploader",
+    "reason": "This is a screenshot uploader tool for Claude Code sessions, not a Claude usage tracker—it facilitates sharing screenshots with Claude but does not display, measure, or report Claude API usage, tokens, costs, or rate limits.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-28T15:46:11.768Z"
+  },
+  {
+    "id": "mdrzn/voicebar",
+    "reason": "VoiceBar is a notification and playback tool for Claude Code output, not a usage tracker—it alerts on completion and reads replies aloud but does not display, measure, or report Claude usage metrics like tokens, costs, or rate limits.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-28T15:46:14.336Z"
   }
 ]
