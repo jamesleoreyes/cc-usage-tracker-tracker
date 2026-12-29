@@ -274425,5 +274425,307 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2026-12-29T14:41:03.831Z"
+  },
+  {
+    "id": "Rossmoore476/ClaudeUsageWidget",
+    "name": "ClaudeUsageWidget",
+    "author": "Rossmoore476",
+    "repoURL": "https://github.com/Rossmoore476/ClaudeUsageWidget",
+    "description": "I widget for your Windows 11 taskbar that displays your current Claude Code usage.",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "windows"
+    ],
+    "language": "C#",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "taskbar-widget",
+      "usage-display",
+      "weekly-quota",
+      "rate-limit-bars",
+      "refresh-timer"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-29T22:26:50Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-29T23:12:01.205Z"
+  },
+  {
+    "id": "Wardenbug/ai-usage-monitor",
+    "name": "ai-usage-monitor",
+    "author": "Wardenbug",
+    "repoURL": "https://github.com/Wardenbug/ai-usage-monitor",
+    "description": "GNOME Shell extension for monitoring Claude Code and Codex usage limits and reset times from the top bar.",
+    "category": "Neovim Plugin",
+    "platforms": [
+      "linux"
+    ],
+    "language": "TypeScript",
+    "authMethod": [
+      "OAuth Token",
+      "Session Cookie"
+    ],
+    "features": [
+      "claude-code-monitoring",
+      "codex-monitoring",
+      "usage-limits-display",
+      "reset-time-tracking",
+      "multi-provider-support",
+      "auto-refresh",
+      "top-bar-integration"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-29T16:49:37Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-29T23:12:01.205Z"
+  },
+  {
+    "id": "danibram/blood-status-line",
+    "name": "blood-status-line",
+    "author": "danibram",
+    "repoURL": "https://github.com/danibram/blood-status-line",
+    "description": "A native status line for Claude Code and Codex CLI, written in Blood. Includes a Rust reference and reproducible benchmarks.",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "session-cost",
+      "rate-limit-display",
+      "context-usage",
+      "burn-rate-visualization",
+      "time-to-reset",
+      "multi-model-support",
+      "git-integration"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-29T18:36:24Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-29T23:12:01.205Z"
+  },
+  {
+    "id": "NKU100/fuck-claude-code-statusline",
+    "name": "fuck-claude-code-statusline",
+    "author": "NKU100",
+    "repoURL": "https://github.com/NKU100/fuck-claude-code-statusline",
+    "description": "A self-contained one-second status line for Claude Code that reduces CPU spikes from repeated render cancellations on Windows.",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "windows",
+      "macos"
+    ],
+    "language": "Python",
+    "authMethod": [],
+    "features": [
+      "statusline-display",
+      "token-usage-reporting",
+      "context-tracking",
+      "cost-calculation",
+      "cpu-optimization"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-29T16:27:51Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-29T23:12:01.205Z"
+  },
+  {
+    "id": "zarkawy/dorak",
+    "name": "dorak",
+    "author": "zarkawy",
+    "repoURL": "https://github.com/zarkawy/dorak",
+    "description": "دورك: برنامج في شريط الماك بيقولك أنهي شات Claude مستني ردك، ومعاه يوتيوب ومواقيت الصلاة · Mac menu bar app for waiting Claude Code chats",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "claude-code-notifications",
+      "chat-queue-monitor",
+      "snooze-reminders",
+      "auto-open-chats",
+      "repeated-tasks",
+      "youtube-player",
+      "prayer-times"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-29T21:10:00Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-29T23:12:01.205Z"
+  },
+  {
+    "id": "rkargul/fumes",
+    "name": "fumes",
+    "author": "rkargul",
+    "repoURL": "https://github.com/rkargul/fumes",
+    "description": "Native macOS menu bar app showing remaining Claude, GitHub Copilot and Codex usage at a glance. Local first, no telemetry.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Cookie",
+      "API Key",
+      "Traffic Capture"
+    ],
+    "features": [
+      "multi-provider-tracking",
+      "usage-quotas",
+      "session-windows",
+      "notifications",
+      "menu-bar-display",
+      "local-first",
+      "no-telemetry",
+      "offline-resilient"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-29T22:03:03Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-29T23:12:01.205Z"
+  },
+  {
+    "id": "Matthew-Nelson/usage-meter",
+    "name": "usage-meter",
+    "author": "Matthew-Nelson",
+    "repoURL": "https://github.com/Matthew-Nelson/usage-meter",
+    "description": "macOS menu bar meters for Claude, Codex and Antigravity usage, with 3D mascots",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "Session Key"
+    ],
+    "features": [
+      "claude-usage",
+      "codex-usage",
+      "antigravity-usage",
+      "rate-limits",
+      "menu-bar-display",
+      "3d-mascots",
+      "multi-provider",
+      "usage-moods"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-29T19:59:08Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-29T23:12:01.205Z"
+  },
+  {
+    "id": "smeidu/pi-roam-ux-reframe-usage",
+    "name": "pi-roam-ux-reframe-usage",
+    "author": "smeidu",
+    "repoURL": "https://github.com/smeidu/pi-roam-ux-reframe-usage",
+    "description": "Owner-only Claude Pro/Max, OpenAI Codex, xAI Grok, OpenRouter and Radius usage meters for Pi Roam.",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "web"
+    ],
+    "language": "TypeScript",
+    "authMethod": [
+      "Session Cookie",
+      "API Key",
+      "OAuth Token"
+    ],
+    "features": [
+      "multi-provider-support",
+      "usage-meters",
+      "quota-display",
+      "reset-time-tracking",
+      "pi-roam-plugin"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-29T22:16:59Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-29T23:12:01.205Z"
+  },
+  {
+    "id": "mkeneqa/claude-usage-meter-ext",
+    "name": "claude-usage-meter-ext",
+    "author": "mkeneqa",
+    "repoURL": "https://github.com/mkeneqa/claude-usage-meter-ext",
+    "description": "Chrome extension for Claude usage",
+    "category": "Browser Extension",
+    "platforms": [
+      "chromium"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "session-usage-gauge",
+      "weekly-limits",
+      "per-model-breakdown",
+      "app-usage-share",
+      "credit-tracking",
+      "pace-alerts",
+      "toolbar-badge"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-29T18:55:37Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-29T23:12:01.205Z"
+  },
+  {
+    "id": "MaD-BoY-XD/Ai-Token-Tracker",
+    "name": "Ai-Token-Tracker",
+    "author": "MaD-BoY-XD",
+    "repoURL": "https://github.com/MaD-BoY-XD/Ai-Token-Tracker",
+    "description": "Browser extension that estimates input, output and remaining tokens on Claude and ChatGPT, with history and reset alerts.",
+    "category": "Browser Extension",
+    "platforms": [
+      "web",
+      "chromium"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "token-estimation",
+      "multi-provider",
+      "usage-history",
+      "budget-alerts",
+      "reset-countdown",
+      "dark-mode",
+      "local-storage"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-29T17:53:51Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-29T23:12:01.205Z"
   }
 ]

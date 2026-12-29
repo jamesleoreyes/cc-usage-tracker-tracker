@@ -4360,5 +4360,11 @@
     "reason": "Knock displays Claude Code and Codex session status (blocked, done, working) in the menu bar, but it monitors agent session lifecycle events rather than measuring Claude usage metrics like tokens, cost, or quotas—making it a session monitor rather than a usage tracker.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-29T14:41:00.441Z"
+  },
+  {
+    "id": "goldengod503/agy-hud",
+    "reason": "This is a statusline HUD for Google Antigravity CLI (Gemini), not Claude; while it displays usage metrics like context windows and quotas, it tracks Gemini usage, not Claude usage, and therefore does not meet the registry criterion of displaying Claude usage as a substantial feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-29T23:11:47.851Z"
   }
 ]
