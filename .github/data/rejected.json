@@ -4348,5 +4348,17 @@
     "reason": "This is a usage meter for Google Antigravity CLI, not Claude; while adapted from a Claude tracker, it exclusively tracks Antigravity/Gemini quotas and does not display Claude usage.",
     "confidence": 0.85,
     "rejectedAt": "2026-12-29T01:33:25.709Z"
+  },
+  {
+    "id": "louis-badr/cuelight",
+    "reason": "Cuelight monitors agent activity status and state (idle, working, done, needs attention) rather than measuring or reporting Claude usage metrics like tokens, cost, or quotas—it is a visual indicator of agent work, not a usage tracker.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-29T14:40:57.311Z"
+  },
+  {
+    "id": "cagdarts/knock",
+    "reason": "Knock displays Claude Code and Codex session status (blocked, done, working) in the menu bar, but it monitors agent session lifecycle events rather than measuring Claude usage metrics like tokens, cost, or quotas—making it a session monitor rather than a usage tracker.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-29T14:41:00.441Z"
   }
 ]
