@@ -274727,5 +274727,284 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2026-12-29T23:12:01.205Z"
+  },
+  {
+    "id": "loadcurvelabs/ClaudeUsage-Win11",
+    "name": "ClaudeUsage-Win11",
+    "author": "loadcurvelabs",
+    "repoURL": "https://github.com/loadcurvelabs/ClaudeUsage-Win11",
+    "description": "Windows 11 taskbar widget for your Claude usage: 5-hour and weekly limits, reset times and a forecast of when you'll run out. Runs locally, no tracking, signed.",
+    "category": "Electron/Desktop",
+    "platforms": [
+      "windows"
+    ],
+    "language": "TypeScript",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "5-hour-limits",
+      "weekly-limits",
+      "reset-timers",
+      "prompt-cache-telemetry",
+      "multi-plan-support",
+      "local-only",
+      "taskbar-widget"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-30T03:00:22Z",
+    "openIssues": 1,
+    "archived": false,
+    "lastFetched": "2026-12-30T05:16:35.299Z"
+  },
+  {
+    "id": "dreadwing5/claude-usage-gnome",
+    "name": "claude-usage-gnome",
+    "author": "dreadwing5",
+    "repoURL": "https://github.com/dreadwing5/claude-usage-gnome",
+    "description": "See how much of your Claude limit is used, in the GNOME top bar. ",
+    "category": "Übersicht Widget",
+    "platforms": [
+      "linux"
+    ],
+    "language": "TypeScript",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "gnome-top-bar",
+      "weekly-limit-display",
+      "session-tracking",
+      "reset-timer"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-30T04:38:21Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-30T05:16:35.299Z"
+  },
+  {
+    "id": "Luffyfan789/QuotaMile",
+    "name": "QuotaMile",
+    "author": "Luffyfan789",
+    "repoURL": "https://github.com/Luffyfan789/QuotaMile",
+    "description": "A provider-neutral local AI allowance and usage monitor for macOS. Countdown gauges, usage history, billing notes and optional Claude Code support. Built in Swift.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Cookie",
+      "Traffic Capture"
+    ],
+    "features": [
+      "usage-gauges",
+      "countdown-timers",
+      "billing-notes",
+      "multi-provider",
+      "claude-code-support",
+      "usage-history",
+      "menu-bar-app",
+      "local-monitoring"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-30T00:19:04Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-30T05:16:35.299Z"
+  },
+  {
+    "id": "ynishi/tokenprobe",
+    "name": "tokenprobe",
+    "author": "ynishi",
+    "repoURL": "https://github.com/ynishi/tokenprobe",
+    "description": "Claude Code token usage and cost tracking: label every model call by what it was used for and write one row per call",
+    "category": "CLI/Terminal",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "JSONL Log Parsing",
+      "OpenTelemetry"
+    ],
+    "features": [
+      "token-usage-tracking",
+      "cost-reporting",
+      "account-labeling",
+      "multi-tag-support",
+      "ledger-import",
+      "json-row-export",
+      "opentelemetry-spans",
+      "git-metadata"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-30T02:53:42Z",
+    "openIssues": 10,
+    "archived": false,
+    "lastFetched": "2026-12-30T05:16:35.299Z"
+  },
+  {
+    "id": "caodinhtuan/clock-widget",
+    "name": "clock-widget",
+    "author": "caodinhtuan",
+    "repoURL": "https://github.com/caodinhtuan/clock-widget",
+    "description": "A cozy desktop clock with local Codex and Claude Code token usage.",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "macos",
+      "windows"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "local-token-usage",
+      "codex-tracking",
+      "claude-code-tracking",
+      "quota-display",
+      "session-logs",
+      "refresh-interval"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-30T04:31:44Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-30T05:16:35.299Z"
+  },
+  {
+    "id": "NavistAu/agent-scanline",
+    "name": "agent-scanline",
+    "author": "NavistAu",
+    "repoURL": "https://github.com/NavistAu/agent-scanline",
+    "description": "Configurable ANSI statusline for Claude Code and Antigravity CLI (context, git, rate/quota limits, mode, activity)",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "Session Cookie",
+      "Traffic Capture"
+    ],
+    "features": [
+      "context-window-usage",
+      "rate-limit-tracking",
+      "quota-meters",
+      "git-status",
+      "api-incidents",
+      "activity-locus",
+      "async-refresh",
+      "multi-harness"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-30T02:59:30Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-30T05:16:35.299Z"
+  },
+  {
+    "id": "lvdamaceno/tokenebb",
+    "name": "tokenebb",
+    "author": "lvdamaceno",
+    "repoURL": "https://github.com/lvdamaceno/tokenebb",
+    "description": "Claude Code and Codex usage limits in one place: dashboard, CLI, macOS menu bar, reset alerts, AI handoff and reset queue.",
+    "category": "Web Dashboard",
+    "platforms": [
+      "macos",
+      "linux",
+      "windows"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "Session Key"
+    ],
+    "features": [
+      "usage-limits",
+      "reset-countdowns",
+      "multi-account",
+      "alerts",
+      "ai-handoff",
+      "reset-queue",
+      "daily-charts",
+      "token-tracking"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-30T04:38:39Z",
+    "openIssues": 1,
+    "archived": false,
+    "lastFetched": "2026-12-30T05:16:35.299Z"
+  },
+  {
+    "id": "IcaroWuandson/claude-app-tray",
+    "name": "claude-app-tray",
+    "author": "IcaroWuandson",
+    "repoURL": "https://github.com/IcaroWuandson/claude-app-tray",
+    "description": "Menu bar app para macOS que mostra quanto o Claude Code está custando (por bloco de 5 h, modelo, projeto e sessão), com metas e alertas, e limpa o que ele acumula no disco. SwiftUI, 100% local.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "real-time-cost-tracking",
+      "5h-block-monitoring",
+      "daily-weekly-monthly-breakdown",
+      "per-model-breakdown",
+      "per-project-breakdown",
+      "spending-goals",
+      "cost-alerts",
+      "disk-cleanup"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-30T02:05:25Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-30T05:16:35.299Z"
+  },
+  {
+    "id": "Fanthoni/usage-bar",
+    "name": "usage-bar",
+    "author": "Fanthoni",
+    "repoURL": "https://github.com/Fanthoni/usage-bar",
+    "description": "Mac menu bar app that shows remaining Claude and Grok weekly subscription usage",
+    "category": "Statusline",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "claude-usage-display",
+      "grok-usage-display",
+      "weekly-allowance-tracking",
+      "5-hour-window-tracking",
+      "menu-bar-app",
+      "usage-pace-indicator"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-29T23:55:44Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-30T05:16:35.299Z"
   }
 ]

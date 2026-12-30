@@ -4366,5 +4366,11 @@
     "reason": "This is a statusline HUD for Google Antigravity CLI (Gemini), not Claude; while it displays usage metrics like context windows and quotas, it tracks Gemini usage, not Claude usage, and therefore does not meet the registry criterion of displaying Claude usage as a substantial feature.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-29T23:11:47.851Z"
+  },
+  {
+    "id": "DCodeAus/flockbar",
+    "reason": "Flockbar monitors AI coding agent sessions and system resources, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature—it tracks agent process status and resource consumption instead.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-12-30T05:16:30.276Z"
   }
 ]
