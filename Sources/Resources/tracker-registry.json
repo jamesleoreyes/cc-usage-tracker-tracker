@@ -275681,5 +275681,396 @@
     "openIssues": 3,
     "archived": false,
     "lastFetched": "2026-12-30T13:48:00.562Z"
+  },
+  {
+    "id": "say5/claudeMonitor",
+    "name": "claudeMonitor",
+    "author": "say5",
+    "repoURL": "https://github.com/say5/claudeMonitor",
+    "description": "esp32 claude usage limit monitor",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "language": "C++",
+    "authMethod": [
+      "Session Key"
+    ],
+    "features": [
+      "session-tracking",
+      "usage-limits",
+      "cost-display",
+      "multi-account",
+      "weather-widget",
+      "esp32-hardware"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-30T18:44:37Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-30T23:21:32.195Z"
+  },
+  {
+    "id": "AlexMax2026/agentsDash",
+    "name": "agentsDash",
+    "author": "AlexMax2026",
+    "repoURL": "https://github.com/AlexMax2026/agentsDash",
+    "description": "A desktop dashboard for Codex, Claude Code and Antigravity. Monitor sessions, explore token usage and export your Annual Token Review on macOS and Windows.",
+    "category": "Electron/Desktop",
+    "platforms": [
+      "macos",
+      "windows"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "token-usage-tracking",
+      "cost-estimation",
+      "session-monitoring",
+      "multi-agent",
+      "annual-review",
+      "resource-monitoring",
+      "activity-timeline",
+      "paired-history"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-30T22:22:45Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-30T23:21:32.195Z"
+  },
+  {
+    "id": "hapticx525/ai-usage-monitor",
+    "name": "ai-usage-monitor",
+    "author": "hapticx525",
+    "repoURL": "https://github.com/hapticx525/ai-usage-monitor",
+    "description": "See your Claude Code and Codex usage limits on the Windows 11 taskbar. Unofficial.",
+    "category": "Statusline",
+    "platforms": [
+      "windows"
+    ],
+    "language": "C#",
+    "authMethod": [
+      "Session Cookie",
+      "Traffic Capture"
+    ],
+    "features": [
+      "claude-code-usage",
+      "codex-usage",
+      "rate-limits",
+      "time-until-reset",
+      "taskbar-widget"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-30T18:37:17Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-30T23:21:32.195Z"
+  },
+  {
+    "id": "gsulloa/tokenwatch",
+    "name": "tokenwatch",
+    "author": "gsulloa",
+    "repoURL": "https://github.com/gsulloa/tokenwatch",
+    "description": "macOS menu bar app for tracking Claude Code token usage, estimated costs, and account limits across projects.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "TypeScript",
+    "authMethod": [
+      "OAuth Token",
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "session-quota-gauges",
+      "per-model-breakdown",
+      "project-budgets",
+      "cost-estimation",
+      "time-series-analytics",
+      "threshold-alerts",
+      "remote-ssh-sync",
+      "auto-updates"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-30T22:39:24Z",
+    "openIssues": 3,
+    "archived": false,
+    "lastFetched": "2026-12-30T23:21:32.195Z"
+  },
+  {
+    "id": "Hilo-Inc/ai-cli-usage",
+    "name": "ai-cli-usage",
+    "author": "Hilo-Inc",
+    "repoURL": "https://github.com/Hilo-Inc/ai-cli-usage",
+    "description": "Windows 11 floating desktop widget displaying 5-hour session and weekly remaining usage for installed AI CLIs (Claude Code, Codex CLI, Antigravity)",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "windows",
+      "macos"
+    ],
+    "language": "C#",
+    "authMethod": [
+      "JSONL Log Parsing",
+      "OAuth Token"
+    ],
+    "features": [
+      "5h-session-usage",
+      "7d-weekly-usage",
+      "multi-cli-support",
+      "live-reset-countdown",
+      "8-themes",
+      "taskbar-panel",
+      "compact-mode"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-30T22:18:35Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-30T23:21:32.195Z"
+  },
+  {
+    "id": "Diaszano/csl",
+    "name": "csl",
+    "author": "Diaszano",
+    "repoURL": "https://github.com/Diaszano/csl",
+    "description": "Fast status line for Claude Code, with a terminal builder",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "language": "Go",
+    "authMethod": [],
+    "features": [
+      "claude-code-statusline",
+      "context-window-display",
+      "token-usage",
+      "cost-tracking",
+      "rate-limit-display",
+      "configurable-segments",
+      "live-preview",
+      "git-integration"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-30T21:47:59Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-30T23:21:32.195Z"
+  },
+  {
+    "id": "imnider/cedalion",
+    "name": "cedalion",
+    "author": "imnider",
+    "repoURL": "https://github.com/imnider/cedalion",
+    "description": "A side panel, a warm theme and an animated companion for the Claude Code terminal",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "vscode"
+    ],
+    "language": "TypeScript",
+    "authMethod": [],
+    "features": [
+      "context-usage-display",
+      "token-tracking",
+      "rate-limit-display",
+      "session-info",
+      "animated-companion",
+      "git-integration"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-30T20:07:57Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-30T23:21:32.195Z"
+  },
+  {
+    "id": "DrPourya/ai-rate-limits-widget",
+    "name": "ai-rate-limits-widget",
+    "author": "DrPourya",
+    "repoURL": "https://github.com/DrPourya/ai-rate-limits-widget",
+    "description": "Native macOS Menu Bar & WidgetKit desktop widget for Codex, Claude Code, and Antigravity rate limits",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "OAuth Token",
+      "Session Cookie",
+      "JSONL Log Parsing",
+      "API Key",
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "rate-limit-tracking",
+      "multi-provider",
+      "menu-bar-widget",
+      "desktop-widget",
+      "liquid-glass-ui",
+      "auto-refresh",
+      "keychain-integration"
+    ],
+    "builtWithClaude": null,
+    "stars": 1,
+    "lastCommitDate": "2026-12-30T16:22:02Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-30T23:21:32.195Z"
+  },
+  {
+    "id": "goesmad/compact-ai-usage-bar",
+    "name": "compact-ai-usage-bar",
+    "author": "goesmad",
+    "repoURL": "https://github.com/goesmad/compact-ai-usage-bar",
+    "description": "Always-on-top Windows overlay for Codex and Claude Code. Track token usage, rate limits, reset times, and estimated prompts remaining.",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "windows"
+    ],
+    "language": "C#",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "token-usage-display",
+      "rate-limit-tracking",
+      "reset-time-countdown",
+      "prompt-estimates",
+      "codex-integration",
+      "claude-code-integration",
+      "usage-statistics",
+      "cost-estimation"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-30T10:40:12Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-30T23:21:32.195Z"
+  },
+  {
+    "id": "get-meerkat/get-meerkat.github.io",
+    "name": "get-meerkat.github.io",
+    "author": "get-meerkat",
+    "repoURL": "https://github.com/get-meerkat/get-meerkat.github.io",
+    "description": "Website for Meerkat, a macOS menu bar app for Claude Code sessions",
+    "category": "Statusline",
+    "platforms": [
+      "macos"
+    ],
+    "language": "HTML",
+    "authMethod": [],
+    "features": [
+      "claude-code-sessions",
+      "menu-bar-display"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-30T21:50:48Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-30T23:21:32.195Z"
+  },
+  {
+    "id": "leviwolica/my-tool",
+    "name": "my-tool",
+    "author": "leviwolica",
+    "repoURL": "https://github.com/leviwolica/my-tool",
+    "description": "macOS menu bar app: VS Code windows and what Claude Code does in each, the state of the Mac, sleep control, and all of it from your phone. Hebrew interface.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [],
+    "features": [
+      "claude-code-activity",
+      "vs-code-window-tracking",
+      "mac-system-stats",
+      "remote-phone-control",
+      "sleep-control",
+      "hebrew-interface"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-30T20:52:44Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-30T23:21:32.195Z"
+  },
+  {
+    "id": "slava-makeenko/agent-limits",
+    "name": "agent-limits",
+    "author": "slava-makeenko",
+    "repoURL": "https://github.com/slava-makeenko/agent-limits",
+    "description": "Limits of Codex, Claude Code and Antigravity in the macOS menu bar or the Windows/Linux tray. Tauri v2 + SolidJS.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "multi-account",
+      "usage-windows",
+      "rate-limit-alerts",
+      "cost-breakdown",
+      "claude-code",
+      "codex",
+      "antigravity"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-30T19:29:14Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-30T23:21:32.195Z"
+  },
+  {
+    "id": "felipekb/pacebar",
+    "name": "pacebar",
+    "author": "felipekb",
+    "repoURL": "https://github.com/felipekb/pacebar",
+    "description": "Native macOS menu bar app for Codex and Claude Code allowances, month-end forecasts, and daily usage targets.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Key"
+    ],
+    "features": [
+      "menu-bar-display",
+      "usage-forecast",
+      "rate-limit-tracking",
+      "multi-provider",
+      "desktop-widgets",
+      "daily-targets",
+      "month-end-forecast"
+    ],
+    "builtWithClaude": null,
+    "stars": 2,
+    "lastCommitDate": "2026-12-30T19:27:03Z",
+    "openIssues": 1,
+    "archived": false,
+    "lastFetched": "2026-12-30T23:21:32.195Z"
   }
 ]

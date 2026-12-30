@@ -4408,5 +4408,23 @@
     "reason": "Fukuro is a cache cleaner and disk monitoring tool for macOS that watches AI/developer tool caches including Claude Code; it does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature, only cleans cache files.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-30T13:47:35.185Z"
+  },
+  {
+    "id": "buckybuild/coding-tool-company-branding",
+    "reason": "This is a branding/theming kit for Claude Code that customizes the UI appearance, not a Claude usage tracker—it displays no token counts, costs, rate limits, or usage analytics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-30T23:21:10.843Z"
+  },
+  {
+    "id": "fengmang06-boop/ccusage-monthly-split",
+    "reason": "This is a cost-allocation tool that processes existing ccusage JSON logs but does not itself display, measure, or report Claude usage—it only divides pre-measured costs across projects.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-12-30T23:21:29.534Z"
+  },
+  {
+    "id": "LightYourJourney/cc-themes",
+    "reason": "This is a terminal theme plugin for Claude Code that customizes UI appearance and displays metadata like version, model, and time per turn—but does not measure, display, or report Claude usage (tokens, cost, rate limits, quotas) as a substantial feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-30T23:21:32.194Z"
   }
 ]
