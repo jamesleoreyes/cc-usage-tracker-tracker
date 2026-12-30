@@ -4372,5 +4372,41 @@
     "reason": "Flockbar monitors AI coding agent sessions and system resources, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature—it tracks agent process status and resource consumption instead.",
     "confidence": 0.85,
     "rejectedAt": "2026-12-30T05:16:30.276Z"
+  },
+  {
+    "id": "MLKyu/mlk-kit",
+    "reason": "This is a Claude Code customization plugin for styling statuslines and responses, not a usage tracker—it does not display, measure, or report Claude usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-30T13:47:17.453Z"
+  },
+  {
+    "id": "Volodymyr-Usov/closing-line",
+    "reason": "This is a Claude Code plugin that formats reply endings with status lines, but it does not display, measure, or report Claude usage (tokens, costs, rate limits, quotas) as a feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-30T13:47:19.229Z"
+  },
+  {
+    "id": "pavstev/harness",
+    "reason": "This is a Claude Code plugin providing skills, agents, and guard hooks for AI-assisted coding workflows, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-12-30T13:47:21.640Z"
+  },
+  {
+    "id": "nct0804/contextcrew",
+    "reason": "Contextcrew is an account and agent switcher for Claude Code and Codex with no usage display, measurement, or reporting features—it facilitates context transfer but does not track Claude usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-30T13:47:29.842Z"
+  },
+  {
+    "id": "Athreyas/sezit",
+    "reason": "Sezit is a text-to-speech utility that reads Claude Code replies aloud, not a usage tracker; it does not display, measure, or report Claude usage metrics.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-30T13:47:32.232Z"
+  },
+  {
+    "id": "2dachs/Fukuro",
+    "reason": "Fukuro is a cache cleaner and disk monitoring tool for macOS that watches AI/developer tool caches including Claude Code; it does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature, only cleans cache files.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-30T13:47:35.185Z"
   }
 ]
