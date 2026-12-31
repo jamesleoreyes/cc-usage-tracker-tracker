@@ -4426,5 +4426,17 @@
     "reason": "This is a terminal theme plugin for Claude Code that customizes UI appearance and displays metadata like version, model, and time per turn—but does not measure, display, or report Claude usage (tokens, cost, rate limits, quotas) as a substantial feature.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-30T23:21:32.194Z"
+  },
+  {
+    "id": "suhani-padmani/work-logger",
+    "reason": "This is a timesheet/work-logging app that integrates Claude Code sessions as one input source among many (git, calendar, tasks), but does not display, measure, or report Claude usage metrics as a substantial feature—it only reads Claude sessions to attribute work time to projects.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-31T05:19:27.072Z"
+  },
+  {
+    "id": "p-tirth/napbell",
+    "reason": "Napbell is a notification/alert tool for Claude Code chat completion, not a usage tracker—it monitors chat status and completion events but does not display, measure, or report Claude usage metrics like tokens, costs, or rate limits.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-31T05:19:32.786Z"
   }
 ]

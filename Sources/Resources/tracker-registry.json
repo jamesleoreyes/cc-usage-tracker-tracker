@@ -276072,5 +276072,360 @@
     "openIssues": 1,
     "archived": false,
     "lastFetched": "2026-12-30T23:21:32.195Z"
+  },
+  {
+    "id": "abhisidana2000/ClaudeUsage",
+    "name": "ClaudeUsage",
+    "author": "abhisidana2000",
+    "repoURL": "https://github.com/abhisidana2000/ClaudeUsage",
+    "description": "Minimal macOS menu bar app showing remaining Claude usage and reset time",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "OAuth Token"
+    ],
+    "features": [
+      "session-limit-display",
+      "reset-time-countdown",
+      "cost-estimation",
+      "multi-period-tracking",
+      "keychain-integration",
+      "api-polling"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-31T03:50:23Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-31T05:19:41.441Z"
+  },
+  {
+    "id": "nikolmedo/lapis-claude-monitor",
+    "name": "lapis-claude-monitor",
+    "author": "nikolmedo",
+    "repoURL": "https://github.com/nikolmedo/lapis-claude-monitor",
+    "description": "Live HUD for Claude Code sessions and plan usage on the PamirAI Lapis One display. Unofficial.",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "linux"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "live-claude-sessions",
+      "plan-usage-display",
+      "led-alerts",
+      "remote-sessions",
+      "session-states",
+      "multi-language"
+    ],
+    "builtWithClaude": true,
+    "stars": 1,
+    "lastCommitDate": "2026-12-31T00:13:14Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-31T05:19:41.441Z"
+  },
+  {
+    "id": "Kit3713/AgentMeter",
+    "name": "AgentMeter",
+    "author": "Kit3713",
+    "repoURL": "https://github.com/Kit3713/AgentMeter",
+    "description": "Free, open-source task manager for AI coding agents. Trace disk writes to the builds Claude Code, Codex and Antigravity launch. Track token usage, plan limits, estimated costs, CPU, memory and power for agents and local LLMs on macOS, Windows and Linux.",
+    "category": "Electron/Desktop",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Traffic Capture"
+    ],
+    "features": [
+      "token-usage",
+      "cost-tracking",
+      "plan-forecasts",
+      "multi-agent",
+      "fleet-management",
+      "power-monitoring",
+      "cpu-memory-tracking",
+      "ai-privacy-audit"
+    ],
+    "builtWithClaude": null,
+    "stars": 2,
+    "lastCommitDate": "2026-12-31T05:13:24Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-31T05:19:41.441Z"
+  },
+  {
+    "id": "Murphy56888/ClearToken",
+    "name": "ClearToken",
+    "author": "Murphy56888",
+    "repoURL": "https://github.com/Murphy56888/ClearToken",
+    "description": "A beautiful Windows desktop widget for tracking AI token usage, estimated costs and live quotas across Claude Code, OpenAI Codex and WorkBuddy.",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "windows"
+    ],
+    "language": "C#",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "multi-provider-tracking",
+      "token-usage-display",
+      "cost-estimation",
+      "quota-monitoring",
+      "session-breakdown",
+      "seven-day-trends",
+      "local-parsing"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-31T01:42:19Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-31T05:19:41.441Z"
+  },
+  {
+    "id": "bharathselvas/claude-statusbar-quiet",
+    "name": "claude-statusbar-quiet",
+    "author": "bharathselvas",
+    "repoURL": "https://github.com/bharathselvas/claude-statusbar-quiet",
+    "description": "Clean, emoji-free status line for Claude Code. Unofficial claude-statusbar restyle.",
+    "category": "Statusline",
+    "platforms": [
+      "linux"
+    ],
+    "language": "Shell",
+    "authMethod": [],
+    "features": [
+      "usage-tracking",
+      "rate-limit-display",
+      "context-window",
+      "token-usage",
+      "minimal-ui",
+      "emoji-free",
+      "multi-theme"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-31T04:56:05Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-31T05:19:41.441Z"
+  },
+  {
+    "id": "bwaxse/kaoline",
+    "name": "kaoline",
+    "author": "bwaxse",
+    "repoURL": "https://github.com/bwaxse/kaoline",
+    "description": "A kaomoji status line for Claude Code, with a face that listens and a pup for every subagent",
+    "category": "Statusline",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Shell",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "context-usage-display",
+      "session-cost-tracking",
+      "cache-expiry-warnings",
+      "subagent-monitoring",
+      "prompt-cache-status"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-31T01:57:40Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-31T05:19:41.441Z"
+  },
+  {
+    "id": "walidozich/bloody-herdr-setup",
+    "name": "bloody-herdr-setup",
+    "author": "walidozich",
+    "repoURL": "https://github.com/walidozich/bloody-herdr-setup",
+    "description": "My complete Herdr desktop setup for Claude Code: blood theme, panels, avatar and status line, in one install",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "linux"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "claude-usage-limits",
+      "5-hour-quota-display",
+      "weekly-quota-tracking",
+      "usage-alerts",
+      "status-line-integration",
+      "herdr-setup"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-31T04:20:42Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-31T05:19:41.441Z"
+  },
+  {
+    "id": "Aries-Spring/claude-critter",
+    "name": "claude-critter",
+    "author": "Aries-Spring",
+    "repoURL": "https://github.com/Aries-Spring/claude-critter",
+    "description": "A tiny pet that lives in your Claude Code status line, reacts to your session, and evolves based on how you code.",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "vscode"
+    ],
+    "language": "JavaScript",
+    "authMethod": [],
+    "features": [
+      "status-line-pet",
+      "xp-tracking",
+      "context-usage-meter",
+      "achievement-system",
+      "session-reactions",
+      "evolution-system"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-31T00:39:09Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-31T05:19:41.441Z"
+  },
+  {
+    "id": "PonchoCodes/claude-limits",
+    "name": "claude-limits",
+    "author": "PonchoCodes",
+    "repoURL": "https://github.com/PonchoCodes/claude-limits",
+    "description": "See your Claude Code session and weekly limits in the Mac menu bar",
+    "category": "Statusline",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "session-limits",
+      "weekly-limits",
+      "menu-bar-display",
+      "context-usage",
+      "reset-times",
+      "rate-limit-alerts"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-31T04:29:19Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-31T05:19:41.441Z"
+  },
+  {
+    "id": "pushkarsingh32/ai-account-switcher",
+    "name": "ai-account-switcher",
+    "author": "pushkarsingh32",
+    "repoURL": "https://github.com/pushkarsingh32/ai-account-switcher",
+    "description": "macOS menu bar app to switch between multiple Claude Code and Codex CLI accounts, with live 5-hour and weekly usage for every account, auto-switch at limits, and no browser re-logins.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "Session Key"
+    ],
+    "features": [
+      "multi-account",
+      "live-usage-display",
+      "rate-limit-alerts",
+      "auto-switch-at-limits",
+      "weekly-usage-window",
+      "5-hour-usage-window",
+      "usage-per-account",
+      "token-refresh"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-31T01:53:43Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-31T05:19:41.441Z"
+  },
+  {
+    "id": "mtayyabali/UsageGlass",
+    "name": "UsageGlass",
+    "author": "mtayyabali",
+    "repoURL": "https://github.com/mtayyabali/UsageGlass",
+    "description": "Claude plan limits in the Mac menu bar, in Liquid Glass",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "live-usage-icon",
+      "plan-limits",
+      "session-tracking",
+      "weekly-breakdown",
+      "claude-code-tokens",
+      "burn-rate-pace",
+      "notifications",
+      "customizable-display"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-31T01:15:49Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-31T05:19:41.441Z"
+  },
+  {
+    "id": "MaxLinWEB/halo",
+    "name": "halo",
+    "author": "MaxLinWEB",
+    "repoURL": "https://github.com/MaxLinWEB/halo",
+    "description": "Claude and Codex usage limits in your Mac menu bar. Native Liquid Glass, spends no tokens, no login, no telemetry.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "claude-usage",
+      "codex-usage",
+      "rate-limits",
+      "session-limits",
+      "countdown-resets",
+      "menubar-widget",
+      "floating-panel",
+      "liquid-glass-ui"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-31T00:57:45Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-31T05:19:41.441Z"
   }
 ]
