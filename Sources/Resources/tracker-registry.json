@@ -276836,5 +276836,152 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2026-12-31T14:00:10.731Z"
+  },
+  {
+    "id": "willwh/claude-usage-plasmoid",
+    "name": "claude-usage-plasmoid",
+    "author": "willwh",
+    "repoURL": "https://github.com/willwh/claude-usage-plasmoid",
+    "description": "Unofficial KDE Plasma 6 widget showing Claude Code plan limits and local token history",
+    "category": "Statusline",
+    "platforms": [
+      "linux"
+    ],
+    "language": "QML",
+    "authMethod": [
+      "Session Key"
+    ],
+    "features": [
+      "plan-limits-display",
+      "token-history",
+      "local-db-storage",
+      "kde-plasma-6"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-31T23:04:08Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-31T23:14:39.915Z"
+  },
+  {
+    "id": "seufuhhd/claude-usage-widget",
+    "name": "claude-usage-widget",
+    "author": "seufuhhd",
+    "repoURL": "https://github.com/seufuhhd/claude-usage-widget",
+    "description": "Shows your Claude usage limits on the Windows taskbar",
+    "category": "Statusline",
+    "platforms": [
+      "windows"
+    ],
+    "language": "C#",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "taskbar-widget",
+      "usage-limits",
+      "5-hour-quota",
+      "weekly-quota",
+      "24h-graph",
+      "7d-graph",
+      "reset-notifications",
+      "custom-colors"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-31T21:42:43Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-31T23:14:39.915Z"
+  },
+  {
+    "id": "UcheSylvester/claude-statusline",
+    "name": "claude-statusline",
+    "author": "UcheSylvester",
+    "repoURL": "https://github.com/UcheSylvester/claude-statusline",
+    "description": "A status line for Claude Code: context, usage limits, repo and branch",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "language": "Shell",
+    "authMethod": [
+      "Traffic Capture"
+    ],
+    "features": [
+      "context-usage-display",
+      "rate-limit-alerts",
+      "session-cost-estimate",
+      "configurable-thresholds",
+      "git-integration"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-31T22:48:27Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-31T23:14:39.915Z"
+  },
+  {
+    "id": "JLSteenwyk/sightglass",
+    "name": "sightglass",
+    "author": "JLSteenwyk",
+    "repoURL": "https://github.com/JLSteenwyk/sightglass",
+    "description": "See how much Claude, Codex, Grok, Kimi, Antigravity and Nexus usage you have left, plus your OpenRouter balance, from your Mac's menu bar.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "API Key",
+      "Session Key"
+    ],
+    "features": [
+      "multi-provider-tracking",
+      "usage-limits",
+      "menu-bar-display",
+      "reset-countdown",
+      "credit-tracking",
+      "service-customization"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-31T21:23:51Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-31T23:14:39.915Z"
+  },
+  {
+    "id": "bsingh1597/halfspent",
+    "name": "halfspent",
+    "author": "bsingh1597",
+    "repoURL": "https://github.com/bsingh1597/halfspent",
+    "description": "Claude and Codex usage limits as dials in the macOS menu bar and a widget",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Key"
+    ],
+    "features": [
+      "multi-account",
+      "usage-dials",
+      "menu-bar-display",
+      "widget-support",
+      "rate-limit-alerts",
+      "weekly-limits",
+      "session-limits"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-31T20:43:13Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2026-12-31T23:14:39.915Z"
   }
 ]

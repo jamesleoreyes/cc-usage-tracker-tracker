@@ -4456,5 +4456,17 @@
     "reason": "This project displays Claude Code session status and activity (needs you, working, finished) but does not measure, track, or report Claude usage metrics like tokens, costs, or rate limits, so it falls outside the registry criteria.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-31T13:59:58.997Z"
+  },
+  {
+    "id": "theyashdhiman04/howfar",
+    "reason": "howfar displays real-time progress of Claude Code's running commands and agents, but does not measure, display, or report Claude API usage (tokens, cost, rate limits, quota); it tracks command execution progress, not Claude consumption.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-31T23:14:31.628Z"
+  },
+  {
+    "id": "agungdp150/kitcutbar",
+    "reason": "KitCutBar monitors AI coding agents' status and approval requests but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature—it only shows usage limits where agents record them incidentally.",
+    "confidence": 0.85,
+    "rejectedAt": "2026-12-31T23:14:34.585Z"
   }
 ]
