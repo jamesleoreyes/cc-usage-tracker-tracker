@@ -4438,5 +4438,23 @@
     "reason": "Napbell is a notification/alert tool for Claude Code chat completion, not a usage tracker—it monitors chat status and completion events but does not display, measure, or report Claude usage metrics like tokens, costs, or rate limits.",
     "confidence": 0.95,
     "rejectedAt": "2026-12-31T05:19:32.786Z"
+  },
+  {
+    "id": "tinhtute/zclaudian",
+    "reason": "This is a Claude Code configuration and plugin repository with no usage measurement or reporting feature; it sets up rules, mods, and skills but does not track Claude usage.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-31T13:59:41.071Z"
+  },
+  {
+    "id": "masudurHimel/WritePeek",
+    "reason": "WritePeek is a text editing tool that uses Claude for polishing and rephrasing, but does not display, measure, or report Claude usage as a feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-31T13:59:55.933Z"
+  },
+  {
+    "id": "DeepReturn/claude-sessions",
+    "reason": "This project displays Claude Code session status and activity (needs you, working, finished) but does not measure, track, or report Claude usage metrics like tokens, costs, or rate limits, so it falls outside the registry criteria.",
+    "confidence": 0.95,
+    "rejectedAt": "2026-12-31T13:59:58.997Z"
   }
 ]
