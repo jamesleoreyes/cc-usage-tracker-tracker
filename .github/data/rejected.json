@@ -4492,5 +4492,11 @@
     "reason": "This is a Mac sleep manager for AI agents that detects activity from Claude Code and other tools, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a feature — it only prevents sleep during agent execution.",
     "confidence": 0.95,
     "rejectedAt": "2027-01-01T14:38:25.708Z"
+  },
+  {
+    "id": "witcharon/lidlezz",
+    "reason": "Lidlezz is a MacBook sleep manager for AI agents (Claude Code, Cursor, etc.) that monitors heat and battery but does not display, measure, or report Claude usage as a substantial feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2027-01-01T23:19:43.577Z"
   }
 ]

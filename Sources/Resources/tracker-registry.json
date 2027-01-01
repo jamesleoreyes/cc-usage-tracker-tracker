@@ -277372,5 +277372,334 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2027-01-01T14:38:31.731Z"
+  },
+  {
+    "id": "michaelfall-collab/tempo",
+    "name": "tempo",
+    "author": "michaelfall-collab",
+    "repoURL": "https://github.com/michaelfall-collab/tempo",
+    "description": "A very small macOS menu bar app for CPU, memory and Claude usage",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Cookie",
+      "API Key"
+    ],
+    "features": [
+      "menu-bar-display",
+      "weekly-usage",
+      "daily-breakdown",
+      "cpu-memory",
+      "pace-visualization"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2027-01-01T22:11:29Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-01T23:19:57.844Z"
+  },
+  {
+    "id": "yunusemreyakisan/claudematic",
+    "name": "claudematic",
+    "author": "yunusemreyakisan",
+    "repoURL": "https://github.com/yunusemreyakisan/claudematic",
+    "description": "A lightweight macOS menu bar app that shows your remaining Claude usage at a glance.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Cookie",
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "menu-bar-app",
+      "usage-gauge",
+      "rate-limit-display",
+      "weekly-limits",
+      "auto-refresh",
+      "color-alerts"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2027-01-01T15:17:04Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-01T23:19:57.844Z"
+  },
+  {
+    "id": "LLRHook/claude-statusline",
+    "name": "claude-statusline",
+    "author": "LLRHook",
+    "repoURL": "https://github.com/LLRHook/claude-statusline",
+    "description": "Custom status line for Claude Code showing model, context usage, git branch, session duration, lines changed, and token throughput",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "linux",
+      "windows"
+    ],
+    "language": "Shell",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "context-usage-bar",
+      "token-throughput",
+      "rate-limit-display",
+      "session-duration",
+      "cost-estimation",
+      "git-branch-info"
+    ],
+    "builtWithClaude": true,
+    "stars": 1,
+    "lastCommitDate": "2027-01-01T22:41:34Z",
+    "openIssues": 1,
+    "archived": false,
+    "lastFetched": "2027-01-01T23:19:57.844Z"
+  },
+  {
+    "id": "T145/claude-openrouter-cost",
+    "name": "claude-openrouter-cost",
+    "author": "T145",
+    "repoURL": "https://github.com/T145/claude-openrouter-cost",
+    "description": "Claude Code plugin: status line showing what a session really cost on OpenRouter",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "API Key"
+    ],
+    "features": [
+      "openrouter-cost-tracking",
+      "actual-session-cost",
+      "cache-discount-display",
+      "status-line-integration"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2027-01-01T22:28:01Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-01T23:19:57.844Z"
+  },
+  {
+    "id": "mikasjp/awesome-claude-statusbar",
+    "name": "awesome-claude-statusbar",
+    "author": "mikasjp",
+    "repoURL": "https://github.com/mikasjp/awesome-claude-statusbar",
+    "description": "Dense, color-coded status bar for Claude Code: context, rate limits, git, disk, memory, battery, Docker. Claude Code plugin. Bash (macOS/Linux) + PowerShell (Windows).",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "vscode"
+    ],
+    "language": "Shell",
+    "authMethod": [],
+    "features": [
+      "context-usage-display",
+      "rate-limit-monitoring",
+      "5h-rate-limit",
+      "7d-rate-limit",
+      "model-display",
+      "git-integration",
+      "system-metrics",
+      "auto-update"
+    ],
+    "builtWithClaude": null,
+    "stars": 3,
+    "lastCommitDate": "2027-01-01T20:31:59Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-01T23:19:57.844Z"
+  },
+  {
+    "id": "coffeequantz/claude-gauge",
+    "name": "claude-gauge",
+    "author": "coffeequantz",
+    "repoURL": "https://github.com/coffeequantz/claude-gauge",
+    "description": "macOS menu bar app that shows what's left of your Claude 5-hour and weekly limits, when they reset, and how full each Claude Code session is. Unofficial.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "5-hour-window-limits",
+      "weekly-limit-tracking",
+      "reset-times",
+      "context-usage-per-session",
+      "pace-alerts",
+      "daily-usage-breakdown"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2027-01-01T22:52:28Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-01T23:19:57.844Z"
+  },
+  {
+    "id": "sametyilmaztemel/gaugewell",
+    "name": "gaugewell",
+    "author": "sametyilmaztemel",
+    "repoURL": "https://github.com/sametyilmaztemel/gaugewell",
+    "description": "Token use and limits of Claude Code, Codex and other AI coding tools, in your tray or menu bar",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "claude-code-tokens",
+      "multi-account",
+      "rate-limits",
+      "daily-chart",
+      "model-breakdown",
+      "codex-support"
+    ],
+    "builtWithClaude": null,
+    "stars": 3,
+    "lastCommitDate": "2027-01-01T18:43:53Z",
+    "openIssues": 14,
+    "archived": false,
+    "lastFetched": "2027-01-01T23:19:57.844Z"
+  },
+  {
+    "id": "GUJIE-1001/Agent-Orbit-mac",
+    "name": "Agent-Orbit-mac",
+    "author": "GUJIE-1001",
+    "repoURL": "https://github.com/GUJIE-1001/Agent-Orbit-mac",
+    "description": "Track AI usage, check when your limits reset, and get task alerts on macOS. Use the notch, screen edge, menu bar, or a standalone window. Works with Codex, Claude, Gemini, DeepSeek, Kimi, and more.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "token-usage-tracking",
+      "multi-provider-support",
+      "quota-monitoring",
+      "usage-heatmap",
+      "task-alerts",
+      "cache-hit-metrics",
+      "model-rankings"
+    ],
+    "builtWithClaude": null,
+    "stars": 2,
+    "lastCommitDate": "2027-01-01T22:19:12Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-01T23:19:57.844Z"
+  },
+  {
+    "id": "jeongjin0/quotawake",
+    "name": "quotawake",
+    "author": "jeongjin0",
+    "repoURL": "https://github.com/jeongjin0/quotawake",
+    "description": "Open-source macOS menu bar app and CLI developer preview for Claude Code and Codex usage-window readiness.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "quota-window-readiness",
+      "reset-aware-scheduling",
+      "local-daemon",
+      "activity-checks",
+      "cooldown-guards",
+      "jsonl-logs",
+      "multi-provider",
+      "session-monitoring"
+    ],
+    "builtWithClaude": true,
+    "stars": 2,
+    "lastCommitDate": "2027-01-01T17:19:57Z",
+    "openIssues": 1,
+    "archived": false,
+    "lastFetched": "2027-01-01T23:19:57.844Z"
+  },
+  {
+    "id": "edgarasben/roam-usage",
+    "name": "roam-usage",
+    "author": "edgarasben",
+    "repoURL": "https://github.com/edgarasben/roam-usage",
+    "description": "Claude and Codex 5-hour and weekly limits, inside Pi Roam's own context meter.",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "web"
+    ],
+    "language": "TypeScript",
+    "authMethod": [
+      "Session Cookie",
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "5-hour-window-limits",
+      "weekly-limits",
+      "context-meter-integration",
+      "reset-times",
+      "multi-provider"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2027-01-01T15:46:25Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-01T23:19:57.844Z"
+  },
+  {
+    "id": "Gayrat-SE/lobera",
+    "name": "lobera",
+    "author": "Gayrat-SE",
+    "repoURL": "https://github.com/Gayrat-SE/lobera",
+    "description": "A white wolf pup in your MacBook's notch: timer, notes, clipboard, music, and a Claude, Codex and OpenRouter usage tracker. Free for macOS.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "HTML",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "claude-usage-tracking",
+      "codex-tracking",
+      "openrouter-tracking",
+      "rate-limit-display",
+      "cost-estimation",
+      "weekly-limits",
+      "notch-app"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2027-01-01T22:12:24Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-01T23:19:57.844Z"
   }
 ]
