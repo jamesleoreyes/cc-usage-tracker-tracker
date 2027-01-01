@@ -276983,5 +276983,211 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2026-12-31T23:14:39.915Z"
+  },
+  {
+    "id": "inBuro/skillkeeper-releases",
+    "name": "skillkeeper-releases",
+    "author": "inBuro",
+    "repoURL": "https://github.com/inBuro/skillkeeper-releases",
+    "description": "Claude Code usage monitor for Mac: tokens and limits by skill, agent, tool and session",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "TypeScript",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "tokens-by-skill",
+      "tokens-by-agent",
+      "tokens-by-tool",
+      "session-tracking",
+      "limit-monitoring",
+      "context-warnings",
+      "multi-period-view",
+      "mcp-server-tracking"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2027-01-01T03:23:53Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-01T05:42:32.808Z"
+  },
+  {
+    "id": "omarhernandezrey/claude-statusline",
+    "name": "claude-statusline",
+    "author": "omarhernandezrey",
+    "repoURL": "https://github.com/omarhernandezrey/claude-statusline",
+    "description": "Mi status line para Claude Code: contexto, límites de uso, costo y Clawd animado",
+    "category": "Claude Code Plugin",
+    "platforms": [],
+    "language": "Python",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "context-usage-percentage",
+      "token-counter",
+      "cost-tracking",
+      "rate-limit-display",
+      "session-duration",
+      "weekly-quota",
+      "animated-mascot",
+      "responsive-layout"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2027-01-01T04:36:12Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-01T05:42:32.808Z"
+  },
+  {
+    "id": "takumi0211/Token-Ledger",
+    "name": "Token-Ledger",
+    "author": "takumi0211",
+    "repoURL": "https://github.com/takumi0211/Token-Ledger",
+    "description": "A native macOS menu bar app for Claude Code and Codex usage.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing",
+      "API Key"
+    ],
+    "features": [
+      "claude-code-usage",
+      "cost-estimation",
+      "multi-provider",
+      "menu-bar-app",
+      "quota-tracking",
+      "daily-snapshots",
+      "imported-usage"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2027-01-01T02:54:23Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-01T05:42:32.808Z"
+  },
+  {
+    "id": "vagelistemp/agent-hub",
+    "name": "agent-hub",
+    "author": "vagelistemp",
+    "repoURL": "https://github.com/vagelistemp/agent-hub",
+    "description": "Claude Code, Codex, Grok and Gemini inside Hermes Agent, with approvals, teamwork and a menu bar app (macOS)",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "Session Cookie",
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "multi-provider-usage",
+      "usage-limits-display",
+      "team-mode",
+      "approval-workflow",
+      "activity-log",
+      "token-tracking"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2027-01-01T02:10:59Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-01T05:42:32.808Z"
+  },
+  {
+    "id": "StampUI/margin",
+    "name": "margin",
+    "author": "StampUI",
+    "repoURL": "https://github.com/StampUI/margin",
+    "description": "Free, open source Mac menu bar app. Click the clock to see your tasks, calendar, Claude Code and Codex quota, and your week.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "claude-code-quota",
+      "codex-quota",
+      "usage-display",
+      "menu-bar-app",
+      "task-management",
+      "calendar-integration",
+      "activity-tracking"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2027-01-01T00:56:42Z",
+    "openIssues": 4,
+    "archived": false,
+    "lastFetched": "2027-01-01T05:42:32.808Z"
+  },
+  {
+    "id": "reallydeep/Tallyhex",
+    "name": "Tallyhex",
+    "author": "reallydeep",
+    "repoURL": "https://github.com/reallydeep/Tallyhex",
+    "description": "A clear bill for AI coding agents. Mac menu bar app for Claude Code.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "claude-code-costs",
+      "session-breakdown",
+      "waste-detection",
+      "context-monitoring",
+      "multi-session-view",
+      "cost-validation"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2026-12-31T23:41:56Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-01T05:42:32.808Z"
+  },
+  {
+    "id": "neogenz/mouline",
+    "name": "mouline",
+    "author": "neogenz",
+    "repoURL": "https://github.com/neogenz/mouline",
+    "description": "A Mac menu bar app that says why your Mac is slow, and who is using it: which Claude Code conversation, app or command line tool.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [],
+    "features": [
+      "claude-code-detection",
+      "performance-monitoring",
+      "menu-bar-app",
+      "usage-history",
+      "ai-reporting"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2026-12-31T23:22:15Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-01T05:42:32.808Z"
   }
 ]
