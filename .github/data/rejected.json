@@ -4480,5 +4480,17 @@
     "reason": "ApiFuse is a rate limiter with token tracking for multiple providers including Claude, but does not display or report Claude usage as a substantial feature—it prevents overspending rather than measuring consumption.",
     "confidence": 0.85,
     "rejectedAt": "2027-01-01T05:42:32.808Z"
+  },
+  {
+    "id": "muleyuck/turnray",
+    "reason": "turnray monitors AI agent status (Claude Code, Codex, herdr) in the menu bar but does not display, measure, or report Claude usage metrics like tokens, costs, or rate limits—it shows agent workflow status instead.",
+    "confidence": 0.85,
+    "rejectedAt": "2027-01-01T14:38:22.984Z"
+  },
+  {
+    "id": "garymiklos/nosleepagent",
+    "reason": "This is a Mac sleep manager for AI agents that detects activity from Claude Code and other tools, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a feature — it only prevents sleep during agent execution.",
+    "confidence": 0.95,
+    "rejectedAt": "2027-01-01T14:38:25.708Z"
   }
 ]

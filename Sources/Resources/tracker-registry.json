@@ -277189,5 +277189,188 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2027-01-01T05:42:32.808Z"
+  },
+  {
+    "id": "Sherlockedb/claude-usage-bar",
+    "name": "claude-usage-bar",
+    "author": "Sherlockedb",
+    "repoURL": "https://github.com/Sherlockedb/claude-usage-bar",
+    "description": "Claude plan usage in your macOS menu bar (unofficial)",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "menu-bar-display",
+      "usage-limits",
+      "reset-times",
+      "7-day-quota",
+      "5-hour-quota",
+      "colored-indicators",
+      "multi-language"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2027-01-01T09:56:51Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-01T14:38:31.730Z"
+  },
+  {
+    "id": "wanzdoan/quota-usage",
+    "name": "quota-usage",
+    "author": "wanzdoan",
+    "repoURL": "https://github.com/wanzdoan/quota-usage",
+    "description": "Ultra-lightweight native Windows taskbar monitor for Antigravity, Codex, and Claude Code 5h/7d quotas — pure Rust, 5 styles, 100% local.",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "windows"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "JSONL Log Parsing",
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "claude-code-quotas",
+      "antigravity-quotas",
+      "codex-quotas",
+      "5-taskbar-styles",
+      "local-only",
+      "zero-remote-api"
+    ],
+    "builtWithClaude": null,
+    "stars": 2,
+    "lastCommitDate": "2027-01-01T10:46:03Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-01T14:38:31.731Z"
+  },
+  {
+    "id": "clawovo/mini-token-monitor",
+    "name": "mini-token-monitor",
+    "author": "clawovo",
+    "repoURL": "https://github.com/clawovo/mini-token-monitor",
+    "description": "Track AI token usage, costs, and remaining quotas in real time. Supports 43 AI tools and 29 quota providers, including Claude Code, Codexand OpenCode. Lightweight, open-source, and cross-platform.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "JSONL Log Parsing",
+      "Traffic Capture"
+    ],
+    "features": [
+      "multi-tool-support",
+      "token-usage-display",
+      "quota-tracking",
+      "real-time-monitoring",
+      "session-details",
+      "cross-platform",
+      "menubar-app"
+    ],
+    "builtWithClaude": null,
+    "stars": 1,
+    "lastCommitDate": "2027-01-01T14:30:53Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-01T14:38:31.731Z"
+  },
+  {
+    "id": "selfovercoming/claude-statusline",
+    "name": "claude-statusline",
+    "author": "selfovercoming",
+    "repoURL": "https://github.com/selfovercoming/claude-statusline",
+    "description": "One-line Claude Code status line",
+    "category": "Statusline",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "language": "Shell",
+    "authMethod": [],
+    "features": [
+      "session-cost",
+      "usage-limits",
+      "context-tracking",
+      "rate-limit-display",
+      "multi-timeframe-stats"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2027-01-01T06:08:46Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-01T14:38:31.731Z"
+  },
+  {
+    "id": "JustinOros/claude-meter",
+    "name": "claude-meter",
+    "author": "JustinOros",
+    "repoURL": "https://github.com/JustinOros/claude-meter",
+    "description": "Cross-platform tray app that shows how much of your Claude usage limit is left",
+    "category": "Electron/Desktop",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "session-limit-tracking",
+      "weekly-limit-tracking",
+      "percent-remaining",
+      "auto-refresh",
+      "dark-mode",
+      "system-keychain"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2027-01-01T05:56:44Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-01T14:38:31.731Z"
+  },
+  {
+    "id": "Dev-Ansibytecode/TokenTracker",
+    "name": "TokenTracker",
+    "author": "Dev-Ansibytecode",
+    "repoURL": "https://github.com/Dev-Ansibytecode/TokenTracker",
+    "description": "Self-hosted Claude Code usage dashboard for .NET and SQL Server teams",
+    "category": "Web Dashboard",
+    "platforms": [
+      "web"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "OpenTelemetry",
+      "Traffic Capture"
+    ],
+    "features": [
+      "team-dashboard",
+      "token-usage-by-person",
+      "five-hour-sessions",
+      "live-limits",
+      "spike-detection",
+      "csv-export",
+      "model-rates",
+      "weighted-consumption"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2027-01-01T06:46:09Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-01T14:38:31.731Z"
   }
 ]
