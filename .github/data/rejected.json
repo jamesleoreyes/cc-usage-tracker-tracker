@@ -4498,5 +4498,17 @@
     "reason": "Lidlezz is a MacBook sleep manager for AI agents (Claude Code, Cursor, etc.) that monitors heat and battery but does not display, measure, or report Claude usage as a substantial feature.",
     "confidence": 0.95,
     "rejectedAt": "2027-01-01T23:19:43.577Z"
+  },
+  {
+    "id": "maximetinu/claude-project-links",
+    "reason": "This Claude Code plugin displays project links in the status line but does not measure, display, or report Claude usage metrics, costs, tokens, or rate limits.",
+    "confidence": 0.95,
+    "rejectedAt": "2027-01-02T05:06:02.768Z"
+  },
+  {
+    "id": "serhiinkh/emberdot",
+    "reason": "Emberdot monitors Claude Code agent activity and status in real-time, but does not track usage metrics like tokens, costs, rate limits, or quotas—it displays running state and task information instead, making it a monitoring tool rather than a usage tracker.",
+    "confidence": 0.85,
+    "rejectedAt": "2027-01-02T05:06:14.038Z"
   }
 ]

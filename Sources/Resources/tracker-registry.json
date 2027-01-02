@@ -277701,5 +277701,302 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2027-01-01T23:19:57.844Z"
+  },
+  {
+    "id": "demnikagim/fuelbar",
+    "name": "fuelbar",
+    "author": "demnikagim",
+    "repoURL": "https://github.com/demnikagim/fuelbar",
+    "description": "Your Claude usage and the progress of every active Claude Code project, live in the Mac menu bar.",
+    "category": "Statusline",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Cookie",
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "session-limits",
+      "project-progress",
+      "token-estimation",
+      "per-project-usage",
+      "burn-rate-alerts"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2027-01-02T01:54:08Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-02T05:06:23.463Z"
+  },
+  {
+    "id": "nuryfv/marea-ai-widget",
+    "name": "marea-ai-widget",
+    "author": "nuryfv",
+    "repoURL": "https://github.com/nuryfv/marea-ai-widget",
+    "description": "Animated Windows taskbar widget that shows your Claude Code usage: 5-hour limit, weekly limit and today's tokens. Lightweight, written in Go, no external dependencies.",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "windows"
+    ],
+    "language": "Go",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "claude-code-usage",
+      "5-hour-limit",
+      "weekly-limit",
+      "token-counter",
+      "taskbar-widget",
+      "animated-display"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2027-01-02T03:12:02Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-02T05:06:23.464Z"
+  },
+  {
+    "id": "Fadezed/agent-quota",
+    "name": "agent-quota",
+    "author": "Fadezed",
+    "repoURL": "https://github.com/Fadezed/agent-quota",
+    "description": "How much of every AI coding plan you have used, in the footer of the CLI you are in. Claude Code, Codex, Antigravity, Copilot, GLM, Kimi, Qwen, Doubao and more.",
+    "category": "CLI/Terminal",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "API Key",
+      "Session Key",
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "multi-provider",
+      "usage-display",
+      "statusline-integration",
+      "real-time-monitoring",
+      "session-context",
+      "quota-tracking"
+    ],
+    "builtWithClaude": null,
+    "stars": 2,
+    "lastCommitDate": "2027-01-02T05:04:05Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-02T05:06:23.464Z"
+  },
+  {
+    "id": "valalfuzzi/whats-this-costing-me",
+    "name": "whats-this-costing-me",
+    "author": "valalfuzzi",
+    "repoURL": "https://github.com/valalfuzzi/whats-this-costing-me",
+    "description": "Status line for Claude Code: model, context left, and the cost of this session and today. One Python file, no network. Unofficial. · Línea de estado para Claude Code: modelo, contexto libre y costo de la sesión y del día. No oficial.",
+    "category": "Statusline",
+    "platforms": [
+      "web"
+    ],
+    "language": "Python",
+    "authMethod": [],
+    "features": [
+      "session-cost-tracking",
+      "daily-cost-total",
+      "context-window-monitoring",
+      "model-display",
+      "cost-estimation",
+      "token-counter"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2027-01-02T03:07:12Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-02T05:06:23.464Z"
+  },
+  {
+    "id": "dominion525/ccstatusline-blood",
+    "name": "ccstatusline-blood",
+    "author": "dominion525",
+    "repoURL": "https://github.com/dominion525/ccstatusline-blood",
+    "description": "A Blood port of ccstatusline, a customizable status line for Claude Code, made to compare Blood with Rust",
+    "category": "Statusline",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Ruby",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "claude-usage-display",
+      "status-line",
+      "widget-system",
+      "color-support",
+      "transcript-parsing"
+    ],
+    "builtWithClaude": true,
+    "stars": 0,
+    "lastCommitDate": "2027-01-02T05:03:39Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-02T05:06:23.464Z"
+  },
+  {
+    "id": "stanleyoho/RevLimiter",
+    "name": "RevLimiter",
+    "author": "stanleyoho",
+    "repoURL": "https://github.com/stanleyoho/RevLimiter",
+    "description": "See Claude Code, Codex, Grok and Gemini (via Antigravity) usage percentages in your macOS menu bar. Open the panel for each limit's reset time.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Cookie",
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "multi-provider-tracking",
+      "rate-limit-alerts",
+      "usage-insights",
+      "menu-bar-display",
+      "threshold-notifications",
+      "usage-history"
+    ],
+    "builtWithClaude": true,
+    "stars": 1,
+    "lastCommitDate": "2027-01-02T04:54:57Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-02T05:06:23.464Z"
+  },
+  {
+    "id": "ttankz/localume",
+    "name": "localume",
+    "author": "ttankz",
+    "repoURL": "https://github.com/ttankz/localume",
+    "description": "Hit your Claude Code or Codex limit? Keep working on your Mac's own AI. Menu bar app for limits, tokens and cost.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos",
+      "windows"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Browser Cookie Auto-detect",
+      "Traffic Capture"
+    ],
+    "features": [
+      "token-usage-tracking",
+      "cost-estimation",
+      "multi-model-support",
+      "plan-limits",
+      "token-history",
+      "local-cloud-switching",
+      "memory-management",
+      "activity-calendar"
+    ],
+    "builtWithClaude": null,
+    "stars": 1,
+    "lastCommitDate": "2027-01-02T04:00:54Z",
+    "openIssues": 8,
+    "archived": false,
+    "lastFetched": "2027-01-02T05:06:23.464Z"
+  },
+  {
+    "id": "whiterabbit74/barlight",
+    "name": "barlight",
+    "author": "whiterabbit74",
+    "repoURL": "https://github.com/whiterabbit74/barlight",
+    "description": "macOS menu bar app for internet, battery, disk, per-app volume, Keep Awake and Codex / Claude Code limits. Native Swift.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "claude-code-limits",
+      "codex-limits",
+      "quota-tracking",
+      "reset-times",
+      "mcp-server",
+      "api-balances"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2027-01-02T01:48:35Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-02T05:06:23.464Z"
+  },
+  {
+    "id": "titusdecali/quotabar-macos",
+    "name": "quotabar-macos",
+    "author": "titusdecali",
+    "repoURL": "https://github.com/titusdecali/quotabar-macos",
+    "description": "macOS menu bar usage limits for Codex, Antigravity, and Claude",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Cookie"
+    ],
+    "features": [
+      "multi-provider-tracking",
+      "usage-limits",
+      "5-hour-quotas",
+      "weekly-quotas",
+      "reset-times",
+      "menu-bar-display"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2027-01-02T02:42:58Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-02T05:06:23.464Z"
+  },
+  {
+    "id": "stormaker/orca-token-meter",
+    "name": "orca-token-meter",
+    "author": "stormaker",
+    "repoURL": "https://github.com/stormaker/orca-token-meter",
+    "description": "Real-time token usage & tok/s waveform sidebar plugin for Orca (direct local JSONL scan for Claude Code, Codex, and Antigravity)",
+    "category": "Übersicht Widget",
+    "platforms": [
+      "macos"
+    ],
+    "language": "HTML",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "real-time-tok-s",
+      "waveform-visualization",
+      "multi-tool-aggregation",
+      "local-jsonl-scan",
+      "filter-sync",
+      "bilingual-ui",
+      "cost-tracking",
+      "low-power-mode"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2027-01-02T05:04:57Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-02T05:06:23.464Z"
   }
 ]
