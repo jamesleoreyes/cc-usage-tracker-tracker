@@ -4510,5 +4510,17 @@
     "reason": "Emberdot monitors Claude Code agent activity and status in real-time, but does not track usage metrics like tokens, costs, rate limits, or quotas—it displays running state and task information instead, making it a monitoring tool rather than a usage tracker.",
     "confidence": 0.85,
     "rejectedAt": "2027-01-02T05:06:14.038Z"
+  },
+  {
+    "id": "Tintenklecks/Second-Brain-App",
+    "reason": "This is a macOS menu bar companion for querying Obsidian vaults via Claude Code or Codex, but does not display, measure, or report Claude usage as a feature; it is a client/interface tool, not a usage tracker.",
+    "confidence": 0.85,
+    "rejectedAt": "2027-01-02T13:09:57.083Z"
+  },
+  {
+    "id": "royjulien/shannon-atlast",
+    "reason": "Shannon Atlast is a multi-agent browser orchestrator that pairs Claude Code with other AI models side-by-side, but does not display, measure, or report Claude usage (tokens, cost, rate limits) as a substantial feature.",
+    "confidence": 0.95,
+    "rejectedAt": "2027-01-02T13:10:04.409Z"
   }
 ]

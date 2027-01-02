@@ -277998,5 +277998,192 @@
     "openIssues": 0,
     "archived": false,
     "lastFetched": "2027-01-02T05:06:23.464Z"
+  },
+  {
+    "id": "KriegSata/Toko",
+    "name": "Toko",
+    "author": "KriegSata",
+    "repoURL": "https://github.com/KriegSata/Toko",
+    "description": "Calm, monochrome local-first desktop app that tracks AI coding agent token usage and subscription limits (Antigravity, Claude Code, Codex, Muse, Grok).",
+    "category": "Desktop Overlay",
+    "platforms": [
+      "windows"
+    ],
+    "language": "Rust",
+    "authMethod": [
+      "JSONL Log Parsing",
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "token-usage-tracking",
+      "multi-provider-support",
+      "weekly-limits",
+      "5h-window-limits",
+      "cost-estimation",
+      "history-breakdown",
+      "system-tray-integration",
+      "local-first"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2027-01-02T06:27:43Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-02T13:10:13.707Z"
+  },
+  {
+    "id": "steb-git/flush-blocky",
+    "name": "flush-blocky",
+    "author": "steb-git",
+    "repoURL": "https://github.com/steb-git/flush-blocky",
+    "description": "A box-drawn look for Claude Code: chat bubbles, connected steps, a live box and a full status line",
+    "category": "Claude Code Plugin",
+    "platforms": [
+      "web"
+    ],
+    "language": "TypeScript",
+    "authMethod": [],
+    "features": [
+      "usage-display",
+      "status-line",
+      "session-tracking",
+      "tokens-per-second",
+      "context-window",
+      "weekly-usage",
+      "5-hour-usage"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2027-01-02T09:37:56Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-02T13:10:13.707Z"
+  },
+  {
+    "id": "Dharunroshan10/relaycode",
+    "name": "relaycode",
+    "author": "Dharunroshan10",
+    "repoURL": "https://github.com/Dharunroshan10/relaycode",
+    "description": "Local-first TypeScript CLI & MCP server that checkpoints, alerts, and resumes Antigravity, Claude Code & Codex in isolated git worktrees after rate limits.",
+    "category": "CLI/Terminal",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "language": "JavaScript",
+    "authMethod": [
+      "Session Key",
+      "OpenTelemetry"
+    ],
+    "features": [
+      "quota-tracking",
+      "rate-limit-alerts",
+      "auto-resume",
+      "multi-provider",
+      "checkpoint-restore",
+      "git-worktree-isolation",
+      "manual-edit-guard"
+    ],
+    "builtWithClaude": null,
+    "stars": 2,
+    "lastCommitDate": "2027-01-02T12:00:48Z",
+    "openIssues": 4,
+    "archived": false,
+    "lastFetched": "2027-01-02T13:10:13.707Z"
+  },
+  {
+    "id": "danielgtmn/BloodMeter",
+    "name": "BloodMeter",
+    "author": "danielgtmn",
+    "repoURL": "https://github.com/danielgtmn/BloodMeter",
+    "description": "Free and open-source Mac menu bar app that shows how much of your Claude and ChatGPT accounts is used, through CLIProxyAPI. Written in Blood.",
+    "category": "macOS Native",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Standard ML",
+    "authMethod": [
+      "API Key"
+    ],
+    "features": [
+      "claude-usage",
+      "chatgpt-usage",
+      "session-limits",
+      "weekly-quotas",
+      "multi-account",
+      "model-limits",
+      "menubar-display"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2027-01-02T13:08:02Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-02T13:10:13.707Z"
+  },
+  {
+    "id": "WeiHuuuu/QuotaBar",
+    "name": "QuotaBar",
+    "author": "WeiHuuuu",
+    "repoURL": "https://github.com/WeiHuuuu/QuotaBar",
+    "description": "Free AI usage tracker for the macOS menu bar. Check Claude, OpenAI Codex, Gemini and Antigravity usage limits, remaining weekly quotas and reset countdowns on your Mac.",
+    "category": "Statusline",
+    "platforms": [
+      "macos"
+    ],
+    "language": "Swift",
+    "authMethod": [
+      "Session Cookie",
+      "Browser Cookie Auto-detect"
+    ],
+    "features": [
+      "claude-quota-tracking",
+      "openai-codex-tracking",
+      "gemini-quota-tracking",
+      "antigravity-quota-tracking",
+      "weekly-reset-countdown",
+      "multi-account",
+      "menu-bar-display"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2027-01-02T10:33:25Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-02T13:10:13.707Z"
+  },
+  {
+    "id": "Grems247-ZR/agent-meter",
+    "name": "agent-meter",
+    "author": "Grems247-ZR",
+    "repoURL": "https://github.com/Grems247-ZR/agent-meter",
+    "description": "Local usage and cost meter for coding agents: reads Claude Code, Codex, and OpenCode session logs, prices tokens, and reports spend by agent, model, project, and day.",
+    "category": "CLI/Terminal",
+    "platforms": [
+      "macos",
+      "linux",
+      "windows"
+    ],
+    "language": "Python",
+    "authMethod": [
+      "JSONL Log Parsing"
+    ],
+    "features": [
+      "multi-agent-tracking",
+      "cost-breakdown",
+      "cache-metrics",
+      "token-counting",
+      "html-dashboard",
+      "json-csv-export",
+      "offline",
+      "price-customization"
+    ],
+    "builtWithClaude": null,
+    "stars": 0,
+    "lastCommitDate": "2027-01-02T08:51:33Z",
+    "openIssues": 0,
+    "archived": false,
+    "lastFetched": "2027-01-02T13:10:13.707Z"
   }
 ]
